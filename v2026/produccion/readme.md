@@ -14,9 +14,13 @@ El menú de **Producción** tiene tres grupos, en este orden:
 |-------|----------|
 | **Maestros** | Referencias (se abre en Inventarios), Tipos de Operación, Operaciones, Configuración de producción |
 | **Movimientos** | Órdenes de Producción, Movimientos de Producción |
-| **Consultas/Reportes** | Trazabilidad, Control Órdenes de Producción, Estado Órdenes de Producción, Resumen de estados |
+| **Consultas/Reportes** | Trazabilidad, Control Órdenes de Producción, Estado Órdenes de Producción, Resumen de estados, Gantt |
 
-Solo aparecen las opciones para las que su perfil tiene el permiso **Consultar**. Un grupo sin opciones visibles no se muestra.
+Solo aparecen las opciones para las que su perfil tiene el permiso **Consultar**. Un grupo sin opciones visibles no se muestra. Al entrar al módulo se abre el [Inicio](dashboard.md).
+
+## Inicio
+
+- [Inicio de Producción (Dashboard)](dashboard.md): cómo va la planta ahora, con ocho paneles (indicadores, entregas, operaciones, responsables, OP atrasadas, producción, cumplimiento y alertas). Incluye el **modo monitor** para una pantalla de planta.
 
 ## Movimientos
 
@@ -29,6 +33,7 @@ Solo aparecen las opciones para las que su perfil tiene el permiso **Consultar**
 - [Control de Órdenes de Producción](consultas/control-ordenes-produccion.md): las órdenes lanzadas en un rango de fechas, con una fila por variante.
 - [Estado de las Órdenes de Producción](consultas/estados-orden-produccion.md): cuánto falta por producir en cada orden, con semáforo de avance, tiempo pendiente y exportación.
 - [Resumen de estados](consultas/resumen-estados-orden-produccion.md): el saldo de las órdenes de un tipo de movimiento a una fecha de corte, por orden y operación, o por responsable.
+- [Gantt de producción](consultas/gantt.md): qué tiene asignado cada responsable en cada operación, con fechas de inicio y de entrega, semáforo de entrega y línea de tiempo.
 
 ## Maestros
 
