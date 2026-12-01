@@ -72,6 +72,27 @@ Los filtros avanzados que tenga aplicados aparecen resumidos como «Filtros avan
 - **Orden y operación** (vista por defecto): una fila por orden y operación, con el detalle completo.
 - **Responsable (saldo por taller)**: una fila por responsable, con el saldo que tiene cada taller o persona.
 
+#### Utilización por responsable
+
+*[Captura pendiente: columna Utilización al agrupar por responsable (05-estados-utilizacion)]*
+
+Cuando agrupa **por responsable** y su perfil puede consultar la [capacidad de terceros y planta](../capacidad-terceros.md), aparece la columna **Utilización** justo después de **Responsable**:
+
+- Muestra una barra con el porcentaje de uso de la capacidad, con su estado escrito: **Holgada**, **Pre-alerta** o **Sobrecarga**.
+- Debajo de la barra verá, por ejemplo, «7,4 días de carga · libre el 11/12/26»: cuántos días de trabajo tiene el responsable y cuándo queda libre.
+- Si el responsable **no tiene capacidad** registrada, la celda dice **Sin capacidad**.
+- Si es un área interna en **modo cola**, no verá porcentaje. Verá, por ejemplo, «101 lotes en cola · el más viejo 47 d».
+
+Sobre la tabla aparece una línea de resumen con el conteo de todo el filtro, no solo de la página que ve. Por ejemplo: «Sobrecarga: 1 · Pre-alerta: 1 · Sin capacidad: 1».
+
+Puede ordenar la tabla por **Utilización**.
+
+Si la utilización no está disponible en este momento, verá: «La utilización no está disponible ahora; el reporte se muestra completo.». El resto del informe sigue igual.
+
+Sin el permiso de capacidad, la columna no aparece y el informe se ve como siempre. La agrupación **Orden y operación** no cambia.
+
+El archivo de Excel no incluye la utilización.
+
 ### Primera consulta y consultas siguientes
 
 - **La primera vez** la pantalla no consulta sola. Verá el mensaje «Define los filtros y pulsa Consultar». Mientras no consulte, exportar está deshabilitado.

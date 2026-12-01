@@ -165,6 +165,42 @@ Debe mover al menos una variante con cantidad mayor que cero. Las operaciones de
 
 ![Formulario de nuevo traslado con origen, destino y cantidades por variante con su saldo](../recursos/img/traslados/04-formulario.png)
 
+### Capacidad del taller destino
+
+*[Captura pendiente: resumen de capacidad del taller destino en sobrecarga (01-traslado-sobrecarga)]*
+
+Si el responsable de destino es un taller o un área con **capacidad registrada** en [Capacidad de terceros y planta](../capacidad-terceros.md), verá debajo de la tarjeta **Destino** un resumen de su carga. Aparece solo cuando ya eligió la operación y el responsable de destino, y escribió al menos una cantidad. No tiene botón: se actualiza sola al cambiar el destino o las cantidades.
+
+El resumen muestra:
+
+- **Capacidad**: lo que el taller puede producir, por ejemplo «252 unidades por día». La unidad es la de su compañía.
+- **Carga actual**: lotes y unidades que tiene en proceso.
+- **Días de carga** y **Libre después de este traslado**: cuándo queda libre el taller si recibe este traslado.
+- **Utilización**: por ejemplo, «52 % → 71 %» (antes y después de este traslado), con dos barras. El texto dice lo mismo que las barras.
+- **Este traslado suma** las unidades y los días que agrega.
+
+Si hay algo que revisar, verá **advertencias** debajo. Cada advertencia tiene su severidad, escrita con texto:
+
+| Severidad | Cuándo aparece |
+|-----------|----------------|
+| **Importante** | El taller queda en **sobrecarga** (100 % o más). |
+| **Aviso** | **Pre-alerta** (80 % o más); el taller queda ocupado después de la fecha de entrega de la orden; más lotes de los que admite a la vez; un lote fuera de lo normal; la capacidad venció. |
+| **Información** | La unidad de la capacidad cambió; el taller no tiene capacidad; no hay historia suficiente para sugerir valores; o es un recurso interno en modo cola. |
+
+Se muestran hasta tres advertencias. Pulse **Ver N más** para ver el resto.
+
+**Las advertencias informan: no impiden guardar el traslado.** Puede guardarlo aunque aparezcan.
+
+Otros estados del resumen:
+
+- **Sin advertencias de capacidad.**: el taller está holgado.
+- **Recurso sin capacidad**: aparece con el aviso y el botón **Configurar capacidad** (solo si tiene permiso para cambiarla).
+- **Modo cola** (área interna): no muestra porcentaje. Dice, por ejemplo, «101 lotes en cola, el más viejo 47 días».
+- **Calculando la capacidad del taller…**: mientras calcula.
+- **No pudimos calcular la capacidad ahora. Puedes guardar el traslado igual.**: pulse **Reintentar** o guarde sin esperar.
+
+Si su perfil no tiene permiso para consultar la capacidad, el resumen no aparece y el traslado funciona como siempre.
+
 ### Fecha de entrega sugerida
 
 La fecha de entrega es obligatoria y puede escribirla a mano. Para ayudarle, el sistema puede **sugerirla**:
@@ -172,9 +208,17 @@ La fecha de entrega es obligatoria y puede escribirla a mano. Para ayudarle, el 
 - Se sugiere **una vez**, cuando ya hay orden, operación de destino, fecha del movimiento y al menos una cantidad, y el campo de fecha de entrega está vacío. Si usted ya escribió una fecha, no la cambia.
 - Puede también pulsar **Calcular fecha sugerida** en cualquier momento.
 
-La sugerencia muestra los días hábiles y la regla usada: **por plazo**, **por carga** o **por plazo y carga**. Por ejemplo: «Sugerida: 3 días hábiles (por plazo). Fecha de entrega: …. Puedes cambiarla.».
+La sugerencia indica la regla que usó:
 
-**Cómo se calcula:**
+- **Por plazo**: el plazo normal de la operación de destino. Por ejemplo: «Entrega sugerida: 10/12/26. Por plazo de la operación: 10/12/26.».
+- **Por capacidad**: el taller termina su carga después del plazo normal, así que la fecha espera a que se libere. Por ejemplo: «Entrega sugerida: 18/12/26», con la fecha por plazo (10/12/26) y la fecha en que el taller queda libre después de este traslado (18/12/26), y el botón **Usar la fecha sugerida**.
+- **Por plazo, con el taller libre antes**: si el taller queda libre antes de esa fecha, lo verá escrito, por ejemplo: «El taller queda libre el 07/12/26, antes de esa fecha».
+
+Si la sugerencia es por capacidad, el campo **no se cambia solo**: para usar la fecha combinada pulse **Usar la fecha sugerida**. Si ya escribió una fecha, solo verá el botón; no se reemplaza su fecha. Puede cambiar cualquier fecha sugerida.
+
+Si no hay capacidad para calcular, verá la sugerencia por plazo de siempre, sin avisos extra.
+
+**Cómo se calcula el plazo:**
 
 - Usa solo la **operación de destino** de la ruta.
 - Por cada referencia, las operaciones con unidad **días** aportan su plazo fijo por lote: el plazo no se multiplica por la cantidad. Las operaciones con unidad **horas** o **minutos** multiplican el tiempo por la cantidad y lo convierten en días con los **minutos productivos por día** de su compañía (con redondeo hacia arriba).

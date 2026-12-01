@@ -4,20 +4,28 @@
 
 # Inicio de Producción (Dashboard)
 
-![Inicio de Producción con sus paneles de indicadores, entregas y operaciones](recursos/img/dashboard/01-inicio.png)
+*[Captura pendiente: Inicio en cinco bandas (01-inicio-bandas)]*
 
 ---
 
 ## Descripción
 
-El **Inicio** es la primera pantalla de **Producción**: muestra **cómo va la planta ahora**, con las entregas, el saldo en proceso, la carga por responsable, la producción del día y las alertas.
+El **Inicio** es la primera pantalla de **Producción**. Muestra **cómo va la planta ahora** y está ordenado por preguntas, de arriba abajo:
 
-Todos los datos se leen de las órdenes de producción vigentes. Cada panel puede mostrarse como gráfico o como tabla, y cada cifra lleva su fecha de actualización.
+1. **¿Qué requiere atención ya?**
+2. **¿Cómo vamos?**
+3. **¿Dónde está el trabajo?**
+4. **¿Quién y cuánta capacidad?**
+5. **¿Cómo evoluciona?**
+
+Lo urgente va primero. Todos los datos se leen de las órdenes de producción vigentes y de la capacidad de sus talleres y áreas. Cada cifra muestra cuándo se actualizó por última vez.
 
 Desde el Inicio puede:
 
-- Ver los indicadores y los ocho paneles.
-- Pulsar una operación o una OP atrasada para abrir su detalle.
+- Ver los indicadores y los paneles.
+- Pulsar **Ver detalle** para abrir la pantalla con más información.
+- Ver la **capacidad** de cada taller o área.
+- Ver la **tendencia mensual** en una vista ampliada.
 - Abrir el **modo monitor** para mostrar el Inicio en una pantalla de planta.
 
 ---
@@ -31,82 +39,149 @@ Desde el Inicio puede:
 
 ## Permisos
 
-Cada panel se alimenta de una opción de Producción: **Estados**, **Gantt**, **Movimientos de producción** u **Órdenes de producción**. **Un panel sin permiso no se muestra.** Si su perfil no tiene **Consultar** en ninguna de esas opciones, verá: «Sin acceso a los paneles», con la indicación de pedir acceso a Estados, Gantt, Movimientos de producción u Órdenes de producción.
+Cada panel se alimenta de una opción de Producción. **Un panel sin permiso no se muestra**, y el resto del Inicio se ve igual.
+
+| Panel | Permiso necesario |
+|-------|-------------------|
+| Indicadores, Entregas, Cumplimiento, En proceso por operación y OP más atrasadas | **Consultar** en **Estados de las órdenes** |
+| Alertas | **Consultar** en **Órdenes de producción** y en **Estados de las órdenes** |
+| Producción | **Consultar** en **Movimientos de producción** |
+| Carga por responsable | **Consultar** en **Gantt de producción** |
+| Capacidad utilizada y capacidad por recurso | **Consultar** en **Capacidad de terceros y planta** |
+| Tendencia mensual | **Consultar** en **Movimientos de producción** o en **Estados de las órdenes** (cada serie según su opción) |
+
+Si su perfil no tiene permiso para ninguna de esas opciones, verá: «Sin acceso a los paneles».
+
+Sin el permiso de **Capacidad de terceros y planta**, la carga por responsable se ve **sin porcentaje de utilización**, y no aparecen las alertas de capacidad.
 
 ---
 
-## Los ocho paneles
+## Las cinco bandas
 
-### 1. Indicadores
+En pantallas anchas, cada banda muestra dos paneles uno al lado del otro. En pantallas más angostas, los paneles se apilan en una sola columna, en el mismo orden. Si falta el permiso de un panel, su vecino ocupa todo el ancho.
 
-Cuatro cifras arriba de la pantalla:
+### 1. ¿Qué requiere atención ya?
+
+- **Alertas**: tres avisos con cifra grande: OP sin movimiento hace más de 7 días, OP congeladas con saldo, y observaciones críticas o altas de los últimos 7 días. Si no hay casos, verá «Sin alertas».
+- **OP más atrasadas**: las órdenes con más días de retraso, con sus días de atraso (por ejemplo, «+5 días») y su saldo.
+
+Cuando una tarjeta tiene casos pendientes, lleva una línea de color a la izquierda: roja si hay casos críticos o vencidos, ámbar si hay casos en espera.
+
+### 2. ¿Cómo vamos?
+
+- **Entregas**: las OP vigentes por semáforo: **Vencidas**, **Próximas (≤ 3 días)** y **A tiempo**.
+- **Cumplimiento de entrega**: dos medidores, de **30 días** y de **90 días**, con el porcentaje de OP entregadas a tiempo. Se cuenta según la **fecha estimada de entrega** de cada OP. Sin entregas en la ventana, verá «Sin entregas en la ventana».
+
+### 3. ¿Dónde está el trabajo?
+
+- **En proceso por operación**: una barra por operación, con su color y su ícono, sus unidades, sus lotes y la antigüedad promedio.
+- **Producción**: unidades terminadas hoy y en la semana, comparadas con el periodo anterior («Sube N %», «Baja N %» o «Igual»). También muestra los traslados de hoy y una tendencia de los últimos 14 días hábiles.
+
+Producción cuenta las **entradas en la última operación** de cada orden: es lo que ya terminó el proceso.
+
+### 4. ¿Quién y cuánta capacidad?
+
+- **Carga por responsable**: los responsables con más unidades en proceso. Cada barra muestra su peor semáforo. Si una asignación no tiene responsable, aparece **Sin responsable**.
+- **Capacidad utilizada**: el panel de capacidad, descrito abajo.
+
+### 5. ¿Cómo evoluciona?
+
+- **Tendencia mensual**: la tendencia de los últimos meses. Pulse **Ver detalle** para abrir la [vista mensual ampliada](#vista-mensual-ampliada).
+
+---
+
+## Ver detalle y Ver como tabla
+
+Cada panel tiene dos botones en su cabecera:
+
+- **Ver como tabla**: muestra las cifras exactas en una tabla. Úselo cuando necesite los números. Con **Ver como gráfico** vuelve al dibujo.
+- **Ver detalle**: abre la pantalla donde se trabaja con esa información. Se abre **en otra pestaña**.
+
+| Panel | Ver detalle abre |
+|-------|------------------|
+| Entregas y OP más atrasadas | [Estado de las Órdenes de Producción](consultas/estados-orden-produccion.md) |
+| En proceso por operación | [Trazabilidad](consultas/trazabilidad-orden-produccion.md) |
+| Capacidad utilizada | [Capacidad de terceros y planta](capacidad-terceros.md) |
+| Tendencia mensual | La vista mensual ampliada |
+
+La carga por responsable no tiene **Ver detalle**. Su información de capacidad está en **Capacidad utilizada** y en **Capacidad de terceros y planta**.
+
+---
+
+## Indicadores
+
+Cuatro cifras arriba de la pantalla, siempre visibles:
 
 | Indicador | Qué mide |
 |-----------|----------|
-| **OP activas** | Órdenes activas hoy (**vigentes hoy**). |
+| **OP activas** | Órdenes vigentes hoy. |
 | **Unidades en proceso** | Cantidad que está en proceso, y en cuántos lotes. |
 | **Vencidas** | Órdenes vigentes con la entrega vencida. Muestra su porcentaje sobre las vigentes y cuántas están próximas. |
 | **Producción de hoy** | Unidades terminadas hoy, comparadas con el mismo día de la semana anterior. |
 
 **OP vigente** es una orden activa a la fecha de hoy.
 
-### 2. Entregas
+---
 
-Muestra las **OP vigentes** por su semáforo de entrega:
+## Capacidad utilizada
 
-- **Vencidas**: la fecha de entrega ya pasó.
-- **Próximas (≤ 3 días)**: faltan 3 días o menos.
-- **A tiempo**: van en plazo.
+*[Captura pendiente: panel Capacidad utilizada (04-capacidad-utilizada)]*
 
-El semáforo es el mismo del [Gantt](consultas/gantt.md): se calcula con los días que faltan para la entrega. Si no hay OP vigentes, verá «No hay OP vigentes».
+Este panel aparece solo si tiene permiso para consultar **Capacidad de terceros y planta**. Muestra qué tan cargada está la capacidad de su planta, en tres partes:
 
-### 3. En proceso por operación
+- **Medidor de la compañía**: el porcentaje de uso de toda la capacidad. Es verde mientras está por debajo del 80 %, ámbar desde el 80 % y rojo desde el 100 %. Debajo dice cuántos recursos tienen capacidad y cuántos no tienen definida.
+- **Desglose**: compañía, planta y terceros, cada uno con su barra. Las marcas de 80 % y 100 % le ayudan a ver el estado.
+- **Referencia**: cuántos puntos subió o bajó frente a la semana anterior. Si todavía no hay datos de la semana anterior, verá «Sin referencia de la semana anterior.».
 
-Una fila por operación, con sus **unidades** y sus **lotes**, la **antigüedad promedio** en días y su semáforo. Pulse la operación para abrirla en [Estado de las Órdenes de Producción](consultas/estados-orden-produccion.md). Ese enlace se abre en otra pestaña.
+Pulse **Ver la capacidad de cada recurso** para abrir [Capacidad de terceros y planta](capacidad-terceros.md).
 
-### 4. Carga por responsable
+Si todavía no hay capacidad definida, verá: «Aún no hay capacidad definida: créala en Maestros › Capacidad de terceros y planta.».
 
-Muestra el **Top** de responsables por unidades en proceso, con su número de OP y su semáforo de peor caso. Si una asignación no tiene responsable, aparece **Sin responsable**.
+Las alertas de capacidad (sobrecarga, liberación después de la entrega y carga sin capacidad) aparecen en **Alertas** y en la carga por responsable. Cada una dice qué pasa, cuánto y qué hacer, y tiene el enlace **Ver el recurso**. Si no hay ningún recurso en alerta, verá «Ningún recurso en alerta.».
 
-### 5. OP más atrasadas
+Vea el manual de [Capacidad de terceros y planta](capacidad-terceros.md) para entender la utilización y los estados.
 
-Las órdenes con más días de retraso, con su código, su referencia, su saldo y sus días de atraso (por ejemplo, «+5 días»). Pulse el botón **Ver la trazabilidad de la OP** de una fila para abrirla en la [Trazabilidad](consultas/trazabilidad-orden-produccion.md), en otra pestaña.
+### Carga por recurso
 
-### 6. Producción
-
-Muestra las unidades terminadas por día:
-
-- **Hoy**, **Ayer**, **Esta semana** y **Semana anterior**, con su variación: «Sube N %», «Baja N %» o «Igual». Si no hay dato, verá «Sin dato».
-- **Traslados registrados hoy**.
-- Una **tendencia de los últimos 14 días hábiles**.
-
-Producción cuenta las **entradas en la última operación** de cada orden: es lo que ya terminó el proceso.
-
-### 7. Cumplimiento de entrega
-
-Muestra qué porcentaje de las OP que debían entregarse en el período se entregó **a tiempo**. Hay dos ventanas: **30 días** y **90 días**. Se cuenta según la **fecha estimada de entrega** de cada OP, no según la fecha de la orden.
-
-Ejemplo de lectura: «A tiempo de N entregadas», para la ventana elegida.
-
-### 8. Alertas
-
-Muestra las órdenes que requieren atención:
-
-| Alerta | Qué significa |
-|--------|---------------|
-| **OP sin movimiento (7 días)** | Órdenes sin ningún movimiento de producción desde hace más de 7 días. |
-| **OP congeladas con saldo** | Órdenes congeladas que todavía tienen cantidad por producir. |
-| **Observaciones críticas o altas (7 días)** | Órdenes con observaciones de relevancia **Crítica** o **Alta** en los últimos 7 días. |
-
-Si no hay alertas, verá «Sin alertas». Pulse la alerta de una OP para abrir su trazabilidad.
-
-La alerta **Sobrecarga futura de terceros** está reservada y **todavía no está activa**: no aparece en el Inicio.
+Con el permiso de capacidad, cada responsable muestra su **utilización por recurso**: una barra, por ejemplo «12 días de carga · libera el 09/12/26», y sus alertas.
 
 ---
 
-## Ver como tabla y como gráfico
+## Vista mensual ampliada
 
-Cada panel tiene **Ver como tabla** y **Ver como gráfico**. La tabla muestra las cifras exactas; el gráfico muestra la forma de la información de un vistazo.
+*[Captura pendiente: vista mensual ampliada (06-vista-mensual)]*
+
+Desde **Tendencia mensual**, pulse **Ver detalle**. La vista mensual se abre en otra pestaña y muestra la tendencia mes a mes:
+
+- **Unidades terminadas por mes**, frente al mismo mes del año anterior.
+- **Porcentaje de cumplimiento a tiempo por mes**, con el número de entregas de cada mes (**n**).
+- **Entradas y salidas**: OP iniciadas, OP entregadas y el neto entre ambas.
+- **Cuadro mensual**: una fila por mes, con las cifras de cada serie.
+
+### Filtros
+
+- **Rango**: 6, 12 o 24 meses.
+- **Operación** y **Responsable**: para ver solo una parte de la planta.
+- Los filtros se pueden plegar con su flecha. El resumen de los filtros queda visible, por ejemplo: «Últimos 12 meses · Operación: todas · Responsable: todos».
+
+### Lo que debe saber al leer el mes
+
+- El **mes en curso** aparece con una trama, un borde discontinuo y un asterisco. Dice **a la fecha**: sus cifras llegan hasta hoy, no al cierre del mes.
+- Un mes con **menos de 10 entregas** lleva la etiqueta **muestra baja**. Con pocas entregas, el porcentaje puede cambiar mucho de un mes a otro.
+- El cumplimiento se cuenta con la **fecha estimada de entrega** de cada OP.
+
+### Exportar a Excel
+
+El botón **Exportar a Excel** solo está en la vista mensual, y solo con permiso para exportar. Descarga el cuadro mensual con la fecha de generación.
+
+### Permisos de la vista mensual
+
+Cada serie se muestra según su opción:
+
+- Unidades terminadas, y entradas y salidas: **Consultar** en **Movimientos de producción**.
+- Cumplimiento, comparativos por operación y por responsable: **Consultar** en **Estados de las órdenes**.
+
+Una serie sin permiso no aparece. Si no tiene permiso para ninguna serie, verá: «Sin acceso a los indicadores mensuales».
 
 ---
 
@@ -116,7 +191,7 @@ El Inicio se actualiza solo. Arriba verá **Actualizado hace N s** (o **Actualiz
 
 El **indicador de conexión** muestra el estado de la conexión: **Conectado**, **Reconectando…**, **Sin conexión** o **Desconectado**.
 
-Si se pierde la conexión, aparece el aviso: «Sin conexión: se muestran los últimos datos recibidos.». Los paneles conservan los últimos datos hasta que vuelva la conexión. Si un panel no puede cargar, verá «No se pudo cargar este panel» y los demás siguen disponibles.
+Si se pierde la conexión, aparece el aviso: «Sin conexión: se muestran los últimos datos recibidos.». Los paneles conservan los últimos datos hasta que vuelva la conexión. Si un panel no puede cargar, verá «No se pudo cargar este panel» con el botón **Reintentar**, y los demás siguen disponibles.
 
 ![Inicio sin conexión, con el aviso y los últimos datos](recursos/img/dashboard/02-sin-conexion.png)
 
@@ -128,16 +203,25 @@ El **modo monitor** muestra el Inicio a pantalla completa, sin menús, para una 
 
 ![Modo monitor con los paneles de planta a pantalla completa](recursos/img/dashboard/03-monitor.png)
 
+*[Captura pendiente: modo monitor con el panel de capacidad (08-monitor-capacidad)]*
+
+### Qué se ve en el monitor
+
+- Los indicadores quedan **fijos** arriba.
+- Los paneles **rotan** en el orden de las bandas: alertas, OP atrasadas, entregas, cumplimiento, operaciones, producción, responsables, capacidad y las dos diapositivas mensuales.
+- Cada diapositiva muestra **un solo panel grande**. La diapositiva de capacidad solo aparece con su permiso.
+- Las diapositivas mensuales muestran un gráfico grande, sin selectores ni **Ver detalle**.
+
 ### Parámetros de la dirección
 
 Puede ajustar el monitor con parámetros al final de la dirección. Un valor no válido se ignora y se usa el valor por defecto.
 
 | Parámetro | Valores | Qué hace |
 |-----------|---------|----------|
-| `panel` | `entregas`, `operaciones`, `responsables`, `produccion`, `cumplimiento` o `alertas` | Muestra un solo panel, a pantalla completa. |
+| `panel` | `entregas`, `operaciones`, `capacidad`, `responsables`, `produccion`, `cumplimiento`, `mensual`, `mensual-cumplimiento` o `alertas` | Muestra un solo panel, a pantalla completa. |
 | `rotar` | `0` o de `5` a `3600` (segundos) | Rota entre paneles cada N segundos. `0` = sin rotación. |
 | `topn` | de `1` a `50` (por defecto `8` en el monitor) | Cantidad de filas del Top (por ejemplo, responsables). |
-| `tema` | `oscuro` o `claro` | Tema de color. |
+| `tema` | `oscuro` o `claro` | Tema de color. El oscuro es el de por defecto. |
 | `res` | `1080p` o `4k` | Escala para la resolución de la pantalla. Si no se indica, se elige según el ancho de la pantalla. |
 | `deriva` | de `0` a `10` (píxeles) | Mueve la pantalla unos píxeles para reducir la marca que deja una imagen fija en televisores. |
 
@@ -155,7 +239,7 @@ La **rotación entre paneles está apagada por defecto**: el monitor muestra un 
 
 ### Salir del monitor
 
-Pulse **Salir del modo monitor** o la tecla **Esc** para volver al Inicio normal. La tecla Esc funciona aunque el foco esté en la pantalla, para que se pueda salir sin ratón.
+Pulse **Salir del modo monitor** o la tecla **Esc** para volver al Inicio normal.
 
 ### Proteger la pantalla
 
@@ -168,8 +252,6 @@ Si la sesión del monitor termina, verá la pantalla **Monitor desconectado**, c
 ### Usuario del monitor y cierre de sesión: próximamente
 
 > **Próximamente.** Un **usuario dedicado al monitor** y el **cierre de sesión por inactividad** todavía **no están activos**. Los configura el administrador de la compañía cuando se activen. Mientras tanto, el monitor se abre con la sesión de un usuario de la compañía.
->
-> **Pendiente de activación:** cuando se active, la sesión del monitor tendrá una vida máxima de **7 días** y se pedirá reingresar **cada semana**.
 
 ---
 
@@ -191,9 +273,12 @@ Esta sección describe una instalación típica con un equipo pequeño conectado
 
 | Mensaje | Qué hacer |
 |---------|-----------|
-| «Sin acceso a los paneles» | Pida acceso a Estados, Gantt, Movimientos de producción u Órdenes de producción. |
-| «No se pudo cargar este panel» | Los demás paneles siguen disponibles. Pulse **Reintentar** o vuelva a intentarlo. |
+| «Sin acceso a los paneles» | Pida acceso a las opciones de Producción que alimentan los paneles. |
+| «Sin acceso a los indicadores mensuales» | Pida acceso a Movimientos de producción o a Estados de las órdenes. |
+| «No se pudo cargar este panel» | Los demás paneles siguen disponibles. Pulse **Reintentar**. |
 | «Sin conexión: se muestran los últimos datos recibidos.» | Revise su conexión. Los datos son los últimos recibidos. |
+| «Aún no hay capacidad definida…» | Cree la capacidad de sus talleres en [Capacidad de terceros y planta](capacidad-terceros.md). |
+| «Sin referencia de la semana anterior.» | Es normal al empezar. La referencia aparece cuando hay datos de la semana anterior. |
 | «Configure el sistema para que no apague la pantalla.» | Configure el equipo para que no se suspenda. |
 | «Monitor desconectado» | Pulse **Iniciar sesión**. |
 
@@ -204,6 +289,10 @@ Esta sección describe una instalación típica con un equipo pequeño conectado
 ### ¿Por qué no veo un panel?
 
 Porque su perfil no tiene **Consultar** en la opción que lo alimenta. Pida a su administrador acceso a esa opción.
+
+### ¿Por qué no veo la capacidad?
+
+Porque su perfil no tiene **Consultar** en **Capacidad de terceros y planta**. Sin ese permiso, la carga por responsable se ve sin porcentaje.
 
 ### ¿Qué significa «vigente hoy»?
 
@@ -216,6 +305,10 @@ El Inicio y el Gantt usan el semáforo de entrega en días. El Estado muestra el
 ### ¿Por qué la producción de hoy dice «Sin dato»?
 
 Porque todavía no hay unidades terminadas para comparar. Vuelva a mirar más tarde, o consulte la [Trazabilidad](consultas/trazabilidad-orden-produccion.md) de la orden.
+
+### ¿Por qué un mes dice «muestra baja»?
+
+Porque tuvo menos de 10 entregas. Su porcentaje de cumplimiento no es tan estable como el de un mes con más entregas.
 
 ---
 
