@@ -20,7 +20,7 @@ Solo aparecen las opciones para las que su perfil tiene el permiso **Consultar**
 
 ## Inicio
 
-- [Inicio de Producción (Dashboard)](dashboard.md): cómo va la planta ahora, en cinco bandas por pregunta (qué requiere atención, cómo vamos, dónde está el trabajo, quién y cuánta capacidad, y cómo evoluciona). Incluye la capacidad utilizada, la vista mensual ampliada y el **modo monitor** para una pantalla de planta.
+- [Inicio de Producción (Dashboard)](dashboard.md): cómo va la planta ahora, en cinco bandas por pregunta (qué requiere atención, cómo vamos, dónde está el trabajo, quién tiene espacio, y cómo evoluciona). Incluye el mapa de ocupación de las próximas 8 semanas (**¿Quién puede recibir más trabajo?**), la ocupación mensual, la vista mensual ampliada y el **modo monitor** para una pantalla de planta.
 
 ## Movimientos
 
@@ -29,7 +29,7 @@ Solo aparecen las opciones para las que su perfil tiene el permiso **Consultar**
 
 ## Consultas/Reportes
 
-- [Trazabilidad de la orden](consultas/trazabilidad-orden-produccion.md): la ficha completa de una orden, con sus pestañas: orden, movimientos, operaciones, observaciones, explosión de materiales e historial de estados.
+- [Trazabilidad de la orden](consultas/trazabilidad-orden-produccion.md): la ficha completa de una orden, con sus pestañas: orden, movimientos, operaciones, observaciones, explosión de materiales e historial de estados. En Operaciones, la insignia de ocupación de cada responsable.
 - [Control de Órdenes de Producción](consultas/control-ordenes-produccion.md): las órdenes lanzadas en un rango de fechas, con una fila por variante.
 - [Estado de las Órdenes de Producción](consultas/estados-orden-produccion.md): cuánto falta por producir en cada orden, con semáforo de avance, tiempo pendiente, exportación y, al agrupar por responsable, la utilización de su capacidad.
 - [Resumen de estados](consultas/resumen-estados-orden-produccion.md): el saldo de las órdenes de un tipo de movimiento a una fecha de corte, por orden y operación, o por responsable.
@@ -38,7 +38,7 @@ Solo aparecen las opciones para las que su perfil tiene el permiso **Consultar**
 ## Maestros
 
 - [Tipos de Operación](maestros/tipos-operacion.md): la clasificación de las operaciones (por ejemplo, corte, confección o acabados).
-- [Capacidad de terceros y planta](capacidad-terceros.md): cuánto puede producir cada taller externo y cada área de la planta, su utilización y sus alertas. Incluye la importación desde Excel ([Importar capacidad](capacidad-terceros-importar.md)).
+- [Capacidad de terceros y planta](capacidad-terceros.md): cuánto puede producir cada taller externo y cada área de la planta, su utilización, sus alertas y los avisos de la campana para las alertas críticas. Incluye la importación desde Excel ([Importar capacidad](capacidad-terceros-importar.md)).
 - [Operaciones](maestros/operaciones.md): las operaciones de las rutas de producción, con su tipo, su ícono, su color y la marca de última operación.
 
 ## Configuración

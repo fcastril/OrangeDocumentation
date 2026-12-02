@@ -15,7 +15,7 @@ El **Inicio** es la primera pantalla de **Producción**. Muestra **cómo va la p
 1. **¿Qué requiere atención ya?**
 2. **¿Cómo vamos?**
 3. **¿Dónde está el trabajo?**
-4. **¿Quién y cuánta capacidad?**
+4. **¿Quién tiene espacio?**
 5. **¿Cómo evoluciona?**
 
 Lo urgente va primero. Todos los datos se leen de las órdenes de producción vigentes y de la capacidad de sus talleres y áreas. Cada cifra muestra cuándo se actualizó por última vez.
@@ -47,7 +47,7 @@ Cada panel se alimenta de una opción de Producción. **Un panel sin permiso no 
 | Alertas | **Consultar** en **Órdenes de producción** y en **Estados de las órdenes** |
 | Producción | **Consultar** en **Movimientos de producción** |
 | Carga por responsable | **Consultar** en **Gantt de producción** |
-| Capacidad utilizada y capacidad por recurso | **Consultar** en **Capacidad de terceros y planta** |
+| ¿Quién puede recibir más trabajo? (mapa, vista Esta semana y capacidad por responsable) | **Consultar** en **Capacidad de terceros y planta** |
 | Tendencia mensual | **Consultar** en **Movimientos de producción** o en **Estados de las órdenes** (cada serie según su opción) |
 
 Si su perfil no tiene permiso para ninguna de esas opciones, verá: «Sin acceso a los paneles».
@@ -79,10 +79,10 @@ Cuando una tarjeta tiene casos pendientes, lleva una línea de color a la izquie
 
 Producción cuenta las **entradas en la última operación** de cada orden: es lo que ya terminó el proceso.
 
-### 4. ¿Quién y cuánta capacidad?
+### 4. ¿Quién tiene espacio?
 
 - **Carga por responsable**: los responsables con más unidades en proceso. Cada barra muestra su peor semáforo. Si una asignación no tiene responsable, aparece **Sin responsable**.
-- **Capacidad utilizada**: el panel de capacidad, descrito abajo.
+- **¿Quién puede recibir más trabajo?**: el mapa de ocupación de las próximas 8 semanas, descrito abajo.
 
 ### 5. ¿Cómo evoluciona?
 
@@ -123,17 +123,65 @@ Cuatro cifras arriba de la pantalla, siempre visibles:
 
 ---
 
-## Capacidad utilizada
+## ¿Quién puede recibir más trabajo?
 
-*[Captura pendiente: panel Capacidad utilizada (04-capacidad-utilizada)]*
+*[Captura pendiente: mapa de ocupación de las próximas 8 semanas (01-mapa-8-semanas)]*
 
-Este panel aparece solo si tiene permiso para consultar **Capacidad de terceros y planta**. Muestra qué tan cargada está la capacidad de su planta, en tres partes:
+Este panel aparece solo si tiene permiso para consultar **Capacidad de terceros y planta**. Responde a una pregunta: **¿a quién le puedo mandar trabajo?**
+
+Arriba verá una frase con la respuesta, por ejemplo: «2 responsables están llenos esta semana.», «Nadie está lleno hoy, pero 3 se llenan en las próximas semanas.» o «Todos tienen espacio en las próximas 8 semanas.». Debajo está el mapa de ocupación.
+
+Con el control **Esta semana | Próximas 8 semanas** elige la vista. La vista que se abre primero es **Próximas 8 semanas**.
+
+### Próximas 8 semanas (mapa de ocupación)
+
+Así se lee el mapa:
+
+- **Cada fila es un responsable**: un taller externo o un área de la planta. Los más ocupados quedan arriba.
+- **Cada columna es una semana**, con la fecha de su lunes (por ejemplo, «7 dic»). La semana actual dice **Esta semana** y está resaltada.
+- **Cada casilla** muestra el estado, el porcentaje de la capacidad de esa semana que ya está asignado y un ícono. Por ejemplo: «Lleno · 118 %».
+- A la izquierda de cada fila, una frase resume lo que pasa con ese responsable: «Lleno hasta el 20 dic», «Se llena el 7 dic», «Casi lleno desde el 14 dic», «Libre hoy» o «Libre las 8 semanas».
+
+Los estados:
+
+| Estado | Cuándo aparece |
+|--------|----------------|
+| **Libre** | Menos de 80 % asignado. |
+| **Casi lleno** | Desde 80 % y menos de 100 %. |
+| **Lleno** | Desde 100 %. |
+| **Sin capacidad cargada** | El responsable no tiene capacidad vigente para esa semana. |
+| **No trabaja** | Esa semana no tiene días hábiles para ese responsable. |
+| **Por orden de llegada** | Ese responsable se asigna por orden de llegada: no se mide por semanas. Su fila muestra el texto «Por orden de llegada: no se mide por semanas». |
+
+Cada estado tiene su ícono y su trama, además del texto: no depende solo del color. Los 80 % y 100 % son los umbrales de su compañía (vea [Umbrales de las alertas](capacidad-terceros.md#umbrales-de-las-alertas)).
+
+**Ver el detalle de una casilla:** pase el cursor sobre ella, tóquela o muévase con las flechas del teclado. Debajo del mapa aparece el detalle, por ejemplo: «Taller Uno · semana del 7 dic: Lleno, 118 % ocupado.»
+
+**Ver como tabla:** pulse **Ver como tabla** para ver lo mismo en una tabla, con el estado escrito en cada celda. Pulse **Ver como mapa** para volver al mapa.
+
+**Más responsables:**
+
+- El panel muestra los **10** responsables más ocupados.
+- Si hay más con capacidad, pulse **Ver los N con capacidad**. Se abre una lista con hasta **50** responsables, los más ocupados primero. Dentro puede buscar por nombre o marcar **Solo los que se llenan**.
+
+**Responsables sin capacidad:** no tienen casillas. Aparecen al pie como «N sin capacidad cargada». Pulse **Ver cuáles** para abrir [Capacidad de terceros y planta](capacidad-terceros.md) con el filtro de los que no tienen capacidad.
+
+Qué ve el panel en cada caso:
+
+| Estado | Qué ve |
+|--------|--------|
+| Cargando | «Calculando el espacio de cada responsable…» |
+| Vacío | «Aún no hay capacidad cargada.». Si tiene permiso para crear capacidad, aparece el botón **Ir a cargar capacidad**. |
+| Error | «No pudimos calcular el espacio de los responsables.» con el botón **Reintentar**. Los demás paneles siguen disponibles. |
+| Sin permiso de Capacidad | El panel no aparece y el panel vecino ocupa todo el ancho. |
+
+### Esta semana
+
+Muestra cuánto de la capacidad de la planta está ocupado hoy, en tres partes:
 
 - **Medidor de la compañía**: el porcentaje de uso de toda la capacidad. Es verde mientras está por debajo del 80 %, ámbar desde el 80 % y rojo desde el 100 %. Debajo dice cuántos recursos tienen capacidad y cuántos no tienen definida.
 - **Desglose**: compañía, planta y terceros, cada uno con su barra. Las marcas de 80 % y 100 % le ayudan a ver el estado.
 - **Referencia**: cuántos puntos subió o bajó frente a la semana anterior. Si todavía no hay datos de la semana anterior, verá «Sin referencia de la semana anterior.».
-
-Pulse **Ver la capacidad de cada recurso** para abrir [Capacidad de terceros y planta](capacidad-terceros.md).
 
 Si todavía no hay capacidad definida, verá: «Aún no hay capacidad definida: créala en Maestros › Capacidad de terceros y planta.».
 
@@ -180,8 +228,36 @@ Cada serie se muestra según su opción:
 
 - Unidades terminadas, y entradas y salidas: **Consultar** en **Movimientos de producción**.
 - Cumplimiento, comparativos por operación y por responsable: **Consultar** en **Estados de las órdenes**.
+- Ocupación mensual (M8): **Consultar** en **Estados de las órdenes** y en **Capacidad de terceros y planta**. Sin los dos permisos, la sección no aparece.
 
 Una serie sin permiso no aparece. Si no tiene permiso para ninguna serie, verá: «Sin acceso a los indicadores mensuales».
+
+---
+
+## Ocupación mensual (M8)
+
+*[Captura pendiente: ocupación mensual M8 con sus líneas de Casi lleno y Lleno (06-m8-ocupacion)]*
+
+En la vista mensual ampliada, debajo de los demás indicadores, aparece **¿Qué tan ocupados estuvieron los responsables cada mes?** (indicador M8). Muestra, mes a mes, el porcentaje promedio de la capacidad de la planta que estuvo ocupado.
+
+- **Una barra por mes.** Dos líneas de referencia la ayudan a leer: **Casi lleno · 80 %** y **Lleno · 100 %**. Una barra por encima de la línea de Lleno es un mes lleno.
+- **La frase de arriba** dice cuál fue el mes más ocupado, por ejemplo: «Octubre fue el mes más ocupado: 95 %.». Si el mes en curso ya tiene datos, también dice cómo va: «Noviembre va en 93 % a la fecha. Son cifras aproximadas.».
+- **Meses pasados** llevan la etiqueta **aprox.**: son cifras aproximadas.
+- **Mes en curso** lleva la etiqueta **a la fecha**, con trama y borde discontinuo. Sus cifras llegan hasta hoy, no al cierre del mes.
+- **Meses sin capacidad vigente** no aparecen.
+- **Primeros meses:** pueden salir más bajos que lo real. Llevan un aviso, porque hay menos registros.
+- **Detalle:** pase el cursor sobre un mes o tóquelo. Verá, por ejemplo: «Octubre: Casi lleno, 95 % ocupado en promedio, con 14 responsables medidos. Cifra aproximada.».
+- **Ver como tabla:** muestra Mes, Ocupado, Estado, Responsables medidos y el dato (aprox., a la fecha o puede estar por debajo de lo real).
+
+**Límites de esta cifra.** Siempre están visibles debajo del gráfico:
+
+- Es una cifra **aproximada**, calculada hacia atrás.
+- Usa la **capacidad de hoy** para todos los meses, y el **rendimiento general** de la compañía.
+- Solo se calcula con los **últimos 12 meses** de historial.
+- Solo cuenta a algunos responsables: por ejemplo, «Solo cuenta 14 de 116 responsables».
+- Los primeros meses salen más bajos de lo real, porque hay menos registros.
+
+Si todavía no hay capacidad cargada, verá: «Aún no hay capacidad cargada.» con la explicación de cómo cargarla.
 
 ---
 
@@ -210,6 +286,7 @@ El **modo monitor** muestra el Inicio a pantalla completa, sin menús, para una 
 - Los indicadores quedan **fijos** arriba.
 - Los paneles **rotan** en el orden de las bandas: alertas, OP atrasadas, entregas, cumplimiento, operaciones, producción, responsables, capacidad y las dos diapositivas mensuales.
 - Cada diapositiva muestra **un solo panel grande**. La diapositiva de capacidad solo aparece con su permiso.
+- En la diapositiva **¿Quién puede recibir más trabajo?** el mapa muestra los 7 responsables más ocupados y la fila «Por orden de llegada». No tiene **Ver como tabla**, ni detalle al pasar el cursor, ni la lista completa: eso está en el Inicio. Las letras son grandes para verse desde lejos.
 - Las diapositivas mensuales muestran un gráfico grande, sin selectores ni **Ver detalle**.
 
 ### Parámetros de la dirección
@@ -278,6 +355,9 @@ Esta sección describe una instalación típica con un equipo pequeño conectado
 | «No se pudo cargar este panel» | Los demás paneles siguen disponibles. Pulse **Reintentar**. |
 | «Sin conexión: se muestran los últimos datos recibidos.» | Revise su conexión. Los datos son los últimos recibidos. |
 | «Aún no hay capacidad definida…» | Cree la capacidad de sus talleres en [Capacidad de terceros y planta](capacidad-terceros.md). |
+| «Aún no hay capacidad cargada.» | Cargue la capacidad de sus responsables en [Capacidad de terceros y planta](capacidad-terceros.md). Con permiso para crear, el botón **Ir a cargar capacidad** lo lleva allí. |
+| «N sin capacidad cargada» | Esos responsables no tienen capacidad vigente. Pulse **Ver cuáles** para revisarlos. |
+| «No pudimos calcular el espacio de los responsables.» | Pulse **Reintentar**. Los demás paneles siguen disponibles. |
 | «Sin referencia de la semana anterior.» | Es normal al empezar. La referencia aparece cuando hay datos de la semana anterior. |
 | «Configure el sistema para que no apague la pantalla.» | Configure el equipo para que no se suspenda. |
 | «Monitor desconectado» | Pulse **Iniciar sesión**. |
@@ -309,6 +389,18 @@ Porque todavía no hay unidades terminadas para comparar. Vuelva a mirar más ta
 ### ¿Por qué un mes dice «muestra baja»?
 
 Porque tuvo menos de 10 entregas. Su porcentaje de cumplimiento no es tan estable como el de un mes con más entregas.
+
+### ¿Por qué un responsable sale como «Por orden de llegada»?
+
+Porque se asigna por orden de llegada, no por semanas de capacidad. Por eso no tiene porcentaje ni casillas por semana.
+
+### ¿Por qué los meses pasados dicen «aprox.»?
+
+Porque la ocupación mensual se calcula hacia atrás, con la capacidad de hoy y el rendimiento general. Es una cifra para ver la tendencia, no un cierre contable. Vea los límites en [Ocupación mensual (M8)](#ocupación-mensual-m8).
+
+### ¿Por qué no veo el panel de quién puede recibir más trabajo?
+
+Porque su perfil no tiene **Consultar** en **Capacidad de terceros y planta**. Sin ese permiso, el panel no aparece.
 
 ---
 

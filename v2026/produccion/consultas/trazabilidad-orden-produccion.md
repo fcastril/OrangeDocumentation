@@ -109,6 +109,24 @@ Muestra los **movimientos de producción por operación**: cuándo y quién entr
 
 Debajo aparece la tabla de **saldos al corte**, por operación y responsable, con el saldo pendiente de cada uno. Esta tabla es el origen de lo que puede trasladar: vea [Movimientos de Producción](../movimientos/traslados-produccion.md).
 
+*[Captura pendiente: insignia de ocupación en Operaciones (07-insignia-operaciones)]*
+
+**Insignia de ocupación del responsable.** Junto al nombre del responsable de cada operación puede aparecer una insignia con su ocupación de hoy, por ejemplo «Lleno · 118 %». Solo aparece si:
+
+- tiene permiso para consultar **Capacidad de terceros y planta**;
+- la operación **todavía tiene saldo pendiente** en esta orden;
+- el responsable tiene capacidad cargada y no se asigna por orden de llegada.
+
+Si no se cumplen estas condiciones, la fila no muestra insignia.
+
+| Insignia | Qué significa |
+|----------|---------------|
+| **Libre · N %** | Tiene menos del 80 % de su tiempo ocupado: tiene espacio para recibir más trabajo. |
+| **Casi lleno · N %** | Tiene entre el 80 % y menos del 100 % ocupado. |
+| **Lleno · N %** | Tiene el 100 % o más ocupado. |
+
+**Ayuda de la insignia:** pase el cursor sobre ella, llegue con el teclado o tóquela, y verá una explicación, por ejemplo: «Taller Uno tiene ocupado el 118 % de su tiempo. Se muestra mientras la operación no ha terminado.». Para cerrarla, pulse Esc o toque fuera de ella. Para ver la capacidad completa, vea [Capacidad de terceros y planta](../capacidad-terceros.md).
+
 Si la orden no tiene movimientos de producción, verá: «No hay movimientos de producción de esta orden a la fecha de corte.».
 
 ### Histórico de Observaciones
@@ -167,6 +185,10 @@ Porque el estado, el avance y los saldos se calculan **a esa fecha**. Con una fe
 ### ¿Qué significa «Avance al corte»?
 
 Es el porcentaje de la orden que ya avanzó a la fecha de corte, con su semáforo. Vea la explicación del semáforo en [Estado de las Órdenes de Producción](estados-orden-produccion.md).
+
+### ¿Por qué no veo la insignia de ocupación en Operaciones?
+
+Puede faltar una de estas condiciones: permiso para consultar **Capacidad de terceros y planta**, saldo pendiente en la operación, capacidad cargada para ese responsable, o que el responsable se asigne por orden de llegada. Vea [Operaciones](#operaciones).
 
 ### ¿Por qué una pestaña dice que no hay acceso?
 

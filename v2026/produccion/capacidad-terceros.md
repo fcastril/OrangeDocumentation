@@ -288,6 +288,38 @@ Use el botón de exportar para descargar el listado en Excel (requiere el permis
 
 ---
 
+## Avisos en la campana (alertas críticas)
+
+*[Captura pendiente: aviso de la campana por una alerta crítica (09-campana-aviso)]*
+
+Las alertas críticas también llegan como **aviso** a la campana de notificaciones de la barra superior (vea [Notificaciones](../Generales/notificaciones.md)). El aviso no llega al instante: se revisa cada pocos minutos. Solo avisan las dos alertas **críticas**:
+
+- **Lleno**: el taller o el área llega al 100 % de su ocupación.
+- **Liberación después de la entrega**: el recurso termina su carga después de la fecha de entrega de una de sus órdenes.
+
+Las demás alertas (Casi lleno, subutilización, lotes, vigencia, etc.) no avisan por la campana.
+
+**Cuándo avisa:**
+
+- Avisa **una vez** cuando la alerta crítica se activa. Mientras siga activa, no vuelve a avisar por ese mismo recurso.
+- La alerta se considera resuelta cuando la ocupación baja unos puntos por debajo del umbral (por defecto, baja del 95 % en el caso de Lleno; vea [Umbrales de las alertas](#umbrales-de-las-alertas)). Al resolverse, queda lista: si vuelve a activarse, avisa otra vez.
+- No hay aviso de «recuperado» cuando la alerta se apaga.
+
+**A quién llega:** a los usuarios de su compañía que pueden **consultar** **Capacidad de terceros y planta**.
+
+**Qué dice el aviso.** Tiene cuatro partes:
+
+1. **Título**: el responsable y su ocupación, por ejemplo «Taller Uno no tiene margen: 118 % ocupado».
+2. **Cuerpo**: cuántos días de trabajo de más tiene y cuándo queda libre, con lo que debe hacer. Por ejemplo: «Tiene 3 días de trabajo de más y queda libre el 16 dic. Revise sus órdenes y pase trabajo a un responsable con espacio, o mueva las fechas de entrega.».
+3. **Enlace**: al pulsarlo se abre esta misma pantalla, Capacidad de terceros y planta, con ese responsable resaltado.
+4. **Hora**: cuándo llegó el aviso.
+
+**Al abrir el enlace:** la lista se filtra por el nombre del responsable, queda resaltado y aparece el aviso «Aviso de la campana: se resaltó Taller Uno.». Para volver a ver la lista completa, borre el texto del buscador. Si el responsable ya no está en la lista, verá «El responsable del aviso ya no está en la lista.».
+
+**Activación:** la campana de capacidad viene **apagada** por defecto. Su administrador técnico la enciende. Si no recibe estos avisos, consulte con soporte.
+
+---
+
 ## Cambios de otros usuarios (en vivo)
 
 Si otra persona cambia un recurso, verá el aviso: «Otra persona cambió recursos: el listado se refrescó.». La lista se actualiza sola. Revise sus cambios antes de guardar.
@@ -328,6 +360,14 @@ Se guarda como una versión nueva. La versión anterior se conserva, y el histó
 ### ¿Puedo cambiar la unidad de tiempo de un recurso?
 
 No se elige en el formulario. La unidad viene de la configuración de su compañía (y de la operación, si tiene una propia).
+
+### ¿Por qué no me llegan los avisos de la campana de capacidad?
+
+Revise que tenga permiso para **consultar** **Capacidad de terceros y planta**: solo a esos usuarios llegan los avisos. Si aun así no llegan, la campana puede estar apagada en su compañía: consulte con soporte.
+
+### ¿Qué pasa si el aviso no encuentra el taller?
+
+Si aparece «El responsable del aviso ya no está en la lista.», el responsable ya no figura en esta pantalla. Busque su nombre en la lista; si no aparece, consulte con soporte.
 
 ---
 
