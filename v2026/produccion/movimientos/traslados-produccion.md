@@ -173,18 +173,20 @@ Si el responsable de destino es un taller o un área con **capacidad registrada*
 
 El resumen muestra:
 
-- **Capacidad**: lo que el taller puede producir, por ejemplo «252 unidades por día». La unidad es la de su compañía.
+- **Capacidad**: lo que el taller puede producir, por ejemplo «252 unidades por día». La unidad es la de su compañía. Si el taller tiene una **capacidad propia para la operación de destino** (la excepción por operación de [Capacidad de terceros y planta](../capacidad-terceros.md#excepción-por-operación)), el resumen mide con esa; si no la tiene, usa la capacidad general del taller. Cuando mide con la de la operación, la unidad de tiempo es la de esa operación.
 - **Carga actual**: lotes y unidades que tiene en proceso.
 - **Días de carga** y **Libre después de este traslado**: cuándo queda libre el taller si recibe este traslado.
 - **Ocupado**: por ejemplo, «52 % → 71 %» (antes y después de este traslado), con dos barras. El texto dice lo mismo que las barras.
 - **Este traslado suma** las unidades y los días que agrega.
 
+Los umbrales de Casi lleno y Lleno son los de su compañía (vea [Umbrales de las alertas](../capacidad-terceros.md#umbrales-de-las-alertas)).
+
 Si hay algo que revisar, verá **advertencias** debajo. Cada advertencia tiene su severidad, escrita con texto:
 
 | Severidad | Cuándo aparece |
 |-----------|----------------|
-| **Importante** | El taller queda en **Lleno** (100 % o más). |
-| **Aviso** | **Casi lleno** (80 % o más); el taller queda ocupado después de la fecha de entrega de la orden; más lotes de los que admite a la vez; un lote fuera de lo normal; la capacidad venció. |
+| **Importante** | El taller queda en **Lleno** (desde el umbral de Lleno de su compañía, 100 % por defecto). |
+| **Aviso** | **Casi lleno** (desde el umbral de Casi lleno, 80 % por defecto); el taller queda ocupado después de la fecha de entrega de la orden; más lotes de los que admite a la vez; un lote fuera de lo normal; la capacidad venció. |
 | **Información** | La unidad de la capacidad cambió; el taller no tiene capacidad; no hay historia suficiente para sugerir valores; o es un recurso interno en modo cola. |
 
 Se muestran hasta tres advertencias. Pulse **Ver N más** para ver el resto.
@@ -195,7 +197,7 @@ Otros estados del resumen:
 
 - **Sin advertencias de capacidad.**: el taller está **Libre**.
 - **Recurso sin capacidad**: aparece con el aviso y el botón **Configurar capacidad** (solo si tiene permiso para cambiarla).
-- **Modo cola** (área interna): no muestra porcentaje. Dice, por ejemplo, «101 lotes en cola, el más viejo 47 días».
+- **Modo cola** (área interna, que recibe el trabajo **por orden de llegada**): no muestra porcentaje. Dice, por ejemplo, «101 lotes en cola, el más viejo 47 días».
 - **Calculando la capacidad del taller…**: mientras calcula.
 - **No pudimos calcular la capacidad ahora. Puedes guardar el traslado igual.**: pulse **Reintentar** o guarde sin esperar.
 

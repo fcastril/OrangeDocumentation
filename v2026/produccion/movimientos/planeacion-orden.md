@@ -33,6 +33,8 @@ La revisión es una **ayuda**. Nunca impide guardar la orden.
 
 La pestaña **Detalle** es el formulario de siempre, sin cambios. La pestaña **Planeación** es la revisión.
 
+**Ayuda:** el botón de ayuda del formulario abre el manual que corresponde a la pestaña en la que está. Estando en **Planeación**, abre esta guía; en **Detalle**, abre el manual de [Órdenes de Producción](ordenes-produccion.md).
+
 ---
 
 ## Permisos
@@ -102,7 +104,10 @@ Debajo de la fecha, el **veredicto** resume la revisión en una frase. Algunos e
 | **Se puede producir a tiempo si llegan las compras.** | Hay lugar en la planta y algún material llega por compra antes de necesitarlo. |
 | **Alcanza la planta, pero faltan materiales.** | Hay lugar en la planta, pero hace falta algún material. |
 | **Hay lugar en la planta; no podemos revisar los materiales.** | Falta un dato de inventario para revisar los materiales. |
-| **Se puede producir, pero la planta queda casi llena.** | Hay lugar, pero una operación queda con poca holgura. |
+| **Se puede producir, pero la planta queda casi llena.** | Hay lugar, pero una operación queda con poco espacio libre. |
+| **Faltan materiales y la planta queda casi llena.** | Hace falta comprar y, además, una operación queda casi llena. |
+| **Los materiales alcanzan, pero la planta trabaja por cola.** | Algún responsable recibe el trabajo por orden de llegada: la orden entra detrás de otros lotes y no se puede asegurar la fecha. |
+| **Faltan materiales y la planta trabaja por cola.** | Hace falta comprar y, además, la planta recibe por orden de llegada. |
 | **Los materiales alcanzan, pero la planta no.** | La planta está llena en la fecha elegida. |
 | **Faltan materiales y la planta no alcanza.** | Hace falta comprar y, además, la planta está llena. |
 | **No podemos asegurar que se pueda producir a tiempo.** | Faltan datos para dar una respuesta segura. |
@@ -134,13 +139,13 @@ Muestra cómo queda cada operación de la ruta de la referencia si la orden arra
 
 | Estado | Qué significa |
 |--------|---------------|
-| **Libre** | La operación está ocupada menos del 80 %. |
-| **Casi lleno** | Está ocupada del 80 % hasta menos del 100 %. |
-| **Lleno** | Está ocupada el 100 % o más. |
+| **Libre** | La operación está ocupada menos del límite de Casi lleno (80 % por defecto). |
+| **Casi lleno** | Está ocupada desde el límite de Casi lleno hasta menos del de Lleno (80 % y 100 % por defecto). |
+| **Lleno** | Está ocupada desde el límite de Lleno (100 % por defecto). |
 | **Sin capacidad cargada** | Todavía no hay capacidad cargada para esa operación, así que no se puede medir. |
-| **Por cola** | La operación trabaja por orden de llegada: la orden entra detrás de otros lotes. En el Gantt y en la disponibilidad esta misma situación aparece como «Por orden de llegada». |
+| **Por orden de llegada** | La operación trabaja por orden de llegada: la orden entra detrás de otros lotes. Se llama igual en el Gantt, en el Inicio y en los traslados. |
 
-Los porcentajes de «Casi lleno» y «Lleno» se pueden cambiar en [Capacidad de terceros y planta](../capacidad-terceros.md#umbrales-de-las-alertas).
+Los límites de «Casi lleno» y «Lleno» son los umbrales de su compañía y se pueden cambiar en [Capacidad de terceros y planta](../capacidad-terceros.md#umbrales-de-las-alertas).
 
 La tabla tiene estas columnas:
 
