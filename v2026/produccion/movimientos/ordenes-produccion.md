@@ -188,6 +188,28 @@ Si no se puede calcular, verá uno de estos mensajes. En todos los casos puede e
 
 ---
 
+## Planeación de la orden
+
+Antes de lanzar una orden puede **planearla**: escribir una fecha de arranque futura y revisar si la planta tiene lugar y si alcanzan los materiales. Una orden **planeada** no usa la planta ni los materiales todavía; **empieza a caminar cuando se lanza** (con **Iniciar producción**).
+
+En el formulario de la orden aparecen dos pestañas:
+
+- **Detalle**: el formulario de siempre, sin cambios.
+- **Planeación**: la revisión. Aparece solo con permiso de **Consultar** en Órdenes de Producción y en Capacidad de terceros y planta; el acordeón de **Materiales** requiere, además, Consultar en Disponibilidad de Inventarios.
+
+En la pestaña **Planeación** encuentra:
+
+- **¿Cuándo piensas arrancarla?**: es la **Fecha Orden** del Detalle y se guarda con la orden. Tiene los atajos **Hoy** y **Próximo lunes**.
+- **El veredicto**: una frase que resume si se puede producir a tiempo.
+- **Cuándo conviene lanzarla**: la fecha más temprana desde la que la orden tiene todo disponible.
+- Tres acordeones: **Planta** (ocupación de cada operación), **Materiales** (qué alcanza, qué llega por compra a tiempo y qué falta) y **Entrega** (la fecha de entrega sugerida con la planta).
+
+La revisión es una ayuda: **nunca impide guardar la orden**.
+
+Para leer cada parte, sus estados, los límites de la primera versión y las preguntas frecuentes, vea [Planeación de la orden](planeacion-orden.md).
+
+---
+
 ## Ver y editar una orden
 
 Puede **editar** una orden si se cumplen **las tres condiciones**:
@@ -300,6 +322,10 @@ Sí, mientras la orden se pueda editar. La fecha sugerida es solo una ayuda: lo 
 ### ¿Por qué no aparece la fecha sugerida?
 
 Revise el mensaje que aparece junto al botón. Casi siempre falta la configuración de minutos productivos por día, o las operaciones no tienen tiempo estándar. Escriba la fecha a mano: la orden se puede guardar igual.
+
+### ¿Por qué no veo la pestaña Planeación?
+
+Necesita el permiso de **Consultar** en Órdenes de Producción y en Capacidad de terceros y planta. Si además falta **Disponibilidad de Inventarios**, verá la planta pero no el acordeón de Materiales. Vea [Planeación de la orden](planeacion-orden.md#preguntas-frecuentes).
 
 ### ¿Por qué no aparece el botón Iniciar producción?
 

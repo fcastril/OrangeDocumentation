@@ -25,6 +25,10 @@ Desde esta pantalla puede:
 
 ---
 
+> **Nota: planear una orden con esta capacidad.** Al crear o editar una orden de producción, la pestaña **Planeación** usa esta misma capacidad para decir si la planta tiene lugar en la fecha de arranque, desde cuándo queda libre cada operación y cuándo conviene lanzar la orden. Vea [Planeación de la orden](movimientos/planeacion-orden.md).
+
+---
+
 ## Qué es la capacidad
 
 Esta sección explica los datos que verá en la pantalla y en el Inicio. No necesita conocer fórmulas para usarlos.

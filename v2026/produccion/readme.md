@@ -24,7 +24,7 @@ Solo aparecen las opciones para las que su perfil tiene el permiso **Consultar**
 
 ## Movimientos
 
-- [Órdenes de Producción](movimientos/ordenes-produccion.md): crear, editar, congelar y descongelar, agregar observaciones, iniciar la producción y eliminar órdenes. Incluye la fecha de entrega sugerida.
+- [Órdenes de Producción](movimientos/ordenes-produccion.md): crear, editar, congelar y descongelar, agregar observaciones, iniciar la producción y eliminar órdenes. Incluye la fecha de entrega sugerida y la [Planeación de la orden](movimientos/planeacion-orden.md): revisar la planta y los materiales antes de lanzarla.
 - [Movimientos de Producción](movimientos/traslados-produccion.md): registrar lo que pasa de una operación a otra, con la capacidad del taller destino, la fecha de entrega sugerida y la entrega real de la operación de origen. Incluye editar, anular, imprimir y consultar los saldos disponibles.
 
 ## Consultas/Reportes
