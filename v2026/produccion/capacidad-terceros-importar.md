@@ -54,7 +54,7 @@ El archivo se lee en su navegador. Mientras lo lee, verá «Leyendo el archivo�
 | **Capacidad de trabajo** | Solo si el trabajo se mide por tiempo estándar. |
 | **Lotes máximos** | Número entero de lotes a la vez. |
 | **Unidades pendientes máx.** | Tope de unidades pendientes (opcional). |
-| **Vigente desde** | Fecha desde la que rige la capacidad. Use aaaa-mm-dd o dd-mm-aaaa. |
+| **Vigente desde** | Fecha desde la que rige la capacidad. Use aaaa-mm-dd; si la deja vacía, se toma hoy. |
 | **Motivo** | Por qué se carga (opcional). |
 
 Debe haber al menos **rendimiento** o **lotes máximos** en cada fila. Los decimales pueden llevar coma o punto.
@@ -86,7 +86,7 @@ Use el filtro **Filas a mostrar** para ver **Todas** o solo las **Con error**. E
 
 - «El NIT no existe en Terceros: créalo primero.»
 - «Falta el rendimiento o los lotes simultáneos.»
-- «La fecha no se entiende: «…». Use aaaa-mm-dd.»
+- «La fecha no se entiende: «…». Usa aaaa-mm-dd.»
 
 Para corregir las filas con error, haga clic en **Descargar errores**. Se descarga un Excel solo con esas filas y su motivo. Corríjalas en su archivo y vuelva a elegirlo.
 
@@ -104,9 +104,9 @@ Si otra persona cambió recursos o capacidades mientras usted revisaba, verá: �
 
 Verá el resumen de lo que pasó:
 
-> Se importaron: 4 creadas y 2 actualizadas; 1 quedó sin importar.
+> Se importaron: 4 creadas y 2 actualizadas; 2 quedaron sin importar.
 
-Si una fila quedó sin importar, use **Descargar errores** para verla con su motivo. Use **Importar otro archivo** para cargar otro.
+Si alguna fila quedó sin importar, use **Descargar errores** para verla con su motivo. Use **Importar otro archivo** para cargar otro.
 
 ---
 
