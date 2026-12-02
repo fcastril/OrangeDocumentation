@@ -35,8 +35,12 @@ Este manual no incluye imágenes: cada pantalla tiene su propio manual, con sus 
 
 Estos manuales describen pantallas de Contabilidad que se habilitan en esta etapa. Si una opción no aparece en su menú, su pantalla todavía no está disponible para su compañía.
 
+- **Movimientos**
+  - [Importar asientos contables](asientos-importar.md): carga de asientos desde Excel, con vista previa y todo o nada.
 - **Consultas/Reportes**
-  - [Auxiliar contable](auxiliar-contable.md): movimientos y saldos por cuenta y tercero en un rango de fechas, con Excel y PDF.
+  - [Balance de prueba](balance-prueba.md): saldos por cuenta por período, en vista General, Por tercero o Por centros de costo, con Excel y PDF.
+  - [Mis reportes](mis-reportes.md): bandeja de informes generados en segundo plano. Disponible cuando el administrador la habilite.
+  - [Auxiliar contable](auxiliar-contable.md): movimientos y saldos por cuenta y tercero en un período contable, con Excel y PDF.
   - [Movimiento contable](movimiento-contable.md): líneas del libro por tipo de movimiento, tercero, cuenta, centro de costos y documento de referencia, con Excel.
 - **Maestros**
   - [Comprobantes](comprobantes.md): tipos de comprobante contable de la compañía.
