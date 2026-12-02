@@ -13,6 +13,7 @@ Esta pantalla le permite:
 - Buscar los asientos y ver su estado (**Abierta**, **Cerrada** o **Anulada**).
 - Ver el detalle de un asiento, con sus líneas y sus totales.
 - Crear un asiento, con sus líneas, y guardarlo.
+- Crear asientos de cartera de cliente o de proveedor, con su valor cartera, sus días de plazo y su vencimiento (ver [Asientos con cartera](#asientos-con-cartera)).
 - Editar un asiento abierto, o uno cerrado si su usuario tiene el permiso de editar documentos cerrados.
 - Adjuntar documentos al asiento (PDF, imágenes, Word o Excel).
 - Cerrar un asiento cuando cuadra.
@@ -21,7 +22,7 @@ Esta pantalla le permite:
 
 El listado también muestra movimientos contables de otros módulos, como Ventas o Tesorería. Esos solo se pueden ver; ver la sección «Movimientos de otros módulos», más abajo.
 
-> **Importante:** crear, editar, cerrar, eliminar y adjuntar documentos solo funciona en las compañías donde la escritura de asientos esté habilitada. Si su compañía no la tiene, la pantalla lo indica con el mensaje *«La escritura de asientos aún no está habilitada en este entorno»* y no se guarda nada. En ese caso puede consultar los asientos y sus adjuntos, pero no cambiarlos.
+> **Importante:** un asiento cerrado no se cambia sin el permiso de editar documentos cerrados. Un asiento eliminado no se puede recuperar.
 
 Para importar asientos desde Excel, use la importación de asientos (opción 239, en Configuración › Importaciones). Se describe aparte.
 
@@ -89,12 +90,10 @@ Un asiento de otro módulo se muestra del mismo modo, pero sin botones para camb
 
 ## Crear un asiento
 
-> Esta sección requiere que la escritura de asientos esté habilitada en su compañía (ver la nota al inicio).
-
 1. Pulse **Crear asiento contable**.
 2. Elija el **Tipo de movimiento**. Solo aparecen los tipos de asiento autorizados para su usuario.
 3. Revise la **Fecha**. Debe estar en un período abierto. Si no lo está, la pantalla lo indica y no se puede guardar.
-4. Escriba el **Documento Referencia** (hasta 20 caracteres). Si lo deja vacío, se guarda el código del tipo y el consecutivo. El **Consecutivo** se asigna al guardar.
+4. Escriba el **Documento Referencia** (hasta 20 caracteres). Si lo deja vacío, se guarda el código del tipo y el consecutivo. En los tipos de cartera es obligatorio (ver [Asientos con cartera](#asientos-con-cartera)). El **Consecutivo** se asigna al guardar.
 5. Escriba las **Observaciones** (hasta 200 caracteres).
 6. En **Agregar Detalle**, elija la **Cuenta Contable** y complete la línea:
    - **Tercero**, si la cuenta lo exige.
@@ -115,6 +114,18 @@ Al agregar una línea nueva, la pantalla **conserva el Documento Referencia y el
 
 ![Crear asiento cuadrado](recursos/img/asientos-contables/04-crear-cuadrado.png)
 
+### Tercero y documento de las líneas
+
+Al agregar una línea, la pantalla completa el **Tercero** y el **Documento Referencia** de la línea, solo si la cuenta contable los pide:
+
+- En un asiento de **proveedor**, el tercero es el proveedor del encabezado.
+- En un asiento de **cliente**, el tercero es el cliente de la sucursal del encabezado.
+- El **Documento Referencia** de la línea toma el del encabezado.
+
+Puede cambiar cualquiera de estos datos en la línea. Si después cambia el encabezado (por ejemplo, el proveedor, la sucursal o el documento de referencia), la pantalla actualiza las líneas que usted no haya editado a mano.
+
+[captura pendiente: asientos-contables-lineas-precargadas]
+
 ### Reglas de las líneas
 
 Las reglas dependen de la cuenta contable:
@@ -132,6 +143,52 @@ El sistema también valida estas reglas al guardar. Si una línea no cumple, la 
 ### Guardar un asiento descuadrado
 
 Puede **guardar** un asiento aunque sus débitos y créditos no sean iguales: queda **abierto** y puede terminarlo después. Lo que no se puede es **cerrarlo** descuadrado (ver [Cerrar](#cerrar)).
+
+## Asientos con cartera
+
+Algunos tipos de movimiento llevan **cartera**: el asiento queda ligado a un cliente o a un proveedor, y su valor se usa en los reportes de cartera y en los recibos de caja y los egresos (opción 73). Los campos de cartera solo aparecen cuando el tipo elegido los usa. Los demás tipos no cambian.
+
+### Asiento de cliente
+
+Al elegir un tipo de cartera de cliente aparecen estos campos:
+
+- **Documento Referencia**: obligatorio.
+- **Cliente**: sirve solo para elegir la sucursal. No se guarda.
+- **Sucursal de cliente**: obligatoria. Se guarda esta sucursal, y el tercero del asiento es el cliente de la sucursal.
+- **Valor Cartera**: obligatorio. Puede ser 0, con hasta 4 decimales. No se aceptan valores negativos.
+- **Días de plazo** y **Fecha de vencimiento** (ver abajo).
+
+El **vendedor** no se elige: es el vendedor de la sucursal. Si ese vendedor está inactivo, el asiento se guarda sin vendedor. Si el cliente de la sucursal está inactivo, la pantalla no guarda nada: elija otra sucursal.
+
+[captura pendiente: asientos-contables-cartera-cliente]
+
+### Asiento de proveedor
+
+Al elegir un tipo de cartera de proveedor aparecen estos campos:
+
+- **Documento Referencia**: obligatorio.
+- **Proveedor**: obligatorio.
+- **Comprador**: obligatorio.
+- **Valor Cartera**: obligatorio, igual que en cliente.
+- **Días de plazo** y **Fecha de vencimiento** (ver abajo).
+
+[captura pendiente: asientos-contables-cartera-proveedor]
+
+### Días de plazo y fecha de vencimiento
+
+- **Días de plazo**: un número entero de 0 a 3650. Con 0, el vencimiento es la misma fecha del asiento. Si no escribe nada, se guarda 0.
+- **Fecha de vencimiento**: la pantalla la calcula sola como la fecha del asiento más los días de plazo. Es solo para su información.
+
+### En los reportes y en recibos y egresos
+
+- El **Valor Cartera** es la base del asiento en los reportes de cartera.
+- El signo (si el valor suma o resta en la cartera) lo define el **tipo de movimiento**, no lo que se escribe en el asiento.
+- Los **recibos de caja** y los **egresos** (opción 73) se aplican contra el asiento de cartera. El vencimiento es la fecha del asiento más los días de plazo.
+- Un asiento con recibos o egresos aplicados no se puede eliminar (ver [Eliminar](#eliminar)).
+
+### Importación desde Excel
+
+La importación desde Excel todavía no trae los campos de cartera. Un asiento de un tipo con cartera aparece con error en la vista previa de la importación: créelo a mano en esta pantalla.
 
 ## Editar un asiento
 
@@ -191,9 +248,11 @@ Un asiento solo se puede eliminar si cumple todo esto:
 - Su usuario tiene el permiso de **Eliminar**.
 - Su fecha está en un período abierto.
 - No es de un tipo de cierre anual.
-- No tiene otros movimientos asociados.
+- Ningún otro registro depende de él. Por ejemplo, un recibo de caja o un egreso (opción 73) aplicado al asiento lo impide.
 
-Si no cumple, la pantalla indica el motivo y no borra nada. Para eliminar, pulse **Eliminar** y confirme con **Sí**.
+Si no cumple, la pantalla indica el motivo y no borra nada. Si otro registro depende del asiento, verá el mensaje *«No se eliminó el asiento. Motivo: otros registros dependen de él.»* Para eliminar, pulse **Eliminar** y confirme con **Sí**.
+
+[captura pendiente: asientos-contables-eliminar-con-dependientes]
 
 ## Imprimir
 
@@ -221,8 +280,8 @@ Si intenta cambiar uno, la pantalla muestra que el movimiento pertenece a otro m
 
 ## Preguntas frecuentes
 
-**¿Por qué no puedo guardar y la pantalla dice que la escritura no está habilitada?**
-La escritura de asientos todavía no está activa en su compañía. Puede consultar los asientos, pero no guardar. Consulte con su administrador.
+**¿Por qué no puedo guardar el asiento?**
+Revise los mensajes en rojo: indican la línea o el campo que falta o no cumple una regla. Un asiento descuadrado sí se puede guardar, pero no se puede cerrar.
 
 **¿Por qué no veo el tipo de movimiento que necesito?**
 Solo aparecen los tipos de asiento que su usuario tiene autorizados. Pida a su administrador que se lo autorice.
@@ -234,7 +293,19 @@ Revise que tenga al menos una línea, que la suma de débitos sea igual a la de 
 Puede que el asiento esté cerrado y su usuario no tenga el permiso de editar documentos cerrados, o que su fecha esté en un período cerrado, o que no tenga el permiso de **Actualizar**.
 
 **¿Por qué no puedo quitar el asiento?**
-Solo se eliminan asientos abiertos, en período abierto y que no sean de cierre anual. La pantalla indica el motivo.
+Solo se eliminan asientos abiertos, en período abierto y que no sean de cierre anual. Si otros registros dependen de él, como un recibo o un egreso aplicado, la pantalla lo indica con el motivo.
+
+**¿Por qué me pide cliente, sucursal, proveedor o valor cartera?**
+Porque el tipo de movimiento elegido es de cartera. Revise la sección [Asientos con cartera](#asientos-con-cartera).
+
+**¿Por qué no puedo elegir el vendedor?**
+El vendedor se toma de la sucursal del cliente y no se elige en el asiento.
+
+**¿Por qué la fecha de vencimiento no es la que espero?**
+Se calcula como la fecha del asiento más los días de plazo. Cambie los días de plazo o la fecha del asiento.
+
+**¿Puedo importar desde Excel asientos de tipos con cartera?**
+Todavía no. Créelos a mano en esta pantalla.
 
 **Guardé el asiento y no aparece el consecutivo que esperaba.**
 El consecutivo se asigna al guardar. Si otro usuario tomó el mismo número al mismo tiempo, la pantalla no guarda nada: vuelva a guardar para recibir el siguiente.
