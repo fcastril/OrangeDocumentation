@@ -33,7 +33,7 @@ Solo aparecen las opciones para las que su perfil tiene el permiso **Consultar**
 - [Control de Órdenes de Producción](consultas/control-ordenes-produccion.md): las órdenes lanzadas en un rango de fechas, con una fila por variante.
 - [Estado de las Órdenes de Producción](consultas/estados-orden-produccion.md): cuánto falta por producir en cada orden, con semáforo de avance, tiempo pendiente, exportación y, al agrupar por responsable, la utilización de su capacidad.
 - [Resumen de estados](consultas/resumen-estados-orden-produccion.md): el saldo de las órdenes de un tipo de movimiento a una fecha de corte, por orden y operación, o por responsable.
-- [Gantt de producción](consultas/gantt.md): qué tiene asignado cada responsable en cada operación, con fechas de inicio y de entrega, semáforo de entrega y línea de tiempo.
+- [Gantt de producción](consultas/gantt.md): qué tiene asignado cada responsable en cada operación, con fechas de inicio y de entrega, semáforo de entrega, línea de tiempo y la columna «¿Puede recibir más?» para elegir al taller que tiene espacio.
 
 ## Maestros
 

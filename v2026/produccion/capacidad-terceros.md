@@ -47,7 +47,7 @@ La unidad sale de la configuración de Producción y no se elige en el formulari
 | **Eficiencia** | Porcentaje del rendimiento que realmente logra. Por defecto es 100 %. El rendimiento efectivo es el rendimiento por la eficiencia. |
 | **Lotes simultáneos** | Cuántos lotes (órdenes) puede tener a la vez en proceso. |
 | **Carga** | Lo que el recurso tiene en proceso hoy: lotes y unidades. |
-| **Utilización** | Carga frente a capacidad, en porcentaje. |
+| **Ocupado** | Carga frente a capacidad, en porcentaje. |
 | **Libera el** | Fecha en que el recurso termina su carga actual. |
 
 ### La utilización
@@ -61,12 +61,12 @@ La utilización se calcula de dos maneras y se muestra **la mayor**, porque es l
 
 | Estado | Cuándo aparece | Qué hacer |
 |--------|----------------|-----------|
-| **Holgada** | Utilización menor del 80 %. | Puede recibir trabajo. |
-| **Pre-alerta** | Utilización del 80 % o más. | Revise la carga antes de asignarle más. |
-| **Sobrecarga** | Utilización del 100 % o más. | No le asigne más trabajo sin revisar. |
+| **Libre** | Ocupado menor del 80 %. | Puede recibir trabajo. |
+| **Casi lleno** | Ocupado del 80 % o más. | Revise la carga antes de asignarle más. |
+| **Lleno** | Ocupado del 100 % o más. | No le asigne más trabajo sin revisar. |
 | **Sin capacidad** | El recurso no tiene capacidad registrada. | Defina su capacidad, o calibre desde el histórico. No hay porcentaje. |
 
-Los porcentajes de pre-alerta y de sobrecarga se pueden cambiar en [Umbrales](#umbrales-de-las-alertas).
+Los porcentajes de «Casi lleno» y de «Lleno» se pueden cambiar en [Umbrales](#umbrales-de-las-alertas).
 
 ### Por qué a veces sale 0 %
 
@@ -115,7 +115,7 @@ Cada fila es un recurso. Las columnas son:
 | **Lotes máx.** | Lotes simultáneos máximos. |
 | **Vigencia** | Desde cuándo rige la capacidad. Si está vencida, verá el aviso **Vencida**. |
 | **Calibración** | **Confirmada** (la confirmó usted), **Manual** (la escribió a mano), **Sugerida lista** o **Sin definir: sin alerta**. |
-| **Utilización** | Barra con las marcas del 80 % y del 100 %, con el estado escrito. |
+| **Ocupado** | Barra con las marcas del 80 % y del 100 %, con el estado escrito. |
 
 ### Filtros y búsqueda
 
@@ -126,7 +126,7 @@ Cada fila es un recurso. Las columnas son:
 
 ### El aviso de terceros sin capacidad
 
-Cuando hay terceros con saldo en proceso que no tienen capacidad, verá: «N terceros con saldo no tienen capacidad: definirla activa sus alertas de sobrecarga.». Haga clic en **Ver los que faltan** para filtrar la lista y completar esos recursos.
+Cuando hay terceros con saldo en proceso que no tienen capacidad, verá: «N terceros con saldo no tienen capacidad: definirla activa sus alertas de Lleno.». Haga clic en **Ver los que faltan** para filtrar la lista y completar esos recursos.
 
 ---
 
@@ -190,7 +190,7 @@ Con **Ver más valores de referencia** puede ver otras medidas del histórico (m
 ### Cuándo hay sugerencia
 
 - El recurso debe tener **al menos 10 lotes entregados en 12 meses**.
-- Si tiene menos, verá **Sin historia suficiente**. No habrá sugerido y **no habrá alerta de sobrecarga** hasta que capture la capacidad a mano. Sí aparecerá la alerta de «Sin capacidad».
+- Si tiene menos, verá **Sin historia suficiente**. No habrá sugerido y **no habrá alerta de Lleno** hasta que capture la capacidad a mano. Sí aparecerá la alerta de «Sin capacidad».
 - Los lotes que llevan más de 120 días sin cerrar no se cuentan, porque el sistema no puede medirlos bien.
 
 ### Confirmar
@@ -240,8 +240,8 @@ Los umbrales valen para **toda la compañía**. Haga clic en **Umbrales** para c
 
 | Umbral | Valor por defecto | Para qué sirve |
 |--------|-------------------|----------------|
-| **Pre-alerta (% de utilización)** | 80 % | Aviso antes de la sobrecarga. |
-| **Sobrecarga (% de utilización)** | 100 % | Alerta de sobrecarga. |
+| **Casi lleno (% ocupado)** | 80 % | Aviso antes de Lleno. |
+| **Lleno (% ocupado)** | 100 % | Alerta de Lleno. |
 | **Subutilización (%)** | 30 % | Recurso con capacidad confirmada que trabaja muy poco. |
 | **Horizonte de respaldo (jornadas)** | 5 | Plazo que se usa cuando la operación no tiene un plazo normal. |
 | **Vigencia máxima (meses)** | Según la compañía | Cada cuántos meses conviene revisar la capacidad. |
@@ -257,8 +257,8 @@ Las alertas se calculan con los datos del momento. No se guardan. Aparecen en el
 
 | Alerta | Cuándo aparece |
 |--------|----------------|
-| **Pre-alerta** | La utilización llega al 80 %. |
-| **Sobrecarga** | La utilización llega al 100 %. |
+| **Casi lleno** | El ocupado llega al 80 %. |
+| **Lleno** | El ocupado llega al 100 %. |
 | **Liberación después de la entrega** | El recurso termina su carga después de la fecha de entrega de alguna orden que tiene asignada. |
 | **Lotes simultáneos excedidos** | Tiene más lotes en proceso que los lotes simultáneos máximos. |
 | **Con carga y sin capacidad** | Tiene trabajo en proceso y no tiene capacidad registrada. |
@@ -296,7 +296,7 @@ Si otra persona cambia un recurso, verá el aviso: «Otra persona cambió recurs
 |---------|-----------|
 | «Solo puedes consultar…» | Pida a su administrador el permiso **Editar**. |
 | «Este tercero ya es un recurso» | Busque el recurso en el listado y edítelo. |
-| «Sin historia suficiente» | Escriba la capacidad a mano. Hasta entonces no habrá alerta de sobrecarga. |
+| «Sin historia suficiente» | Escriba la capacidad a mano. Hasta entonces no habrá alerta de Lleno. |
 | «Puedes inactivarlo…» | Use **Inactivar en su lugar**. |
 | «El cálculo de capacidad aún no está disponible» | Vuelva a intentar en unos minutos. |
 | «No se pudieron cargar los recursos» | Revise su conexión y pulse **Reintentar**. |

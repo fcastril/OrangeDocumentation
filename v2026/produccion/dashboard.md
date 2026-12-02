@@ -137,7 +137,7 @@ Pulse **Ver la capacidad de cada recurso** para abrir [Capacidad de terceros y p
 
 Si todavía no hay capacidad definida, verá: «Aún no hay capacidad definida: créala en Maestros › Capacidad de terceros y planta.».
 
-Las alertas de capacidad (sobrecarga, liberación después de la entrega y carga sin capacidad) aparecen en **Alertas** y en la carga por responsable. Cada una dice qué pasa, cuánto y qué hacer, y tiene el enlace **Ver el recurso**. Si no hay ningún recurso en alerta, verá «Ningún recurso en alerta.».
+Las alertas de capacidad (Lleno, liberación después de la entrega y carga sin capacidad) aparecen en **Alertas** y en la carga por responsable. Cada una dice qué pasa, cuánto y qué hacer, y tiene el enlace **Ver el recurso**. Si no hay ningún recurso en alerta, verá «Ningún recurso en alerta.».
 
 Vea el manual de [Capacidad de terceros y planta](capacidad-terceros.md) para entender la utilización y los estados.
 

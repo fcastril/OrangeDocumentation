@@ -167,7 +167,7 @@ Debe mover al menos una variante con cantidad mayor que cero. Las operaciones de
 
 ### Capacidad del taller destino
 
-*[Captura pendiente: resumen de capacidad del taller destino en sobrecarga (01-traslado-sobrecarga)]*
+*[Captura pendiente: resumen de capacidad del taller destino en Lleno (01-traslado-sobrecarga)]*
 
 Si el responsable de destino es un taller o un área con **capacidad registrada** en [Capacidad de terceros y planta](../capacidad-terceros.md), verá debajo de la tarjeta **Destino** un resumen de su carga. Aparece solo cuando ya eligió la operación y el responsable de destino, y escribió al menos una cantidad. No tiene botón: se actualiza sola al cambiar el destino o las cantidades.
 
@@ -176,15 +176,15 @@ El resumen muestra:
 - **Capacidad**: lo que el taller puede producir, por ejemplo «252 unidades por día». La unidad es la de su compañía.
 - **Carga actual**: lotes y unidades que tiene en proceso.
 - **Días de carga** y **Libre después de este traslado**: cuándo queda libre el taller si recibe este traslado.
-- **Utilización**: por ejemplo, «52 % → 71 %» (antes y después de este traslado), con dos barras. El texto dice lo mismo que las barras.
+- **Ocupado**: por ejemplo, «52 % → 71 %» (antes y después de este traslado), con dos barras. El texto dice lo mismo que las barras.
 - **Este traslado suma** las unidades y los días que agrega.
 
 Si hay algo que revisar, verá **advertencias** debajo. Cada advertencia tiene su severidad, escrita con texto:
 
 | Severidad | Cuándo aparece |
 |-----------|----------------|
-| **Importante** | El taller queda en **sobrecarga** (100 % o más). |
-| **Aviso** | **Pre-alerta** (80 % o más); el taller queda ocupado después de la fecha de entrega de la orden; más lotes de los que admite a la vez; un lote fuera de lo normal; la capacidad venció. |
+| **Importante** | El taller queda en **Lleno** (100 % o más). |
+| **Aviso** | **Casi lleno** (80 % o más); el taller queda ocupado después de la fecha de entrega de la orden; más lotes de los que admite a la vez; un lote fuera de lo normal; la capacidad venció. |
 | **Información** | La unidad de la capacidad cambió; el taller no tiene capacidad; no hay historia suficiente para sugerir valores; o es un recurso interno en modo cola. |
 
 Se muestran hasta tres advertencias. Pulse **Ver N más** para ver el resto.
@@ -193,7 +193,7 @@ Se muestran hasta tres advertencias. Pulse **Ver N más** para ver el resto.
 
 Otros estados del resumen:
 
-- **Sin advertencias de capacidad.**: el taller está holgado.
+- **Sin advertencias de capacidad.**: el taller está **Libre**.
 - **Recurso sin capacidad**: aparece con el aviso y el botón **Configurar capacidad** (solo si tiene permiso para cambiarla).
 - **Modo cola** (área interna): no muestra porcentaje. Dice, por ejemplo, «101 lotes en cola, el más viejo 47 días».
 - **Calculando la capacidad del taller…**: mientras calcula.
