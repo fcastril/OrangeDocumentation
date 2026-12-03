@@ -115,7 +115,7 @@ La etiqueta dice el estado de hoy y hasta qué día se mantiene:
 |--------------------|---------------|-----------|
 | **Libre hasta el 8 dic** | Hoy hay espacio. El 8 de diciembre es el último día libre antes de llegar a casi lleno o lleno. | Puede recibir trabajo. |
 | **Libre los 14 días** | Todos los días de la ventana están libres. | Puede recibir trabajo. |
-| **Casi lleno** | Hoy el taller está entre el 80 % y el 100 % ocupado. | Mándele poco. |
+| **Casi lleno** | Hoy el taller está entre el límite de Casi lleno y el de Lleno (80 % y 100 % por defecto). | Mándele poco. |
 | **Se llena el 9 dic** | Hoy hay espacio, pero el 9 de diciembre se llena. | Mándele poco. |
 | **Lleno hasta el 4 dic** | Hoy el taller está lleno. | No le mande más. |
 | **Sin capacidad cargada** | El taller no tiene capacidad registrada, así que no se puede medir. | Defina su capacidad en [Capacidad de terceros y planta](../capacidad-terceros.md). |
@@ -128,11 +128,11 @@ La etiqueta muestra la frase corta. Al abrir **Ver días** verá la frase comple
 
 Las frases pueden decir «Libre», «Casi lleno» o «Lleno», con esta regla:
 
-- **Libre**: el ocupado del día es menor al 80 %.
-- **Casi lleno**: el ocupado del día es del 80 % o más, y menor al 100 %.
-- **Lleno**: el ocupado del día es del 100 % o más.
+- **Libre**: el ocupado del día es menor al límite de Casi lleno.
+- **Casi lleno**: el ocupado del día llega al límite de Casi lleno y está por debajo del de Lleno.
+- **Lleno**: el ocupado del día llega al límite de Lleno.
 
-**Ocupado** es el porcentaje de la capacidad del día que ya está usado. Los límites del 80 % y del 100 % son los mismos que usa [Capacidad de terceros y planta](../capacidad-terceros.md); si la compañía los cambió en **Umbrales**, se usan esos.
+**Ocupado** es el porcentaje de la capacidad del día que ya está usado. Los límites son los **umbrales de su compañía**, los mismos que usa [Capacidad de terceros y planta](../capacidad-terceros.md): 80 % para Casi lleno y 100 % para Lleno mientras no los cambie en **Umbrales**.
 
 #### La tira de 14 casillas
 

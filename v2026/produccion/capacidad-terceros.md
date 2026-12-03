@@ -54,9 +54,9 @@ La unidad sale de la configuración de Producción y no se elige en el formulari
 | **Ocupado** | Carga frente a capacidad, en porcentaje. |
 | **Libera el** | Fecha en que el recurso termina su carga actual. |
 
-### La utilización
+### Cómo se calcula el ocupado
 
-La utilización se calcula de dos maneras y se muestra **la mayor**, porque es la que limita primero:
+El ocupado se calcula de dos maneras y se muestra **la mayor**, porque es la que limita primero:
 
 - **Por lotes:** lotes en proceso dividido entre lotes simultáneos máximos.
 - **Por tiempo:** lo que tiene que producir dividido entre lo que puede producir en el plazo normal de la operación.
@@ -65,12 +65,13 @@ La utilización se calcula de dos maneras y se muestra **la mayor**, porque es l
 
 | Estado | Cuándo aparece | Qué hacer |
 |--------|----------------|-----------|
-| **Libre** | Ocupado menor del 80 %. | Puede recibir trabajo. |
-| **Casi lleno** | Ocupado del 80 % o más. | Revise la carga antes de asignarle más. |
-| **Lleno** | Ocupado del 100 % o más. | No le asigne más trabajo sin revisar. |
-| **Sin capacidad** | El recurso no tiene capacidad registrada. | Defina su capacidad, o calibre desde el histórico. No hay porcentaje. |
+| **Libre** | Ocupado menor del límite de Casi lleno (80 % por defecto). | Puede recibir trabajo. |
+| **Casi lleno** | Ocupado desde el límite de Casi lleno (80 % por defecto). | Revise la carga antes de asignarle más. |
+| **Lleno** | Ocupado desde el límite de Lleno (100 % por defecto). | No le asigne más trabajo sin revisar. |
+| **Sin capacidad** | El recurso no tiene capacidad registrada (en el Inicio y en el Gantt se llama **Sin capacidad cargada**). | Defina su capacidad, o calibre desde el histórico. No hay porcentaje. |
+| **Por orden de llegada** | El área se mide por cola (**Cola**), no por porcentaje. | Mire cuántos lotes esperan y cuánto lleva el más viejo. |
 
-Los porcentajes de «Casi lleno» y de «Lleno» se pueden cambiar en [Umbrales](#umbrales-de-las-alertas).
+Los porcentajes de «Casi lleno» y de «Lleno» se pueden cambiar en [Umbrales](#umbrales-de-las-alertas). Todas las pantallas de Producción (Inicio, Gantt, Estados, traslados, Planeación y esta) usan los umbrales de su compañía; 80 % y 100 % solo valen mientras no los cambie.
 
 ### Por qué a veces sale 0 %
 
@@ -96,13 +97,13 @@ Es la fecha en que el recurso termina el trabajo que ya tiene. Se cuenta con los
 
 | Permiso | Qué permite |
 |---------|-------------|
-| **Consultar** | Ver el listado, la capacidad y la utilización. |
+| **Consultar** | Ver el listado, la capacidad y el ocupado. |
 | **Crear** | Crear recursos nuevos. |
-| **Editar** | Cambiar la capacidad, las excepciones y la vigencia, e inactivar o activar recursos. |
+| **Actualizar** | Cambiar la capacidad, las excepciones y la vigencia, e inactivar o activar recursos. |
 | **Eliminar** | Eliminar recursos sin historial. |
 | **Exportar** | Exportar el listado a Excel e **importar** capacidades. |
 
-Sin **Consultar** no verá la pantalla. Con **Consultar** pero sin **Editar**, los datos se ven en solo lectura: verá un aviso que le indica que solo puede consultar, y para cambiar la capacidad necesita el permiso de editar.
+Sin **Consultar** no verá la pantalla. Con **Consultar** pero sin **Actualizar**, los datos se ven en solo lectura: verá el aviso «Solo puedes consultar: para cambiar la capacidad pide el permiso Actualizar.».
 
 ---
 
@@ -119,7 +120,9 @@ Cada fila es un recurso. Las columnas son:
 | **Lotes máx.** | Lotes simultáneos máximos. |
 | **Vigencia** | Desde cuándo rige la capacidad. Si está vencida, verá el aviso **Vencida**. |
 | **Calibración** | **Confirmada** (la confirmó usted), **Manual** (la escribió a mano), **Sugerida lista** o **Sin definir: sin alerta**. |
-| **Ocupado** | Barra con las marcas del 80 % y del 100 %, con el estado escrito. |
+| **Ocupado** | Barra con las marcas de los umbrales de Casi lleno y de Lleno, con el estado escrito. |
+
+Si pasa el cursor por la barra de **Ocupado** (o llega a ella con el teclado), verá una ayuda, por ejemplo: «Tiene ocupado el 85 % de su capacidad (lo que tiene en proceso frente a lo que puede producir). Casi lleno desde el 80 %; lleno desde el 100 %.». Los dos límites que cita son los umbrales de su compañía.
 
 ### Filtros y búsqueda
 
@@ -130,7 +133,7 @@ Cada fila es un recurso. Las columnas son:
 
 ### El aviso de terceros sin capacidad
 
-Cuando hay terceros con saldo en proceso que no tienen capacidad, verá: «N terceros con saldo no tienen capacidad: definirla activa sus alertas de Lleno.». Haga clic en **Ver los que faltan** para filtrar la lista y completar esos recursos.
+Cuando hay terceros con saldo en proceso que no tienen capacidad, verá: «N terceros con saldo no tienen capacidad: definirla activa sus alertas de ocupación.». Haga clic en **Ver los que faltan** para filtrar la lista y completar esos recursos.
 
 ---
 
@@ -142,7 +145,7 @@ Cuando hay terceros con saldo en proceso que no tienen capacidad, verá: «N ter
 2. En **Tipo de recurso**, deje **Externo**.
 3. En **Tercero (NIT o nombre)**, escriba el NIT o parte del nombre y elija el tercero de la lista. Se busca sin importar tildes.
    - Si el tercero ya es un recurso, verá: «Este tercero ya es un recurso».
-4. Revise **Operaciones donde ha trabajado**. **Usted no las elige**: son las operaciones en las que el taller ha tenido lotes en los últimos 12 meses. Es una lista de solo lectura.
+4. Revise **Operaciones del taller**. **Usted no las elige**: son las operaciones en las que el taller ha tenido lotes en los últimos 12 meses. Es una lista de solo lectura.
 5. Escriba la capacidad: **Rendimiento**, **Eficiencia** y **Lotes simultáneos máximos**. Puede usar **Usar sugerido** (vea [Calibrar desde el histórico](#calibrar-desde-el-historico)).
 6. Haga clic en **Guardar**.
 
@@ -154,8 +157,8 @@ Un taller puede tener una capacidad general para todas sus operaciones, y una **
 
 La excepción se agrega **al editar** el recurso, no al crearlo:
 
-- Si no hay excepciones, verá: «Sin excepciones: la capacidad general aplica a todas las operaciones».
-- Para agregarla, haga clic en **Agregar excepción**, elija una operación donde el taller ha trabajado y revise el sugerido de esa operación.
+- Si no hay excepciones, verá: «Aún no hay excepciones: este taller usa su capacidad general en todas las operaciones.».
+- Para agregarla, haga clic en **Agregar capacidad por operación** (o en **Agregar excepción**, junto a una operación del taller), elija una operación donde el taller ha trabajado y revise el sugerido de esa operación.
 - En la lista de recursos, los que tienen excepciones muestran «N excepciones».
 
 ---
@@ -169,7 +172,7 @@ Un recurso interno es un área, célula o estación de su planta.
 3. Escriba el **Nombre** (por ejemplo, Célula de costura A).
 4. Elija **Operaciones en las que trabaja**. Debe elegir al menos una.
 5. Elija **Cómo se mide**:
-   - **Capacidad**: calcula el porcentaje de utilización contra lo que puede trabajar.
+   - **Capacidad**: calcula el porcentaje de ocupación contra lo que puede trabajar.
    - **Cola**: solo cuenta los lotes en espera y la antigüedad del más viejo. **No muestra porcentaje.** Úsela para áreas que reciben trabajo sin una capacidad clara (por ejemplo, programación).
 6. Escriba la capacidad y haga clic en **Guardar**.
 
@@ -189,7 +192,7 @@ El sistema puede sugerir una capacidad a partir de lo que el recurso **ya produj
 - **Rendimiento**: unidades entregadas en 12 meses, divididas entre los días hábiles en que tuvo trabajo en proceso.
 - **Eficiencia**: 100 %.
 
-Con **Ver más valores de referencia** puede ver otras medidas del histórico (mediana, valor alto y máximo observado).
+Con **Ver p50, p90 y máximo** puede ver otras medidas del histórico (mediana, valor alto y máximo observado).
 
 ### Cuándo hay sugerencia
 
@@ -215,7 +218,7 @@ Con **Ver más valores de referencia** puede ver otras medidas del histórico (m
 2. Escriba el nuevo valor y pulse **Enter**. Se guarda como una **versión nueva**, con el motivo «Ajuste».
 3. Para salir sin cambiar nada, pulse **Esc**.
 
-Si el valor no es válido, verá la regla junto al campo (por ejemplo: «Escribe un valor entre 1 y 100 % (ejemplo: 90)»).
+Si el valor no es válido, verá la regla junto al campo (por ejemplo, en la eficiencia: «La eficiencia va de 1 a 100.»).
 
 Durante **8 segundos** aparece **Deshacer**. Si lo pulsa, vuelve el valor anterior.
 
@@ -249,7 +252,7 @@ Los umbrales valen para **toda la compañía**. Haga clic en **Umbrales** para c
 | **Subutilización (%)** | 30 % | Recurso con capacidad confirmada que trabaja muy poco. |
 | **Horizonte de respaldo (jornadas)** | 5 | Plazo que se usa cuando la operación no tiene un plazo normal. |
 | **Vigencia máxima (meses)** | Según la compañía | Cada cuántos meses conviene revisar la capacidad. |
-| **Histéresis (puntos)** | 5 | Para que una alerta no parpadee: se apaga solo cuando la utilización baja estos puntos. |
+| **Histéresis (puntos)** | 5 | Para que una alerta no parpadee: se apaga solo cuando el ocupado baja estos puntos. |
 
 Haga clic en **Restablecer** para volver a los valores por defecto. Después, pulse **Guardar**.
 
@@ -261,8 +264,8 @@ Las alertas se calculan con los datos del momento. No se guardan. Aparecen en el
 
 | Alerta | Cuándo aparece |
 |--------|----------------|
-| **Casi lleno** | El ocupado llega al 80 %. |
-| **Lleno** | El ocupado llega al 100 %. |
+| **Casi lleno** | El ocupado llega al umbral de Casi lleno (80 % por defecto). |
+| **Lleno** | El ocupado llega al umbral de Lleno (100 % por defecto). |
 | **Liberación después de la entrega** | El recurso termina su carga después de la fecha de entrega de alguna orden que tiene asignada. |
 | **Lotes simultáneos excedidos** | Tiene más lotes en proceso que los lotes simultáneos máximos. |
 | **Con carga y sin capacidad** | Tiene trabajo en proceso y no tiene capacidad registrada. |
@@ -294,29 +297,36 @@ Use el botón de exportar para descargar el listado en Excel (requiere el permis
 
 Las alertas críticas también llegan como **aviso** a la campana de notificaciones de la barra superior (vea [Notificaciones](../Generales/notificaciones.md)). El aviso no llega al instante: se revisa cada pocos minutos. Solo avisan las dos alertas **críticas**:
 
-- **Lleno**: el taller o el área llega al 100 % de su ocupación.
+- **Lleno**: el taller o el área llega al límite de Lleno de su ocupación.
 - **Liberación después de la entrega**: el recurso termina su carga después de la fecha de entrega de una de sus órdenes.
 
 Las demás alertas (Casi lleno, subutilización, lotes, vigencia, etc.) no avisan por la campana.
 
 **Cuándo avisa:**
 
-- Avisa **una vez** cuando la alerta crítica se activa. Mientras siga activa, no vuelve a avisar por ese mismo recurso.
+- Avisa **una vez por responsable y por alerta** cuando la alerta crítica se activa. Mientras siga activa, no vuelve a avisar por ese mismo responsable y esa misma alerta.
 - La alerta se considera resuelta cuando la ocupación baja unos puntos por debajo del umbral (por defecto, baja del 95 % en el caso de Lleno; vea [Umbrales de las alertas](#umbrales-de-las-alertas)). Al resolverse, queda lista: si vuelve a activarse, avisa otra vez.
 - No hay aviso de «recuperado» cuando la alerta se apaga.
+- **Al encenderse por primera vez** (cuando su compañía no ha tenido avisos de capacidad en los últimos 7 días), la primera revisión solo toma nota de lo que ya está crítico y **no lo avisa**: así no recibe una avalancha de avisos. Desde ahí, avisa lo que se active de nuevo.
 
 **A quién llega:** a los usuarios de su compañía que pueden **consultar** **Capacidad de terceros y planta**.
 
-**Qué dice el aviso.** Tiene cuatro partes:
+**Aviso resumen.** Si en una misma revisión se activan **4 o más** alertas críticas nuevas, no recibe un aviso por cada una: recibe **uno solo** que dice «N alertas críticas de capacidad» y, en el cuerpo, «Afectan a: Taller Uno, Taller Dos, Taller Tres y 2 más. Revise quién está lleno o entrega tarde y reparta el trabajo; abra el maestro de capacidad para verlos.». Muestra hasta tres nombres y cuenta los demás. Con 3 alertas o menos, recibe un aviso por cada una.
 
-1. **Título**: el responsable y su ocupación, por ejemplo «Taller Uno no tiene margen: 118 % ocupado».
-2. **Cuerpo**: cuántos días de trabajo de más tiene y cuándo queda libre, con lo que debe hacer. Por ejemplo: «Tiene 3 días de trabajo de más y queda libre el 16 dic. Revise sus órdenes y pase trabajo a un responsable con espacio, o mueva las fechas de entrega.».
+**Qué dice el aviso individual.** Tiene cuatro partes, y el texto depende de la alerta:
+
+1. **Título**:
+   - Lleno: el responsable y su ocupación, por ejemplo «Taller Uno está lleno: 118 % ocupado».
+   - Liberación después de la entrega: «Taller Uno termina después de la fecha de entrega».
+2. **Cuerpo**:
+   - Lleno: cuánto tiene de más (en la unidad que corresponda, por ejemplo «días de carga») y cuándo queda libre, con lo que debe hacer. Por ejemplo: «Tiene 3 días de carga más de lo que puede hacer y queda libre el 16 dic. Pase trabajo a un responsable con espacio o mueva fechas; abra el maestro de capacidad para verlo.».
+   - Liberación después de la entrega: «No queda libre hasta el 16 dic, después de la entrega prometida de alguna de sus órdenes (95 % ocupado). Pase esas órdenes a otro responsable o mueva la fecha de entrega; abra el maestro de capacidad para verlo.».
 3. **Enlace**: al pulsarlo se abre esta misma pantalla, Capacidad de terceros y planta, con ese responsable resaltado.
 4. **Hora**: cuándo llegó el aviso.
 
-**Al abrir el enlace:** la lista se filtra por el nombre del responsable, queda resaltado y aparece el aviso «Aviso de la campana: se resaltó Taller Uno.». Para volver a ver la lista completa, borre el texto del buscador. Si el responsable ya no está en la lista, verá «El responsable del aviso ya no está en la lista.».
+**Al abrir el enlace:** la lista se filtra por el nombre del responsable, queda resaltado y aparece el aviso «Aviso de la campana: se resaltó Taller Uno.». Para volver a ver la lista completa, borre el texto del buscador. Si el responsable ya no está en la lista, verá «El responsable del aviso ya no está en la lista.». El enlace del aviso resumen abre la pantalla sin resaltar a nadie.
 
-**Activación:** la campana de capacidad viene **apagada** por defecto. Su administrador técnico la enciende. Si no recibe estos avisos, consulte con soporte.
+**Activación:** la campana de capacidad viene **apagada** por defecto. La activa el administrador técnico; si no recibe estos avisos, consulte con soporte.
 
 ---
 
@@ -330,7 +340,7 @@ Si otra persona cambia un recurso, verá el aviso: «Otra persona cambió recurs
 
 | Mensaje | Qué hacer |
 |---------|-----------|
-| «Solo puedes consultar…» | Pida a su administrador el permiso **Editar**. |
+| «Solo puedes consultar…» | Pida a su administrador el permiso **Actualizar**. |
 | «Este tercero ya es un recurso» | Busque el recurso en el listado y edítelo. |
 | «Sin historia suficiente» | Escriba la capacidad a mano. Hasta entonces no habrá alerta de Lleno. |
 | «Puedes inactivarlo…» | Use **Inactivar en su lugar**. |
@@ -363,7 +373,7 @@ No se elige en el formulario. La unidad viene de la configuración de su compañ
 
 ### ¿Por qué no me llegan los avisos de la campana de capacidad?
 
-Revise que tenga permiso para **consultar** **Capacidad de terceros y planta**: solo a esos usuarios llegan los avisos. Si aun así no llegan, la campana puede estar apagada en su compañía: consulte con soporte.
+Revise que tenga permiso para **consultar** **Capacidad de terceros y planta**: solo a esos usuarios llegan los avisos. Si aun así no llegan, la campana puede estar apagada: la activa el administrador técnico, consulte con soporte. Tampoco avisa lo que ya estaba crítico cuando se encendió (vea [Avisos en la campana](#avisos-en-la-campana-alertas-críticas)).
 
 ### ¿Qué pasa si el aviso no encuentra el taller?
 

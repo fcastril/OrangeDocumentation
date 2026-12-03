@@ -78,18 +78,18 @@ Los filtros avanzados que tenga aplicados aparecen resumidos como «Filtros avan
 
 Cuando agrupa **por responsable** y su perfil puede consultar la [capacidad de terceros y planta](../capacidad-terceros.md), aparece la columna **Ocupado** justo después de **Responsable**:
 
-- Muestra una barra con el porcentaje de uso de la capacidad, con su estado escrito: **Libre**, **Casi lleno** o **Lleno**.
+- Muestra una barra con el porcentaje de uso de la capacidad, con su estado escrito: **Libre**, **Casi lleno** o **Lleno**. Los límites son los umbrales de su compañía (80 % y 100 % mientras no los cambie en [Umbrales](../capacidad-terceros.md#umbrales-de-las-alertas)).
 - Debajo de la barra verá, por ejemplo, «7,4 días de carga · libre el 11/12/26»: cuántos días de trabajo tiene el responsable y cuándo queda libre.
 - Si el responsable **no tiene capacidad** registrada, la celda dice **Sin capacidad**.
 - Si es un área interna en **modo cola**, no verá porcentaje. Verá, por ejemplo, «101 lotes en cola · el más viejo 47 d».
 
 Sobre la tabla aparece una línea de resumen con el conteo de todo el filtro, no solo de la página que ve. Por ejemplo: «Lleno: 1 · Casi lleno: 1 · Sin capacidad: 1».
 
-Si la utilización no está disponible en este momento, verá: «La utilización no está disponible ahora; el reporte se muestra completo.». El resto del informe sigue igual.
+Si el ocupado no está disponible en este momento, verá: «La utilización no está disponible ahora; el reporte se muestra completo.». El resto del informe sigue igual.
 
 Sin el permiso de capacidad, la columna no aparece y el informe se ve como siempre. La agrupación **Orden y operación** no cambia.
 
-El archivo de Excel no incluye la utilización.
+El archivo de Excel no incluye la columna Ocupado.
 
 ### Primera consulta y consultas siguientes
 

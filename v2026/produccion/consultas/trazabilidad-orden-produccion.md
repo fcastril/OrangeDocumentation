@@ -121,9 +121,11 @@ Si no se cumplen estas condiciones, la fila no muestra insignia.
 
 | Insignia | Qué significa |
 |----------|---------------|
-| **Libre · N %** | Tiene menos del 80 % de su tiempo ocupado: tiene espacio para recibir más trabajo. |
-| **Casi lleno · N %** | Tiene entre el 80 % y menos del 100 % ocupado. |
-| **Lleno · N %** | Tiene el 100 % o más ocupado. |
+| **Libre · N %** | Tiene menos del límite de Casi lleno de su tiempo ocupado (80 % por defecto): tiene espacio para recibir más trabajo. |
+| **Casi lleno · N %** | Está entre el límite de Casi lleno y el de Lleno (80 % y 100 % por defecto). |
+| **Lleno · N %** | Llegó al límite de Lleno (100 % por defecto) o lo pasó. |
+
+Los límites son los umbrales de su compañía (vea [Umbrales de las alertas](../capacidad-terceros.md#umbrales-de-las-alertas)).
 
 **Ayuda de la insignia:** pase el cursor sobre ella, llegue con el teclado o tóquela, y verá una explicación, por ejemplo: «Taller Uno tiene ocupado el 118 % de su tiempo. Se muestra mientras la operación no ha terminado.». Para cerrarla, pulse Esc o toque fuera de ella. Para ver la capacidad completa, vea [Capacidad de terceros y planta](../capacidad-terceros.md).
 

@@ -52,7 +52,7 @@ Cada panel se alimenta de una opción de Producción. **Un panel sin permiso no 
 
 Si su perfil no tiene permiso para ninguna de esas opciones, verá: «Sin acceso a los paneles».
 
-Sin el permiso de **Capacidad de terceros y planta**, la carga por responsable se ve **sin porcentaje de utilización**, y no aparecen las alertas de capacidad.
+Sin el permiso de **Capacidad de terceros y planta**, la carga por responsable se ve **sin porcentaje de ocupado**, y no aparecen las alertas de capacidad.
 
 ---
 
@@ -146,14 +146,14 @@ Los estados:
 
 | Estado | Cuándo aparece |
 |--------|----------------|
-| **Libre** | Menos de 80 % asignado. |
-| **Casi lleno** | Desde 80 % y menos de 100 %. |
-| **Lleno** | Desde 100 %. |
+| **Libre** | Menos del límite de Casi lleno (80 % si su compañía no lo cambió). |
+| **Casi lleno** | Desde el límite de Casi lleno (80 %) y menos del de Lleno. |
+| **Lleno** | Desde el límite de Lleno (100 %). |
 | **Sin capacidad cargada** | El responsable no tiene capacidad vigente para esa semana. |
 | **No trabaja** | Esa semana no tiene días hábiles para ese responsable. |
 | **Por orden de llegada** | Ese responsable se asigna por orden de llegada: no se mide por semanas. Su fila muestra el texto «Por orden de llegada: no se mide por semanas». |
 
-Cada estado tiene su ícono y su trama, además del texto: no depende solo del color. Los 80 % y 100 % son los umbrales de su compañía (vea [Umbrales de las alertas](capacidad-terceros.md#umbrales-de-las-alertas)).
+Cada estado tiene su ícono y su trama, además del texto: no depende solo del color. Los límites son los umbrales de su compañía; 80 % y 100 % son los valores de partida (vea [Umbrales de las alertas](capacidad-terceros.md#umbrales-de-las-alertas)).
 
 **Ver el detalle de una casilla:** pase el cursor sobre ella, tóquela o muévase con las flechas del teclado. Debajo del mapa aparece el detalle, por ejemplo: «Taller Uno · semana del 7 dic: Lleno, 118 % ocupado.»
 
@@ -170,28 +170,29 @@ Qué ve el panel en cada caso:
 
 | Estado | Qué ve |
 |--------|--------|
-| Cargando | «Calculando el espacio de cada responsable…» |
+| Cargando | Un esqueleto gris con el lugar del panel reservado, para que la pantalla no salte. |
 | Vacío | «Aún no hay capacidad cargada.». Si tiene permiso para crear capacidad, aparece el botón **Ir a cargar capacidad**. |
-| Error | «No pudimos calcular el espacio de los responsables.» con el botón **Reintentar**. Los demás paneles siguen disponibles. |
+| Error | «No se pudo cargar este panel» con el botón **Reintentar**. Los demás paneles siguen disponibles. |
 | Sin permiso de Capacidad | El panel no aparece y el panel vecino ocupa todo el ancho. |
+| Servicio de capacidad no disponible | El panel se oculta del todo y el Inicio queda como si no existiera. Cuando el servicio vuelve, el panel reaparece. |
 
 ### Esta semana
 
 Muestra cuánto de la capacidad de la planta está ocupado hoy, en tres partes:
 
-- **Medidor de la compañía**: el porcentaje de uso de toda la capacidad. Es verde mientras está por debajo del 80 %, ámbar desde el 80 % y rojo desde el 100 %. Debajo dice cuántos recursos tienen capacidad y cuántos no tienen definida.
-- **Desglose**: compañía, planta y terceros, cada uno con su barra. Las marcas de 80 % y 100 % le ayudan a ver el estado.
+- **Medidor de la compañía**: el porcentaje de uso de toda la capacidad. Es verde mientras está por debajo del límite de Casi lleno, ámbar desde ese límite y rojo desde el de Lleno (80 % y 100 % si su compañía no los cambió). Debajo dice cuántos recursos tienen capacidad y cuántos no tienen definida.
+- **Desglose**: compañía, planta y terceros, cada uno con su barra. Las marcas de los límites de Casi lleno y de Lleno le ayudan a ver el estado.
 - **Referencia**: cuántos puntos subió o bajó frente a la semana anterior. Si todavía no hay datos de la semana anterior, verá «Sin referencia de la semana anterior.».
 
 Si todavía no hay capacidad definida, verá: «Aún no hay capacidad definida: créala en Maestros › Capacidad de terceros y planta.».
 
 Las alertas de capacidad (Lleno, liberación después de la entrega y carga sin capacidad) aparecen en **Alertas** y en la carga por responsable. Cada una dice qué pasa, cuánto y qué hacer, y tiene el enlace **Ver el recurso**. Si no hay ningún recurso en alerta, verá «Ningún recurso en alerta.».
 
-Vea el manual de [Capacidad de terceros y planta](capacidad-terceros.md) para entender la utilización y los estados.
+Vea el manual de [Capacidad de terceros y planta](capacidad-terceros.md) para entender el ocupado y los estados.
 
 ### Carga por recurso
 
-Con el permiso de capacidad, cada responsable muestra su **utilización por recurso**: una barra, por ejemplo «12 días de carga · libera el 09/12/26», y sus alertas.
+Con el permiso de capacidad, cada responsable muestra su **ocupado por recurso**: una barra, por ejemplo «12 días de carga · libera el 09/12/26», y sus alertas.
 
 ---
 
@@ -240,12 +241,13 @@ Una serie sin permiso no aparece. Si no tiene permiso para ninguna serie, verá:
 
 En la vista mensual ampliada, debajo de los demás indicadores, aparece **¿Qué tan ocupados estuvieron los responsables cada mes?** (indicador M8). Muestra, mes a mes, el porcentaje promedio de la capacidad de la planta que estuvo ocupado.
 
-- **Una barra por mes.** Dos líneas de referencia la ayudan a leer: **Casi lleno · 80 %** y **Lleno · 100 %**. Una barra por encima de la línea de Lleno es un mes lleno.
+- **Una barra por mes.** Dos líneas de referencia la ayudan a leer: **Casi lleno** y **Lleno**, cada una con su porcentaje (los umbrales de su compañía; 80 % y 100 % si no los cambió). Una barra por encima de la línea de Lleno es un mes lleno.
 - **La frase de arriba** dice cuál fue el mes más ocupado, por ejemplo: «Octubre fue el mes más ocupado: 95 %.». Si el mes en curso ya tiene datos, también dice cómo va: «Noviembre va en 93 % a la fecha. Son cifras aproximadas.».
 - **Meses pasados** llevan la etiqueta **aprox.**: son cifras aproximadas.
 - **Mes en curso** lleva la etiqueta **a la fecha**, con trama y borde discontinuo. Sus cifras llegan hasta hoy, no al cierre del mes.
 - **Meses sin capacidad vigente** no aparecen.
 - **Primeros meses:** pueden salir más bajos que lo real. Llevan un aviso, porque hay menos registros.
+- **Lectores de pantalla:** cada barra se anuncia con su estado y el número de responsables medidos.
 - **Detalle:** pase el cursor sobre un mes o tóquelo. Verá, por ejemplo: «Octubre: Casi lleno, 95 % ocupado en promedio, con 14 responsables medidos. Cifra aproximada.».
 - **Ver como tabla:** muestra Mes, Ocupado, Estado, Responsables medidos y el dato (aprox., a la fecha o puede estar por debajo de lo real).
 
