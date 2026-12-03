@@ -29,7 +29,7 @@ Permisos:
 | Ver el informe y consultar | Consultar sobre *Por Tipo Movimiento (247)* |
 | Exportar a Excel o PDF | Exportar sobre *Por Tipo Movimiento (247)* |
 
-Si su perfil no tiene **Consultar** sobre este informe, la pantalla muestra «No tienes acceso» y no carga datos.
+Si su perfil no tiene **Consultar** sobre este informe, la pantalla muestra «No tienes acceso a esta consulta» y no carga datos.
 
 [captura pendiente: consultas-movimientos-por-tipo/01-consulta]
 
@@ -37,10 +37,10 @@ Si su perfil no tiene **Consultar** sobre este informe, la pantalla muestra «No
 
 - **Banda superior**: el periodo consultado y la hora de la consulta, con los botones **Exportar Excel** y **Exportar PDF**.
 - **Filtros**: fecha inicial, fecha final, tipos de movimiento, centros de costo, bodegas y el botón **Consultar**.
-- **Totales**: el número de movimientos y de tipos, con el detalle **SUBTOTAL** de cada tipo y el **TOTAL GENERAL**.
+- **Totales**: el número de movimientos y de tipos, con el **SUBTOTAL** de cada tipo y el **TOTAL GENERAL**. El panel de totales no es desplegable: todo se ve a la vista.
 - **Tabla de movimientos**: un renglón por documento, en orden fijo por tipo de movimiento y consecutivo. Tiene un buscador.
 
-Las columnas son: Tipo movto, Consecutivo, Doc. referencia, Fecha, Tercero, Documento, Cantidad, Vr. bruto, Descuento, Subtotal, IVA, Retefuente, ReteICA, ReteIVA, Segu/Fletes, Otros valores y Total.
+Las columnas son: Tipo movto, Consecutivo, Doc. referencia, Fecha, Tercero, Documento, Cantidad, Vr. bruto, Vr. Dscto., Subtotal, IVA, Retefuente, ReteICA, ReteIVA, Segu/Fletes, Otros valores y Total.
 
 [captura pendiente: consultas-movimientos-por-tipo/02-inicial]
 
@@ -66,7 +66,7 @@ El buscador busca en el servidor por tipo, consecutivo, documento de referencia 
 
 ## Exportar
 
-1. Con el informe consultado, pulse **Exportar Excel** o **Exportar PDF**.
+1. Con el informe consultado, pulse **Exportar Excel** o **Exportar PDF**. Los botones se activan solo cuando la consulta trae resultados.
 2. El archivo usa los **filtros aplicados**, no los que tenga escritos sin consultar.
 3. El archivo se descarga como `movimientos-por-tipo-gastos_{fecha inicial}_{fecha final}.xlsx` (o `.pdf`).
 
@@ -79,7 +79,7 @@ Topes de exportación:
 
 Si el resultado supera el máximo, no se genera el archivo y el sistema indica el límite. Para el PDF, filtre más o exporte a Excel.
 
-Mientras se genera el archivo aparece «Generando el archivo…». Si falla, sus filtros se conservan para intentarlo de nuevo.
+Mientras se genera el archivo aparece «Generando el archivo…». Si falla, aparece la alerta «No pudimos generar el archivo. Inténtalo de nuevo; tus filtros se conservan.». La alerta se puede descartar y no tiene botón para reintentar: vuelva a pulsar **Exportar Excel** o **Exportar PDF**.
 
 ## Diferencias con el informe anterior
 

@@ -19,7 +19,7 @@ El informe **Por Tipo Movimiento y Referencias** muestra lo causado a cada prove
 Tiene dos vistas:
 
 - **Detallado** (por defecto): por proveedor, luego por tipo de movimiento, con cada documento y su referencia.
-- **Resumida**: por tipo de movimiento y referencia, con el **TOTAL GENERAL** al final. Esta vista es nueva frente al informe anterior.
+- **Resumido**: por tipo de movimiento y referencia, con el **TOTAL GENERAL** al final. Esta vista es nueva frente al informe anterior.
 
 Los importes son los del gasto: no incluyen IVA ni retenciones.
 
@@ -34,7 +34,7 @@ Permisos:
 | Ver el informe y consultar | Consultar sobre *Por Tipo Movimiento y Referencias (249)* |
 | Exportar a Excel o PDF | Exportar sobre *Por Tipo Movimiento y Referencias (249)* |
 
-Este informe tiene su propio permiso sobre la opción 249. Si no tiene **Consultar**, la pantalla muestra «No tienes acceso» y no carga datos.
+Este informe tiene su propio permiso sobre la opción 249. Si no tiene **Consultar**, la pantalla muestra el título **Sin permiso** con el texto «Tu perfil no tiene Consultar sobre Por Tipo Movimiento y Referencias. Pide acceso a un administrador.» y no carga datos.
 
 [captura pendiente: consultas-por-tipo-movimiento-referencias/01-detallado]
 
@@ -42,13 +42,13 @@ Este informe tiene su propio permiso sobre la opción 249. Si no tiene **Consult
 
 - **Banda superior**: el periodo consultado y la hora de la consulta, con los botones **Exportar Excel** y **Exportar PDF**.
 - **Filtros**: fecha inicial, fecha final, tipos de movimiento, proveedores, referencias de gasto, centros de costo, compradores, bodegas y el botón **Consultar**.
-- **Vista**: **Detallado** (por defecto) o **Resumida**.
-- **Totales del filtro**: proveedores (o tipos de movimiento, en la vista Resumida), líneas, valor bruto, descuento y subtotal. Abra el detalle **Subtotal por proveedor** (o **Subtotal por tipo de movimiento**) para ver cada subtotal y el **TOTAL GENERAL**.
+- **Vista**: **Detallado** (por defecto) o **Resumido**.
+- **Totales del filtro**: proveedores (o tipos de movimiento, en la vista Resumido), líneas, valor bruto, Vr. Dscto. y subtotal. El panel de totales no es desplegable.
 - **Bloques**: en Detallado, cada proveedor tiene su bloque con el resumen de bruto, descuento y subtotal. Se muestran **5 proveedores por página**.
 
-Columnas en **Detallado**: proveedor y tipo de movimiento, y para cada documento: Número, Fecha, Referencia, Bruto, Descuento y Subtotal.
+Columnas en **Detallado**: proveedor y tipo de movimiento, y para cada documento: Número, Fecha, Referencia, Bruto, Vr. Dscto. y Subtotal.
 
-Columnas en **Resumida**: tipo de movimiento y referencia, con Bruto, Descuento y Subtotal.
+Columnas en **Resumido**: tipo de movimiento y referencia, con Bruto, Vr. Dscto. y Subtotal.
 
 [captura pendiente: consultas-por-tipo-movimiento-referencias/02-resumida]
 
@@ -56,7 +56,7 @@ Columnas en **Resumida**: tipo de movimiento y referencia, con Bruto, Descuento 
 
 1. Revise o cambie los filtros. Al entrar, el periodo por defecto es **desde hace un mes hasta hoy**. La pantalla no consulta sola.
 2. Pulse **Consultar**.
-3. Revise los totales y los bloques. Al cambiar entre **Detallado** y **Resumida**, el informe se vuelve a consultar con los filtros ya aplicados.
+3. Revise los totales y los bloques. Al cambiar entre **Detallado** y **Resumido**, el informe se vuelve a consultar con los filtros ya aplicados.
 
 Reglas de los filtros:
 
@@ -74,7 +74,7 @@ Qué entra y qué no:
 
 ## Exportar
 
-1. Con el informe consultado, pulse **Exportar Excel** o **Exportar PDF**.
+1. Con el informe consultado, pulse **Exportar Excel** o **Exportar PDF**. Los botones se activan solo cuando la consulta trae resultados.
 2. El archivo usa los **filtros aplicados** y la vista que esté mostrando.
 3. El archivo se descarga como `informe-gastos-por-tipo-movimiento-referencias_{fecha inicial}_{fecha final}.xlsx` (o `.pdf`).
 
@@ -89,7 +89,7 @@ Si el resultado supera el máximo, no se genera el archivo y el sistema indica e
 
 ## Diferencias con el informe anterior
 
-- **Vista Resumida**: es nueva. Muestra tipo de movimiento y referencia, con el TOTAL GENERAL.
+- **Vista Resumido**: es nueva. Muestra tipo de movimiento y referencia, con el TOTAL GENERAL.
 - **Periodo**: el máximo es ahora **366 días**.
 - **Devoluciones y notas crédito**: salen en negativo y restan en los totales.
 - **Permiso propio**: antes este informe usaba el permiso del informe 246. Ahora tiene su propio permiso sobre la opción 249.
@@ -98,11 +98,11 @@ Si el resultado supera el máximo, no se genera el archivo y el sistema indica e
 
 ## Preguntas frecuentes
 
-**¿Cuál es la diferencia entre Detallado y Resumida?**
-Detallado muestra cada documento dentro de cada proveedor. Resumida suma por tipo de movimiento y referencia, sin proveedores.
+**¿Cuál es la diferencia entre Detallado y Resumido?**
+Detallado muestra cada documento dentro de cada proveedor. Resumido suma por tipo de movimiento y referencia, sin proveedores.
 
 **¿Por qué no aparecen algunos proveedores?**
 Solo aparecen los proveedores con un tercero válido y con documentos de Causación de Gastos en el periodo.
 
-**No me deja consultar, dice «No tienes acceso».**
+**No me deja consultar y aparece «Sin permiso».**
 Su perfil no tiene el permiso Consultar sobre la opción 249. Pida a un administrador que lo asigne.

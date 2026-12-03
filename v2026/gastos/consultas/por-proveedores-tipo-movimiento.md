@@ -29,7 +29,7 @@ Permisos:
 | Ver el informe y consultar | Consultar sobre *Por Proveedores y Tipo Movimiento (248)* |
 | Exportar a Excel o PDF | Exportar sobre *Por Proveedores y Tipo Movimiento (248)* |
 
-Este informe tiene su propio permiso. Si su perfil no tiene **Consultar** sobre él, la pantalla muestra «No tienes acceso», aunque tenga acceso a otro informe de Gastos.
+Este informe tiene su propio permiso. Si su perfil no tiene **Consultar** sobre él, la pantalla muestra el título **Sin permiso** con el texto «Tu perfil no tiene Consultar sobre Por Proveedores y Tipo Movimiento. Pide acceso a un administrador.», aunque tenga acceso a otro informe de Gastos.
 
 [captura pendiente: consultas-por-proveedores-tipo-movimiento/01-detallado]
 
@@ -38,12 +38,12 @@ Este informe tiene su propio permiso. Si su perfil no tiene **Consultar** sobre 
 - **Banda superior**: el periodo consultado y la hora de la consulta, con los botones **Exportar Excel** y **Exportar PDF**.
 - **Filtros**: fecha inicial, fecha final, tipos de movimiento, proveedores, referencias de gasto, centros de costo, compradores, bodegas y el botón **Consultar**.
 - **Vista**: **Detallado** (por defecto) o **Resumido**.
-- **Totales del filtro**: proveedores, líneas, valor bruto, descuento y subtotal. Abra el detalle **Subtotal por proveedor** para ver el subtotal de cada proveedor y el **TOTAL GENERAL**.
-- **Bloques por proveedor**: cada proveedor tiene su código, su nombre y el resumen de bruto, descuento y subtotal. Se muestran **5 proveedores por página**.
+- **Totales del filtro**: proveedores, líneas, valor bruto, Vr. Dscto. y subtotal. El panel de totales no es desplegable.
+- **Bloques por proveedor**: cada proveedor tiene su código, su nombre y el resumen de bruto, Vr. Dscto. y subtotal. Se muestran **5 proveedores por página**.
 
-Columnas en **Detallado**: proveedor, tipo de movimiento, y para cada documento: Número, Fecha, Bruto, Descuento y Subtotal.
+Columnas en **Detallado**: proveedor, tipo de movimiento, y para cada documento: Número, Fecha, Bruto, Vr. Dscto. y Subtotal.
 
-Columnas en **Resumido**: proveedor y tipo de movimiento, con Bruto, Descuento y Subtotal.
+Columnas en **Resumido**: proveedor y tipo de movimiento, con Bruto, Vr. Dscto. y Subtotal.
 
 [captura pendiente: consultas-por-proveedores-tipo-movimiento/02-resumido]
 
@@ -69,7 +69,7 @@ Qué entra y qué no:
 
 ## Exportar
 
-1. Con el informe consultado, pulse **Exportar Excel** o **Exportar PDF**.
+1. Con el informe consultado, pulse **Exportar Excel** o **Exportar PDF**. Los botones se activan solo cuando la consulta trae resultados.
 2. El archivo usa los **filtros aplicados** y la vista que esté mostrando.
 3. El archivo se descarga como `informe-gastos-por-proveedores-tipo-movimiento_{fecha inicial}_{fecha final}.xlsx` (o `.pdf`).
 

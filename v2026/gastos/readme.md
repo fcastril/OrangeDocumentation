@@ -17,13 +17,13 @@ Manuales de las pantallas de Gastos en la nueva versión.
 ## Consultas y reportes
 
 - [Causación de Gastos (informe)](consultas/causacion-gastos.md): lo causado documento por documento en un periodo, con totales por tipo de movimiento, devoluciones en negativo, búsqueda y exportar a Excel o PDF.
-- [Por Proveedores y Referencias](consultas/por-proveedores-referencias.md): lo causado a cada proveedor por referencia de gasto, en vista Detallada o Resumida, sin IVA ni retenciones.
+- [Por Proveedores y Referencias](consultas/por-proveedores-referencias.md): lo causado a cada proveedor por referencia de gasto, en vista Detallado o Resumido, sin IVA ni retenciones.
 - [Por Proveedores y Tipo Movimiento](consultas/por-proveedores-tipo-movimiento.md): lo causado a cada proveedor por tipo de movimiento, con cada documento o solo el total por tipo.
-- [Por Tipo Movimiento y Referencias](consultas/por-tipo-movimiento-referencias.md): lo causado por tipo de movimiento y referencia, en vista Detallada o la nueva vista Resumida.
+- [Por Tipo Movimiento y Referencias](consultas/por-tipo-movimiento-referencias.md): lo causado por tipo de movimiento y referencia, en vista Detallado o la nueva vista Resumido.
 - [Por Tipo Movimiento](consultas/movimientos-por-tipo.md): los documentos de los tipos de movimiento que elija, con totales por tipo y exportar a Excel o PDF.
 
-Los informes admiten hasta 366 días por consulta, salvo Por Tipo Movimiento, que admite 1 mes (31 días). Todos exportan con topes de 50.000 filas en Excel y 4.000 en PDF, y cada uno tiene su propio permiso de Consultar y de Exportar.
+Todos los informes admiten hasta 366 días por consulta. Todos exportan con topes de 50.000 filas en Excel y 4.000 en PDF, y cada uno tiene su propio permiso de Consultar y de Exportar.
 
 ## Movimientos
 
-- [Causación de Gastos: enviar el documento soporte a SIIGO](movimientos/causacion-gastos-documento-soporte-siigo.md): requisitos del documento soporte, cómo enviarlo a SIIGO, qué significa cada estado y las preguntas frecuentes. [pendiente: pantalla 102]
+- [Causación de Gastos: enviar el documento soporte a SIIGO](movimientos/causacion-gastos-documento-soporte-siigo.md): requisitos del documento soporte, cómo enviarlo a SIIGO, qué significa cada estado y las preguntas frecuentes. El botón **Enviar a SIIGO** se activa en una próxima entrega.

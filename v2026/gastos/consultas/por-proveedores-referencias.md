@@ -29,7 +29,7 @@ Permisos:
 | Ver el informe y consultar | Consultar sobre *Por Proveedores y Referencias (246)* |
 | Exportar a Excel o PDF | Exportar sobre *Por Proveedores y Referencias (246)* |
 
-Cada informe tiene su propio permiso. Si su perfil no tiene **Consultar**, la pantalla muestra «No tienes acceso» y no carga datos.
+Cada informe tiene su propio permiso. Si su perfil no tiene **Consultar**, la pantalla muestra el título **Sin permiso** con el texto «Tu perfil no tiene Consultar sobre Por Proveedores y Referencias. Pide acceso a un administrador.» y no carga datos.
 
 [captura pendiente: consultas-por-proveedores-referencias/01-detallado]
 
@@ -38,12 +38,12 @@ Cada informe tiene su propio permiso. Si su perfil no tiene **Consultar**, la pa
 - **Banda superior**: el periodo consultado y la hora de la consulta, con los botones **Exportar Excel** y **Exportar PDF**.
 - **Filtros**: fecha inicial, fecha final, tipos de movimiento, proveedores, referencias de gasto, centros de costo, compradores, bodegas y el botón **Consultar**.
 - **Vista**: **Detallado** (por defecto) o **Resumido**.
-- **Totales del filtro**: proveedores, líneas, valor bruto, descuento y subtotal. Abra el detalle **Subtotal por proveedor** para ver el subtotal de cada proveedor y el **TOTAL GENERAL**.
-- **Bloques por proveedor**: cada proveedor aparece con su código, su nombre y el resumen de bruto, descuento y subtotal. Se muestran **5 proveedores por página**.
+- **Totales del filtro**: proveedores, líneas, valor bruto, Vr. Dscto. y subtotal. El panel de totales no es desplegable.
+- **Bloques por proveedor**: cada proveedor aparece con su código, su nombre y el resumen de bruto, Vr. Dscto. y subtotal. Se muestran **5 proveedores por página**.
 
-Columnas en **Detallado**: proveedor, referencia, y para cada línea: Tipo, Número, Fecha, Cantidad, Valor, Bruto, Descuento y Subtotal.
+Columnas en **Detallado**: proveedor, referencia, y para cada línea: Tipo, Número, Fecha, Cantidad, Valor, Bruto, Vr. Dscto. y Subtotal.
 
-Columnas en **Resumido**: proveedor y referencia, con Bruto, Descuento y Subtotal.
+Columnas en **Resumido**: proveedor y referencia, con Bruto, Vr. Dscto. y Subtotal.
 
 [captura pendiente: consultas-por-proveedores-referencias/02-resumido]
 
@@ -69,7 +69,7 @@ Qué entra y qué no:
 
 ## Exportar
 
-1. Con el informe consultado, pulse **Exportar Excel** o **Exportar PDF**.
+1. Con el informe consultado, pulse **Exportar Excel** o **Exportar PDF**. Los botones se activan solo cuando la consulta trae resultados.
 2. El archivo usa los **filtros aplicados**, no los que tenga escritos sin consultar, y la vista que esté mostrando.
 3. El archivo se descarga como `informe-gastos-por-proveedores-referencias_{fecha inicial}_{fecha final}.xlsx` (o `.pdf`).
 
@@ -101,5 +101,5 @@ Los subtotales son del filtro completo. La página muestra 5 proveedores a la ve
 **¿Por qué no veo IVA ni retenciones?**
 Este informe muestra los importes del gasto. Para ver IVA y retenciones por documento, use el informe de Causación de Gastos.
 
-**No me deja consultar, dice «No tienes acceso».**
+**No me deja consultar y aparece «Sin permiso».**
 Su perfil no tiene el permiso Consultar sobre este informe. Pida a un administrador que lo asigne.

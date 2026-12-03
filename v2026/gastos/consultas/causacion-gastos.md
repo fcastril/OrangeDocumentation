@@ -29,7 +29,7 @@ Permisos:
 | Ver el informe y consultar | Consultar sobre *Causación de Gastos (106)* |
 | Exportar a Excel o PDF | Exportar sobre *Causación de Gastos (106)* |
 
-Cada informe de Gastos tiene su propio permiso. Si su perfil no tiene **Consultar**, la pantalla muestra «No tienes acceso» y no carga datos. Si no tiene **Exportar**, los botones de exportar no aparecen.
+Cada informe de Gastos tiene su propio permiso. Si su perfil no tiene **Consultar**, la pantalla muestra el título **Sin permiso** con el texto «Tu perfil no tiene Consultar sobre Causación de Gastos (consultas). Pide acceso a un administrador.» y no carga datos. Si no tiene **Exportar**, los botones de exportar no aparecen.
 
 [captura pendiente: consultas-causacion-gastos/01-consulta]
 
@@ -74,7 +74,7 @@ El campo **Buscar por número, tercero o documento…** busca en el servidor, so
 
 ## Exportar
 
-1. Con el informe consultado, pulse **Exportar Excel** o **Exportar PDF**.
+1. Con el informe consultado, pulse **Exportar Excel** o **Exportar PDF**. Los botones se activan solo cuando la consulta trae resultados.
 2. El archivo sale con los **mismos filtros que ya aplicó** y con la búsqueda que tenga escrita. Los filtros que cambió y no consultó no se usan.
 3. Al terminar, el archivo se descarga con el nombre `informe-gastos-causacion-gastos_{fecha inicial}_{fecha final}.xlsx` (o `.pdf`).
 
@@ -87,7 +87,7 @@ Topes de exportación:
 
 Si el resultado supera el máximo, el sistema no genera el archivo y le indica el límite. Acote el periodo o los filtros y vuelva a exportar. Si el PDF es demasiado grande, puede exportar a Excel. En Excel los importes son números, listos para sumar.
 
-Mientras se genera el archivo aparece «Generando el archivo…». Si falla, aparece un aviso con el botón para intentarlo de nuevo; sus filtros se conservan.
+Mientras se genera el archivo aparece «Generando el archivo…». Si falla, aparece una alerta que puede descartar. La alerta no tiene botón para reintentar: vuelva a pulsar **Exportar Excel** o **Exportar PDF**.
 
 [captura pendiente: consultas-causacion-gastos/04-exportando-excel]
 
@@ -95,7 +95,7 @@ Mientras se genera el archivo aparece «Generando el archivo…». Si falla, apa
 
 - **Con Consultar**: ve el informe, puede cambiar filtros, consultar, buscar y paginar.
 - **Con Consultar y Exportar**: además puede descargar Excel y PDF.
-- **Sin Consultar**: ve el aviso «No tienes acceso» y ninguna cifra ni botón.
+- **Sin Consultar**: ve el aviso **Sin permiso** y ninguna cifra ni botón.
 
 ## Diferencias con el informe anterior
 
