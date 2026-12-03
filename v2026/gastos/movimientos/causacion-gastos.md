@@ -153,7 +153,7 @@ Si la causación tiene una solicitud ligada, el aviso le dice que se liberan uni
 
 ## 🗑️ Eliminar una causación
 
-1. Use **Eliminar** en el listado o dentro de la causación, y confirme.
+1. Use **Eliminar** en el listado o dentro de la causación. Para confirmar, escriba en el campo **Número del documento** el número de la causación tal como aparece en su título; el botón **Eliminar** se habilita cuando coincide.
 
 Solo se puede eliminar una causación **sin documentos dependientes**. Si tiene pagos u otros documentos ligados, el sistema no la elimina. En ese caso, use **Anular**.
 
