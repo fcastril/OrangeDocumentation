@@ -31,7 +31,7 @@ Permisos:
 
 Este informe tiene su propio permiso. Si su perfil no tiene **Consultar** sobre él, la pantalla muestra el título **Sin permiso** con el texto «Tu perfil no tiene Consultar sobre Por Proveedores y Tipo Movimiento. Pide acceso a un administrador.», aunque tenga acceso a otro informe de Gastos.
 
-![Informe Por Proveedores y Tipo Movimiento: parte superior con filtros y botones de exportar](../recursos/img/consultas-por-proveedores-tipo-movimiento/01-detallado.png)
+![Informe Por Proveedores y Tipo Movimiento en vista Detallado: filtros, totales del filtro y los documentos de cada proveedor por tipo](../recursos/img/consultas-por-proveedores-tipo-movimiento/01-detallado.png)
 
 ## Pantalla principal
 
@@ -45,7 +45,7 @@ Columnas en **Detallado**: proveedor, tipo de movimiento, y para cada documento:
 
 Columnas en **Resumido**: proveedor y tipo de movimiento, con Bruto, Vr. Dscto. y Subtotal.
 
-[captura pendiente: consultas-por-proveedores-tipo-movimiento/02-resumido]
+![Informe Por Proveedores y Tipo Movimiento en vista Resumido: cada proveedor con sus tipos de movimiento y sus subtotales](../recursos/img/consultas-por-proveedores-tipo-movimiento/02-resumido.png)
 
 ## Cómo consultar
 
