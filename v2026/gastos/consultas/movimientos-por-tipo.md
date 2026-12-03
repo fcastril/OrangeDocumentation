@@ -53,7 +53,7 @@ Las columnas son: Tipo movto, Consecutivo, Doc. referencia, Fecha, Tercero, Docu
 Reglas de los filtros:
 
 - **Fecha inicial** y **fecha final** son obligatorias. La inicial no puede ser posterior a la final, y la final no puede ser futura.
-- El periodo no puede superar **1 mes (31 días)**. Este límite es menor que el de los informes de proveedores y de Causación de Gastos, que llegan a 366 días.
+- El periodo no puede superar **366 días**, igual que los informes de proveedores y de Causación de Gastos. Si no cambia las fechas, la pantalla carga el último mes.
 - **Tipos de movimiento** es obligatorio: elija al menos uno. Trae los tipos de Causación de Gastos y de Solicitud de Gastos.
 - **Centros de costo** y **Bodegas** son opcionales. Vacío significa todos.
 - Cambiar un filtro no consulta: hay que pulsar **Consultar**.
@@ -89,8 +89,8 @@ Mientras se genera el archivo aparece «Generando el archivo…». Si falla, sus
 
 ## Preguntas frecuentes
 
-**¿Por qué no puedo consultar un periodo de más de un mes?**
-Este informe admite hasta 1 mes (31 días). Para periodos más largos, use el informe Causación de Gastos o los informes por proveedor.
+**¿Por qué no puedo consultar un periodo de más de un año?**
+Este informe admite hasta 366 días. Para periodos más largos, consulte por tramos de hasta 366 días.
 
 **¿Por qué me pide elegir un tipo de movimiento?**
 Es obligatorio. Elija uno o varios tipos antes de consultar.
