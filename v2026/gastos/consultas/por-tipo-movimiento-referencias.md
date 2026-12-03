@@ -36,7 +36,7 @@ Permisos:
 
 Este informe tiene su propio permiso sobre la opción 249. Si no tiene **Consultar**, la pantalla muestra el título **Sin permiso** con el texto «Tu perfil no tiene Consultar sobre Por Tipo Movimiento y Referencias. Pide acceso a un administrador.» y no carga datos.
 
-![Informe Por Tipo Movimiento y Referencias: parte superior con filtros y botones de exportar](../recursos/img/consultas-por-tipo-movimiento-referencias/01-detallado.png)
+![Informe Por Tipo Movimiento y Referencias en vista Detallado: filtros, totales del filtro y las líneas de cada proveedor](../recursos/img/consultas-por-tipo-movimiento-referencias/01-detallado.png)
 
 ## Pantalla principal
 
@@ -50,7 +50,7 @@ Columnas en **Detallado**: proveedor y tipo de movimiento, y para cada documento
 
 Columnas en **Resumido**: tipo de movimiento y referencia, con Bruto, Vr. Dscto. y Subtotal.
 
-[captura pendiente: consultas-por-tipo-movimiento-referencias/02-resumida]
+![Informe Por Tipo Movimiento y Referencias en vista Resumido: cada tipo de movimiento con sus referencias, subtotales y el total general](../recursos/img/consultas-por-tipo-movimiento-referencias/02-resumida.png)
 
 ## Cómo consultar
 

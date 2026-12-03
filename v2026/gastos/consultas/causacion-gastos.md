@@ -44,7 +44,7 @@ La pantalla tiene cuatro partes:
 
 Las columnas de la tabla son: Tipo, Número, Fecha, Tercero, Dcto. Refer., Vr. Bruto, Vr. Dscto., Subtotal, IVA, ReteFuente, ReteICA, ReteIVA, Segu/Fletes, Otros Valores y Total. El orden es fijo: primero por tipo de movimiento, luego por fecha y por número de documento. No se ordena tocando los encabezados.
 
-[captura pendiente: consultas-causacion-gastos/02-devoluciones-y-anulados]
+![Informe Causación de Gastos con devoluciones: la nota crédito NC-120 sale en negativo y resta en el subtotal y en el total](../recursos/img/consultas-causacion-gastos/02-devoluciones-y-anulados.png)
 
 ## Cómo consultar
 
@@ -68,7 +68,7 @@ Qué entra y qué no:
 
 ## Buscar en la tabla
 
-El campo **Buscar por número, tercero o documento…** busca en el servidor, sobre todo el resultado del filtro, no solo en la página. Escriba al menos **2 caracteres** y busca por número de documento, nombre del tercero o documento de referencia. Si no hay coincidencias, la tabla dice «Sin coincidencias para la búsqueda».
+El campo **Buscar por número, tercero o documento…** busca en el servidor, sobre todo el resultado del filtro, no solo en la página. Escriba al menos **2 caracteres** y busca por número de documento, nombre del tercero o documento de referencia. Si no hay coincidencias, la pantalla muestra **0 resultados para «…»** con el texto que escribió.
 
 ![Búsqueda sin resultados: «0 resultados» para el texto buscado, con los botones de exportar desactivados](../recursos/img/consultas-causacion-gastos/03-busqueda-sin-coincidencias.png)
 
