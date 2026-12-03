@@ -31,7 +31,7 @@ Permisos:
 
 Cada informe tiene su propio permiso. Si su perfil no tiene **Consultar**, la pantalla muestra el título **Sin permiso** con el texto «Tu perfil no tiene Consultar sobre Por Proveedores y Referencias. Pide acceso a un administrador.» y no carga datos.
 
-[captura pendiente: consultas-por-proveedores-referencias/01-detallado]
+![Informe Por Proveedores y Referencias: parte superior con filtros y botones de exportar](../recursos/img/consultas-por-proveedores-referencias/01-detallado.png)
 
 ## Pantalla principal
 

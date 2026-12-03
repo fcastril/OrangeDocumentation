@@ -31,7 +31,7 @@ Permisos:
 
 Este informe tiene su propio permiso. Si su perfil no tiene **Consultar** sobre él, la pantalla muestra el título **Sin permiso** con el texto «Tu perfil no tiene Consultar sobre Por Proveedores y Tipo Movimiento. Pide acceso a un administrador.», aunque tenga acceso a otro informe de Gastos.
 
-[captura pendiente: consultas-por-proveedores-tipo-movimiento/01-detallado]
+![Informe Por Proveedores y Tipo Movimiento: parte superior con filtros y botones de exportar](../recursos/img/consultas-por-proveedores-tipo-movimiento/01-detallado.png)
 
 ## Pantalla principal
 

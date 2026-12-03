@@ -31,7 +31,7 @@ Permisos:
 
 Si su perfil no tiene **Consultar** sobre este informe, la pantalla muestra «No tienes acceso a esta consulta» y no carga datos.
 
-[captura pendiente: consultas-movimientos-por-tipo/01-consulta]
+![Informe Por Tipo Movimiento consultado con dos tipos de movimiento, totales y tabla](../recursos/img/consultas-movimientos-por-tipo/01-consulta.png)
 
 ## Pantalla principal
 
@@ -42,7 +42,7 @@ Si su perfil no tiene **Consultar** sobre este informe, la pantalla muestra «No
 
 Las columnas son: Tipo movto, Consecutivo, Doc. referencia, Fecha, Tercero, Documento, Cantidad, Vr. bruto, Vr. Dscto., Subtotal, IVA, Retefuente, ReteICA, ReteIVA, Segu/Fletes, Otros valores y Total.
 
-[captura pendiente: consultas-movimientos-por-tipo/02-inicial]
+![Informe antes de consultar: filtros elegidos y el mensaje «Elige los filtros y pulsa Consultar»](../recursos/img/consultas-movimientos-por-tipo/02-inicial.png)
 
 ## Cómo consultar
 

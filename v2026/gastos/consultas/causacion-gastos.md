@@ -31,7 +31,7 @@ Permisos:
 
 Cada informe de Gastos tiene su propio permiso. Si su perfil no tiene **Consultar**, la pantalla muestra el título **Sin permiso** con el texto «Tu perfil no tiene Consultar sobre Causación de Gastos (consultas). Pide acceso a un administrador.» y no carga datos. Si no tiene **Exportar**, los botones de exportar no aparecen.
 
-[captura pendiente: consultas-causacion-gastos/01-consulta]
+![Informe Causación de Gastos consultado: botones de exportar, filtros y totales del filtro](../recursos/img/consultas-causacion-gastos/01-consulta.png)
 
 ## Pantalla principal
 
@@ -70,7 +70,7 @@ Qué entra y qué no:
 
 El campo **Buscar por número, tercero o documento…** busca en el servidor, sobre todo el resultado del filtro, no solo en la página. Escriba al menos **2 caracteres** y busca por número de documento, nombre del tercero o documento de referencia. Si no hay coincidencias, la tabla dice «Sin coincidencias para la búsqueda».
 
-[captura pendiente: consultas-causacion-gastos/03-busqueda-sin-coincidencias]
+![Búsqueda sin resultados: «0 resultados» para el texto buscado, con los botones de exportar desactivados](../recursos/img/consultas-causacion-gastos/03-busqueda-sin-coincidencias.png)
 
 ## Exportar
 
@@ -89,7 +89,7 @@ Si el resultado supera el máximo, el sistema no genera el archivo y le indica e
 
 Mientras se genera el archivo aparece «Generando el archivo…». Si falla, aparece una alerta que puede descartar. La alerta no tiene botón para reintentar: vuelva a pulsar **Exportar Excel** o **Exportar PDF**.
 
-[captura pendiente: consultas-causacion-gastos/04-exportando-excel]
+![Exportación en curso: el informe muestra «Generando el archivo…»](../recursos/img/consultas-causacion-gastos/04-exportando-excel.png)
 
 ## Qué ve cada perfil
 

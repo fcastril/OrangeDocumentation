@@ -41,7 +41,7 @@ Permisos:
 
 Solo verá los tipos de causación que su perfil tiene autorizados. Para ver la pantalla de solicitudes necesita el permiso de la opción 101.
 
-[captura pendiente: causacion-gastos-listado (story por crear)]
+![Listado de causaciones con filtros, tarjetas de resumen y tabla](../recursos/img/causacion-gastos/01-listado.png)
 
 ## 🖥️ Pantalla principal
 
@@ -72,7 +72,7 @@ El listado muestra las causaciones de su compañía, de la más reciente a la m�
 
 Todo el flujo se puede hacer con el teclado.
 
-[captura pendiente: causacion-gastos-crear (story por crear)]
+![Causación abierta CG-1245 con líneas ligadas a solicitudes de gasto](../recursos/img/causacion-gastos/02-crear.png)
 
 ## 🔗 Ligar una línea a una solicitud de gasto
 
@@ -85,7 +85,7 @@ Al ligar, la línea toma de la solicitud su centro de costos, valor, descuento e
 
 La pestaña **Solicitudes de gasto** de la causación muestra las solicitudes a las que están ligadas sus líneas.
 
-[captura pendiente: causacion-gastos-traer-solicitud (story por crear)]
+![Diálogo Traer solicitud con las solicitudes cerradas del proveedor y sus líneas con saldo](../recursos/img/causacion-gastos/03-traer-solicitud.png)
 
 ### ¿Qué puede salir mal?
 

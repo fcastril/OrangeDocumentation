@@ -44,7 +44,7 @@ Permisos:
 
 Sin el permiso **Consultar** la opción no aparece en el menú. Además, solo verá los tipos de solicitud que su perfil tiene autorizados.
 
-[captura pendiente: solicitud-gastos-listado (story por crear)]
+![Listado de solicitudes de gasto con filtros, tarjetas de resumen y tabla](../recursos/img/solicitud-gastos/01-listado.png)
 
 ## 🖥️ Pantalla principal
 
@@ -88,7 +88,7 @@ El listado muestra las solicitudes de su compañía, de la más reciente a la m�
 
 Todo el flujo se puede hacer con el teclado.
 
-[captura pendiente: solicitud-gastos-crear (story por crear)]
+![Solicitud abierta SG-250 con su encabezado y la tabla de líneas](../recursos/img/solicitud-gastos/02-crear.png)
 
 ### ¿Qué puede salir mal?
 
@@ -149,7 +149,7 @@ Eliminar requiere el permiso *Eliminar*.
 
 Dentro de la solicitud, la pestaña **Causaciones ligadas** muestra las causaciones que tocan esta solicitud, con las columnas **Tipo**, **Número**, **Fecha** y **Cantidad**. El número es solo texto: no se puede pulsar para abrir la causación.
 
-[captura pendiente: solicitud-gastos-causaciones-ligadas (story por crear)]
+![Solicitud cerrada SG-248 con la pestaña Causaciones ligadas abierta](../recursos/img/solicitud-gastos/03-causaciones-ligadas.png)
 
 Si la fecha de entrega ya pasó y faltan unidades por causar, la solicitud muestra un aviso con la fecha y la cantidad pendiente.
 

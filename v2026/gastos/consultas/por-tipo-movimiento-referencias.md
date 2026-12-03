@@ -36,7 +36,7 @@ Permisos:
 
 Este informe tiene su propio permiso sobre la opción 249. Si no tiene **Consultar**, la pantalla muestra el título **Sin permiso** con el texto «Tu perfil no tiene Consultar sobre Por Tipo Movimiento y Referencias. Pide acceso a un administrador.» y no carga datos.
 
-[captura pendiente: consultas-por-tipo-movimiento-referencias/01-detallado]
+![Informe Por Tipo Movimiento y Referencias: parte superior con filtros y botones de exportar](../recursos/img/consultas-por-tipo-movimiento-referencias/01-detallado.png)
 
 ## Pantalla principal
 
