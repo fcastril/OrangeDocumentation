@@ -16,4 +16,6 @@ Manuales de las pantallas de Gastos en la nueva versión.
 
 ## Movimientos
 
+- [Solicitud de Gastos](movimientos/solicitud-gastos.md): el compromiso de compra de un gasto o servicio, con sus líneas, su saldo por causar, cerrar, anular, eliminar, adjuntos e impresión.
+- [Causación de Gastos](movimientos/causacion-gastos.md): registrar el gasto de un proveedor, ligarlo a una solicitud con **Traer solicitud**, retenciones, cierre con asiento y cartera, anular y eliminar.
 - [Causación de Gastos: enviar el documento soporte a SIIGO](movimientos/causacion-gastos-documento-soporte-siigo.md): requisitos del documento soporte, cómo enviarlo a SIIGO, qué significa cada estado y las preguntas frecuentes. [pendiente: pantalla 102]
