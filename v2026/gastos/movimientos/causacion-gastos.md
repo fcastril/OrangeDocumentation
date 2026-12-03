@@ -36,7 +36,8 @@ Permisos:
 | Anular | Anular |
 | Eliminar | Eliminar |
 | Imprimir | Imprimir |
-| **Traer solicitud** | Consultar también sobre *Solicitud de Gastos* [por confirmar: regla propuesta, pendiente de aprobación] |
+| **Traer solicitud** | Consultar también sobre *Solicitud de Gastos* |
+| Subir o quitar adjuntos de una causación abierta | Actualizar |
 
 Solo verá los tipos de causación que su perfil tiene autorizados. Para ver la pantalla de solicitudes necesita el permiso de la opción 101.
 
@@ -50,7 +51,7 @@ El listado muestra las causaciones de su compañía, de la más reciente a la m�
 |----------|----------------|
 | **?** (junto al título) | Abre esta ayuda en un panel lateral. |
 | **Nueva causación** | Crea una causación. |
-| Filtros | Fecha, tipo, proveedor, comprador, estado y **Con solicitud ligada** (o **Sin solicitud ligada**). |
+| Filtros | **Desde**, **Hasta** (máximo 366 días), **Tipo de movimiento**, **Proveedor**, **Estado** (puede elegir varios), **Documento o número** y el interruptor **Con solicitud ligada**. |
 | Columna **Solicitudes ligadas** | Las solicitudes de gasto a las que están ligadas las líneas. |
 | Acciones de cada fila | **Ver**, **Editar**, **Imprimir**, **Anular** y **Eliminar**. Solo aparecen las que su perfil puede usar. |
 
@@ -67,8 +68,7 @@ El listado muestra las causaciones de su compañía, de la más reciente a la m�
    - elija la **referencia de gasto**;
    - escriba la **cantidad** y el **valor**;
    - revise el **descuento**, el **IVA** y el **centro de costos**;
-   - si el proveedor realiza una retención, la **cuenta** de esa retención es obligatoria.
-7. Cada línea se guarda sola al completarla. El número de la causación lo asigna el sistema.
+7. Pulse **Agregar línea** para guardar cada línea. Las líneas no se guardan solas. El número de la causación lo asigna el sistema.
 
 Todo el flujo se puede hacer con el teclado.
 
@@ -78,7 +78,7 @@ Todo el flujo se puede hacer con el teclado.
 
 Hay dos formas:
 
-- **Traer solicitud:** elija el proveedor y pulse **Traer solicitud**. Verá sus solicitudes cerradas que aún tengan saldo. Marque las líneas y la cantidad que quiere causar. Puede incluir las solicitudes vencidas con la casilla **Incluir solicitudes vencidas**.
+- **Traer solicitud:** el botón siempre aparece, pero se activa cuando elige el proveedor. Al pulsarlo verá sus solicitudes cerradas que aún tengan saldo. Marque las líneas y la cantidad que quiere causar. Puede incluir las solicitudes vencidas con la casilla **Incluir solicitudes vencidas**. Para ver esas solicitudes su perfil necesita *Consultar* sobre Solicitud de Gastos (opción 101); sin ese permiso, el diálogo muestra el aviso *No se pudieron cargar las solicitudes de gasto.*
 - **Solicitud de gasto** en la línea: si ya conoce la solicitud, indíquela en la línea.
 
 Al ligar, la línea toma de la solicitud su centro de costos, valor, descuento e IVA. La cantidad sí puede cambiarla, pero no puede pasar del saldo de la solicitud.
@@ -110,13 +110,13 @@ La pestaña **Solicitudes de gasto** de la causación muestra las solicitudes a 
 ## 💰 Retenciones, flete y otros valores
 
 - Las retenciones del proveedor se calculan solo si el subtotal de las líneas alcanza la base de la retención. Retención en la fuente y retención de ICA se calculan sobre el subtotal; la retención de IVA sobre el IVA.
-- El **flete** y los **otros valores** se suman al total.
+- **Seguro y fletes** y **Otros valores** se suman al total.
 - La pantalla, el cierre y la impresión muestran los mismos valores.
 
 ## ✏️ Editar una causación
 
-1. Abra la causación y pulse **Editar**.
-2. Cambie los datos o las líneas.
+1. Abra la causación desde el listado con la acción **Editar** de su fila. Dentro de la causación no hay botón *Editar*: si su perfil tiene el permiso, cambia los datos y las líneas directamente.
+2. Cambie los datos o las líneas. Para una línea nueva pulse **Agregar línea**; para una existente, pulse **Guardar cambios** al terminar. Las líneas no se guardan solas.
 
 Reglas:
 
@@ -127,7 +127,7 @@ Reglas:
 ## ✅ Cerrar una causación
 
 1. Abra la causación con al menos una línea.
-2. Pulse **Cerrar** y confirme.
+2. Pulse **Cerrar transacción**. En el diálogo «¿Cerrar [número]? Quedará contabilizado y de solo lectura.», confirme.
 
 Al cerrar:
 
@@ -138,7 +138,7 @@ Al cerrar:
 
 Si el asiento no cuadra, el cierre se rechaza y la causación queda abierta, sin cambios a medias.
 
-Si el tipo de causación no tiene cuentas configuradas, la causación se cierra **sin asiento** y la pantalla lo indica con el mensaje *Este tipo no genera contabilidad*. [por confirmar: texto exacto del aviso en la pantalla]
+La pestaña **Contabilidad** siempre está visible. Si el documento aún no tiene asiento, la pestaña muestra *Este documento aún no tiene asiento contable*, sin filas. El asiento se recalcula con cada línea guardada y al cerrar.
 
 Una causación cerrada puede imprimirse. En ella no se pueden agregar archivos.
 
@@ -157,7 +157,7 @@ Si la causación tiene una solicitud ligada, el aviso le dice que se liberan uni
 
 Solo se puede eliminar una causación **sin documentos dependientes**. Si tiene pagos u otros documentos ligados, el sistema no la elimina. En ese caso, use **Anular**.
 
-Eliminar requiere el permiso *Eliminar*. Si la causación tenía una solicitud ligada, el aviso indica que la solicitud queda libre.
+Eliminar requiere el permiso *Eliminar*. El diálogo pide confirmar la eliminación con sus líneas y adjuntos. Si la causación tenía una solicitud ligada, el aviso indica que la solicitud queda libre.
 
 ## 🖨️ Imprimir
 
@@ -167,7 +167,7 @@ Si la causación tiene demasiadas líneas para el PDF, el aviso le pide usar **I
 
 ## 📎 Adjuntos
 
-Puede adjuntar archivos de hasta **10 MB** por causación mientras esté abierta. En una causación cerrada no se pueden agregar archivos. Si el archivo supera el cupo, aparece el mensaje *El archivo supera el cupo de 10 MB de la causación.*
+Puede adjuntar archivos de hasta **10 MB** por causación mientras esté abierta, con el permiso *Actualizar*. Para quitar un adjunto también necesita *Actualizar*. En una causación cerrada no se pueden agregar archivos. Si el archivo supera el cupo, aparece el mensaje *El archivo supera el cupo de 10 MB de la causación.*
 
 ## 🔄 Cambios de otros usuarios (en vivo)
 
@@ -181,8 +181,11 @@ Puede adjuntar archivos de hasta **10 MB** por causación mientras esté abierta
 **¿Por qué no veo la opción en el menú?**  
 Su perfil no tiene el permiso *Consultar* sobre Causación de Gastos. Pida acceso a un administrador.
 
-**¿Por qué no aparece el botón Traer solicitud?**  
-Necesita el permiso *Consultar* sobre Solicitud de Gastos, y el proveedor debe tener solicitudes cerradas con saldo.
+**¿Por qué el botón Traer solicitud está deshabilitado?**  
+Elija primero el proveedor. El botón siempre está visible, pero solo se activa con un proveedor elegido.
+
+**¿Por qué el diálogo dice que no se pudieron cargar las solicitudes de gasto?**  
+Su perfil necesita el permiso *Consultar* sobre Solicitud de Gastos. Pida acceso a un administrador.
 
 **¿Por qué el proveedor no aparece con solicitudes?**  
 Solo se listan solicitudes cerradas, no anuladas y con saldo mayor a cero.
@@ -193,8 +196,8 @@ Sí, si el tipo de causación lo permite. Las líneas sin solicitud se registran
 **¿Qué pasa con el saldo si anulo una causación?**  
 Si tenía una solicitud ligada, la solicitud recupera ese saldo.
 
-**¿Por qué la causación cerró sin asiento?**  
-El tipo de causación no genera contabilidad: no tiene cuentas configuradas. La pantalla lo indica al cerrar. Si necesita asiento para ese tipo, consulte con el administrador.
+**¿Por qué la pestaña Contabilidad no muestra filas?**  
+Mientras el documento no tiene asiento, la pestaña dice *Este documento aún no tiene asiento contable*. El asiento se recalcula con cada línea guardada y al cerrar. Si el asiento no es el que espera, consulte con el administrador.
 
 ## 📚 Relacionado
 

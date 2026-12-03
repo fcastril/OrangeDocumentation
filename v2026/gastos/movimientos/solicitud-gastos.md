@@ -14,7 +14,7 @@
 
 ## 📋 Descripción
 
-Una **solicitud de gasto** es el compromiso de compra de un gasto o servicio con un proveedor: qué se va a pagar, a quién, por cuánto y cuándo. Funciona como una orden de compra, pero para gastos: no mueve inventario ni cartera.
+Una **solicitud de gasto** es el compromiso de compra de un gasto o servicio con un proveedor: qué se va a pagar, a quién, por cuánto y cuándo. No mueve inventario ni cartera.
 
 Desde la solicitud, la **Causación de Gastos** registra el gasto cuando llega la factura del proveedor. Cada causación descuenta de la solicitud lo que causa, y la solicitud muestra cuánto falta por causar.
 
@@ -35,6 +35,7 @@ Permisos:
 | Ver el listado y las solicitudes | Consultar sobre *Solicitud de Gastos* |
 | Crear una solicitud | Crear |
 | Editar una solicitud abierta | Actualizar |
+| Subir o quitar adjuntos de una solicitud abierta | Actualizar |
 | Cerrar una solicitud | Actualizar |
 | Editar una solicitud cerrada | El permiso para editar documentos cerrados, con el periodo abierto |
 | Anular una solicitud | Anular |
@@ -53,7 +54,8 @@ El listado muestra las solicitudes de su compañía, de la más reciente a la m�
 |----------|----------------|
 | **?** (junto al título) | Abre esta ayuda en un panel lateral. |
 | **Nueva solicitud** | Crea una solicitud. |
-| **Tipo de solicitud**, **Causación** y **Consecutivo** | Filtran el listado. |
+| **Desde** y **Hasta** | Rango de fechas del listado. No puede superar 12 meses. |
+| **Tipo de solicitud**, **Proveedor**, **Comprador**, **Estado** y **Número** | Filtran el listado. El número es el consecutivo de la solicitud. |
 | **Causación** | Filtra por estado: *Sin causar*, *Causada parcialmente* o *Causada*. Para usar este filtro debe indicar un rango de fechas. |
 | Tarjetas de resumen | Cuántas solicitudes están causadas o sin causar, cuántas unidades faltan por causar y cuál es el valor pendiente. |
 | Columna **Solicitud** | Número de la solicitud. Al pulsarlo se abre. |
@@ -81,7 +83,7 @@ El listado muestra las solicitudes de su compañía, de la más reciente a la m�
    - elija la **referencia de gasto** (escriba su código o nombre);
    - escriba la **cantidad** y el **valor**. Si la referencia no tiene valor, la solicitud sugiere el valor que tiene ese proveedor;
    - revise el **descuento** y el **IVA**. El sistema los calcula según el tipo y el impuesto vigente.
-5. Cada línea se guarda sola al completarla. El número de la solicitud lo asigna el sistema.
+5. Pulse **Agregar línea** para guardar cada línea. Las líneas no se guardan solas. El número de la solicitud lo asigna el sistema.
 6. Para cerrar la solicitud necesita al menos una línea.
 
 Todo el flujo se puede hacer con el teclado.
@@ -107,8 +109,8 @@ Todo el flujo se puede hacer con el teclado.
 
 ## ✏️ Editar una solicitud
 
-1. Abra la solicitud desde el listado y pulse **Editar**.
-2. Cambie los datos o las líneas. Cada cambio se guarda al terminar la línea.
+1. Abra la solicitud desde el listado con la acción **Editar** de su fila. Dentro de la solicitud no hay botón *Editar*: si su perfil tiene el permiso, cambia los datos y las líneas directamente.
+2. Cambie los datos o las líneas. Para una línea nueva pulse **Agregar línea**; para una existente, pulse **Guardar cambios** al terminar. Las líneas no se guardan solas.
 
 Reglas:
 
@@ -137,7 +139,7 @@ El aviso le dice cuántas causaciones están ligadas. Anular **no** cambia lo qu
 
 ## 🗑️ Eliminar una solicitud
 
-1. Use **Eliminar** en el listado o dentro de la solicitud, y confirme.
+1. Use **Eliminar** en el listado o dentro de la solicitud. Para confirmar, escriba el prefijo y el consecutivo de la solicitud tal como aparecen en su título («prefijo-consecutivo») y pulse **Eliminar solicitud**.
 
 Solo se puede eliminar una solicitud **sin causaciones**. Si tiene causaciones ligadas, el sistema no la elimina y le indica cuántas tiene. En ese caso, use **Anular**.
 
@@ -145,7 +147,7 @@ Eliminar requiere el permiso *Eliminar*.
 
 ## 🔗 Causaciones ligadas
 
-Dentro de la solicitud, la pestaña **Causaciones ligadas** muestra las causaciones que tocan esta solicitud, con su número, fecha y valor. Si tiene permiso para ver la Causación de Gastos, puede abrir cada una desde ahí.
+Dentro de la solicitud, la pestaña **Causaciones ligadas** muestra las causaciones que tocan esta solicitud, con las columnas **Tipo**, **Número**, **Fecha** y **Cantidad**. El número es solo texto: no se puede pulsar para abrir la causación.
 
 [captura pendiente: solicitud-gastos-causaciones-ligadas (story por crear)]
 
@@ -153,15 +155,13 @@ Si la fecha de entrega ya pasó y faltan unidades por causar, la solicitud muest
 
 ## 🖨️ Imprimir
 
-Desde el listado (**Imprimir**) o dentro de la solicitud, puede imprimir la solicitud en tamaño carta o A4. El formato muestra los valores, el valor en letras y los textos de *Solicitud de Gasto*. Se distingue entre original y copia.
+Desde el listado (**Imprimir**) o dentro de la solicitud, puede imprimir la solicitud en tamaño **Carta** o **A4**, como **Original** o **Copia**. Con **Imprimir** la envía a la impresora; con **Descargar PDF** la guarda como archivo. El formato muestra los valores, el valor en letras y los textos de *Solicitud de Gasto*.
 
-Solo se imprimen solicitudes **cerradas y no anuladas**.
-
-[por confirmar: en la versión actual la pantalla muestra el mensaje *La impresión de la solicitud aún no está disponible* y deshabilita el botón. Confirmar con el administrador antes de dar este paso al usuario.]
+Solo se imprimen solicitudes **cerradas y no anuladas**. Para imprimir necesita el permiso *Imprimir*.
 
 ## 📎 Adjuntos
 
-Puede adjuntar archivos de hasta **10 MB** por solicitud mientras esté abierta. En una solicitud cerrada o anulada los adjuntos solo se ven y se descargan.
+Puede adjuntar archivos de hasta **10 MB** por solicitud mientras esté abierta, con el permiso *Actualizar*. Para quitar un adjunto también necesita *Actualizar*. En una solicitud cerrada o anulada los adjuntos solo se ven y se descargan.
 
 Si el archivo supera el cupo, aparece el mensaje *El archivo supera el cupo de 10 MB de la solicitud.*
 
