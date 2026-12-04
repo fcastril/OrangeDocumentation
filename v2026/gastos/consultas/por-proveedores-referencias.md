@@ -71,7 +71,7 @@ Qué entra y qué no:
 
 1. Con el informe consultado, pulse **Exportar Excel** o **Exportar PDF**. Los botones se activan solo cuando la consulta trae resultados.
 2. El archivo usa los **filtros aplicados**, no los que tenga escritos sin consultar, y la vista que esté mostrando.
-3. El archivo se descarga como `informe-gastos-por-proveedores-referencias_{fecha inicial}_{fecha final}.xlsx` (o `.pdf`).
+3. El Excel se descarga como `informe-gastos-por-proveedores-referencias_{fecha inicial}_{fecha final}.xlsx`; el PDF se abre en una pestaña nueva con el nombre `informe-gastos-por-proveedores-referencias_{fecha inicial}_{fecha final}.pdf`.
 
 Topes de exportación:
 

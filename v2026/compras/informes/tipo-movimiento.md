@@ -40,7 +40,7 @@ Es solo de consulta: no modifica compras ni inventario.
 | **?** (junto al título) | Abre esta ayuda en un panel lateral. |
 | **Del … al …** | Periodo consultado. Por defecto, el **mes en curso**. |
 | **Vista del informe** | **Resumido** o **Detallado**. |
-| **Exportar Excel** / **Exportar PDF** | Descarga el resultado con los mismos filtros. Ver *Exportar*. |
+| **Exportar Excel** / **Exportar PDF** | Excel descarga el resultado y PDF lo abre en una pestaña nueva, con los mismos filtros. Ver *Exportar*. |
 | **Filtros** | Tipos de movimiento, Proveedor, Bodega, Centro de costo, Naturaleza y Origen. Ver *Filtros*. |
 | **Consultar** | Ejecuta el informe con los filtros elegidos. |
 | Totales | Cifras de **todo el filtro**, no solo de la página. |
@@ -109,7 +109,7 @@ Las devoluciones aparecen con cantidad y valores **negativos**.
 
 ## Exportar a Excel y a PDF
 
-Con el permiso **Exportar** verá **Exportar Excel** y **Exportar PDF**. Descargan el informe con **los mismos filtros** y la misma vista.
+Con el permiso **Exportar** verá **Exportar Excel** y **Exportar PDF**. Excel lo descarga y PDF lo abre en una pestaña nueva, con **los mismos filtros** y la misma vista.
 
 | Formato | Límite | Qué incluye |
 |---------|--------|-------------|

@@ -37,7 +37,7 @@ Si no tiene el permiso de consulta, verá el mensaje *No tiene permiso para ver 
 | **?** (junto al título) | Abre esta ayuda en un panel lateral, sin salir del informe. |
 | **Del … al …** | Periodo consultado. Por defecto, los **últimos 90 días** hasta hoy. |
 | **Consultado a las HH:MM** | Hora de la última consulta. |
-| **Exportar Excel** / **Exportar PDF** | Descarga el resultado con los mismos filtros. Ver *Exportar*. |
+| **Exportar Excel** / **Exportar PDF** | Excel descarga el resultado y PDF lo abre en una pestaña nueva, con los mismos filtros. Ver *Exportar*. |
 | **Filtros** (Proveedor, Comprador, Tipo de orden de compra, Recepción) | Limitan el resultado. Ver *Filtros*. |
 | **Solo vencidas** / **Incluir anuladas** | Interruptores. Ver *Filtros*. |
 | **Consultar** | Ejecuta el informe con los filtros elegidos. |
@@ -117,7 +117,7 @@ Si la orden todavía no tiene compras, verá *Sin compras asociadas*.
 
 ## Exportar a Excel y a PDF
 
-Con el permiso **Exportar** verá los botones **Exportar Excel** y **Exportar PDF**. Cada uno descarga el informe con **los mismos filtros** que tiene aplicados.
+Con el permiso **Exportar** verá los botones **Exportar Excel** y **Exportar PDF**. Excel lo descarga y PDF lo abre en una pestaña nueva, con **los mismos filtros** que tiene aplicados.
 
 | Formato | Límite | Qué incluye |
 |---------|--------|-------------|

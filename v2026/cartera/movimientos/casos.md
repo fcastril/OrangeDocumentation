@@ -125,7 +125,7 @@ Haga clic en **Abrir** de un caso. La ficha tiene estas pestañas:
 | **Centrales** | El control de reporte a centrales de riesgo. | [Centrales de riesgo](#-centrales-de-riesgo) |
 | **Partes** | Codeudores y contactos. | [Partes](#-partes) |
 
-La ficha también tiene el botón **PDF** (permiso **Imprimir**), que descarga el resumen del caso.
+La ficha también tiene el botón **PDF** (permiso **Imprimir**), que abre el resumen del caso en PDF, en una pestaña nueva.
 
 ![Resumen del caso](../recursos/img/prejuridico/f-01-resumen.png)
 
@@ -267,7 +267,7 @@ El sistema **no cambia la etapa solo**. El caso muestra la sugerencia **consider
 
 ### Constancia del acuerdo
 
-**Constancia del acuerdo** descarga el PDF con las cuotas. Se puede enviar también como comunicación.
+**Constancia del acuerdo** abre el PDF con las cuotas en una pestaña nueva. Se puede enviar también como comunicación.
 
 ---
 

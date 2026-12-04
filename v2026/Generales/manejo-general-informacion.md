@@ -53,6 +53,14 @@ Siempre pide **confirmación**. Si el registro tiene información relacionada en
 
 ---
 
+## 📄 PDF en una pestaña nueva
+
+Los PDF (formatos de impresión, informes y consultas exportados a PDF) se abren en una **pestaña nueva** del navegador: no se descargan solos. Desde el visor del navegador puede imprimirlos o guardarlos.
+
+- Mientras se genera, la pestaña muestra *Generando…*.
+- Si el navegador bloquea la pestaña nueva, el PDF se descarga y la pantalla muestra un aviso. Para evitarlo, permita las **ventanas emergentes** para OrangeERP en la configuración de su navegador.
+- Los Excel siguen descargándose a su equipo.
+
 ## ❓ Ayuda en cada pantalla
 
 ![Panel de ayuda](recursos/img/manejo-general/03-panel-ayuda.png)

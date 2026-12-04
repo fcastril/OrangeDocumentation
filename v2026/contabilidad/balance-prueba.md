@@ -29,7 +29,7 @@ Lo que ve depende de sus permisos:
 
 - **Consultar**: puede elegir el período, los filtros, consultar y ver el resultado.
 - **Exportar**: puede descargar el resultado en **Exportar Excel**.
-- **Imprimir**: puede descargar el resultado en **Exportar PDF**.
+- **Imprimir**: puede abrir el resultado en **Exportar PDF**, en una pestaña nueva.
 
 Sin **Exportar** o sin **Imprimir**, el botón correspondiente no aparece. La consulta sigue funcionando.
 
@@ -118,7 +118,7 @@ Si el resultado supera el límite, la pantalla no genera el archivo y le indica 
 
 Cuando el administrador la habilite, en **General** y **Por tercero** los botones cambian a **Generar Excel** y **Generar PDF**. El informe se genera en segundo plano: puede seguir trabajando y la pantalla le avisa cuando el archivo está listo. Para verlo y descargarlo después, use **Mis reportes**.
 
-En **Por centros de costo** el botón sigue siendo **Exportar Excel** / **Exportar PDF** y el archivo se descarga directamente.
+En **Por centros de costo** el botón sigue siendo **Exportar Excel** / **Exportar PDF**: el Excel se descarga directamente y el PDF se abre en una pestaña nueva.
 
 ## Preguntas frecuentes
 
