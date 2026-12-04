@@ -74,6 +74,8 @@ Si su usuario tiene solo **Consultar**, en la fila de cada cargo verá el botón
 - El botón de abajo dice **Cerrar**. No hay **Guardar**.
 - La sección **Documentos del cargo** muestra la lista. Puede pulsar **Ver documento** para abrir cada archivo. No hay botones para agregar, editar ni quitar documentos.
 
+![Ver un cargo en modo solo lectura](recursos/img/cargos/13-ver-cargo.png)
+
 Si el perfil tiene **Actualizar**, el botón de la fila es **Editar** y el cargo se abre para cambiarlo.
 
 ## Editar un cargo
