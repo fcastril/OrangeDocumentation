@@ -61,7 +61,7 @@ Al abrir la pestaña, verá, de arriba hacia abajo:
 | **Consulta** | La **fecha de corte**, la **vista** (A o B) y el botón **Consultar** (o **Actualizar**, después de la primera consulta). |
 | **Tarjetas** | Tres cifras: **Referencias**, **Existencia valorizada** y **Participación en compras**. |
 | **Frescura** | Una línea que dice con qué corte y vista se calculó la información, y a qué hora. |
-| **Exportar** | Menú para descargar el inventario en Excel o en PDF. |
+| **Exportar** | Menú para descargar el inventario en Excel o abrirlo en PDF, en una pestaña nueva. |
 | **Tabla** | Una fila por referencia, con el buscador encima. |
 
 Antes de la primera consulta la pantalla muestra solo el mensaje *Aún no hay consulta* y el botón **Consultar**.
@@ -200,7 +200,7 @@ El botón **Exportar** solo se habilita cuando hay un resultado vigente. El arch
 
 Mientras se prepara el archivo la pantalla dice *Preparando el archivo…*. Al terminar aparece *{archivo} descargado.* y el archivo queda en la carpeta de descargas de su equipo.
 
-**Sobre el PDF para el proveedor:** el sistema **no lo envía**. Usted lo descarga y se lo envía al proveedor por su correo u otro medio, por fuera del sistema.
+**Sobre el PDF para el proveedor:** el sistema **no lo envía**. Usted lo abre en una pestaña nueva, lo guarda y se lo envía al proveedor por su correo u otro medio, por fuera del sistema.
 
 Si el resultado es demasiado grande, vea el mensaje *El resultado es demasiado grande para exportar* en la sección 9.
 

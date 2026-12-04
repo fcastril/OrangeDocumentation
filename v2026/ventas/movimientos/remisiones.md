@@ -312,7 +312,7 @@ Solo se imprimen remisiones **cerradas** o **congeladas**. Las abiertas y las an
 
 1. Abra la remisión y haga clic en **Imprimir**.
 2. Elija el papel.
-3. Haga clic en **Imprimir** para mandarla a la impresora, o en **Descargar PDF** para guardarla.
+3. Haga clic en **Imprimir** para mandarla a la impresora, o en **Ver PDF** para verla en una pestaña nueva del navegador, desde donde puede imprimirla o guardarla.
 
 El formato es **FRT-VTA-004**. Incluye la empresa, el número de la remisión, el documento de referencia, las fechas, el cliente con su sucursal, el vendedor, las líneas con sus valores y totales, el valor en letras, la información tributaria, un espacio de **firma de recibido** y el aviso de habeas data.
 
@@ -324,7 +324,7 @@ El formato es **FRT-VTA-004**. Incluye la empresa, el número de la remisión, e
 
 ![Remisión congelada en la impresión](../recursos/img/ventas-remisiones/28-imprimir-congelada.png)
 
-- Cada impresión queda registrada y se cuenta una sola vez, aunque abra la vista varias veces. **Descargar PDF** también cuenta como impresión.
+- Cada impresión queda registrada y se cuenta una sola vez, aunque abra la vista varias veces. **Ver PDF** también cuenta como impresión.
 - Para volver a la remisión, use **Volver a la remisión**.
 
 ![Remisión abierta que no se puede imprimir](../recursos/img/ventas-remisiones/29-imprimir-no-imprimible.png)
@@ -387,7 +387,7 @@ La pantalla se actualiza sola cuando otro usuario cambia algo de las remisiones:
 | Actualizar | Remisiones | Agregar, cambiar y quitar líneas; cambiar el encabezado; **Cerrar remisión**; **Congelar remisión**; adjuntar archivos en remisiones abiertas. |
 | Anular | Remisiones | **Anular remisión**. |
 | Eliminar | Remisiones | **Eliminar remisión**. |
-| Imprimir | Remisiones | **Imprimir** y **Descargar PDF**. |
+| Imprimir | Remisiones | **Imprimir** y **Ver PDF**. |
 | Editar documentos cerrados (permiso especial del usuario) | Remisiones | Editar una remisión cerrada con periodo abierto. |
 
 Los tipos de remisión que aparecen en la pantalla son solo los que tiene autorizados su usuario.

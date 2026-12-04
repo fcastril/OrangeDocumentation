@@ -333,7 +333,7 @@ Solo se imprimen pedidos **cerrados** y **no anulados**. El botón **Imprimir** 
 
 1. Abra el pedido cerrado y haga clic en **Imprimir**.
 2. Elija el papel: **Carta** o **A4**.
-3. Haga clic en **Imprimir** para mandarlo a la impresora, o en **Descargar PDF** para guardarlo.
+3. Haga clic en **Imprimir** para mandarlo a la impresora, o en **Ver PDF** para verlo en una pestaña nueva del navegador, desde donde puede imprimirlo o guardarlo.
 
 El documento muestra la empresa, el tipo y el número, el documento de referencia, las fechas y el plazo, el cliente con su sucursal (código, nombre, dirección, ciudad y teléfono), el vendedor, las líneas con sus valores y totales, el valor en letras, las observaciones, la información tributaria, los espacios de firma y el aviso de habeas data.
 
@@ -341,7 +341,7 @@ El documento muestra la empresa, el tipo y el número, el documento de referenci
 
 ![Vista de impresión: Copia](../recursos/img/ventas-pedidos/22-imprimir-copia.png)
 
-- Cada impresión queda registrada: se cuenta una sola vez, aunque abra la vista varias veces. **Descargar PDF** también cuenta como impresión.
+- Cada impresión queda registrada: se cuenta una sola vez, aunque abra la vista varias veces. **Ver PDF** también cuenta como impresión.
 - Para volver al pedido, use **Volver al pedido**.
 
 ![Pedido abierto que no se puede imprimir](../recursos/img/ventas-pedidos/23-imprimir-no-imprimible.png)
@@ -409,7 +409,7 @@ La pestaña **Bitácora** registra quién y cuándo creó el pedido, agregó, ca
 | Actualizar | Pedidos | Agregar, cambiar y quitar líneas; cambiar el encabezado; **Cerrar pedido**. |
 | Anular | Pedidos | **Anular pedido**. |
 | Eliminar | Pedidos | **Eliminar pedido**. |
-| Imprimir | Pedidos | **Imprimir** y **Descargar PDF**. |
+| Imprimir | Pedidos | **Imprimir** y **Ver PDF**. |
 | Exportar | Pedidos | **Importar** pedidos desde Excel (se necesita junto con Crear). |
 | Editar documentos cerrados (permiso especial del usuario) | Pedidos | Editar un pedido cerrado con periodo abierto. |
 

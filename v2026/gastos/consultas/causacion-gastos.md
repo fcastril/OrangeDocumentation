@@ -76,7 +76,7 @@ El campo **Buscar por número, tercero o documento…** busca en el servidor, so
 
 1. Con el informe consultado, pulse **Exportar Excel** o **Exportar PDF**. Los botones se activan solo cuando la consulta trae resultados.
 2. El archivo sale con los **mismos filtros que ya aplicó** y con la búsqueda que tenga escrita. Los filtros que cambió y no consultó no se usan.
-3. Al terminar, el archivo se descarga con el nombre `informe-gastos-causacion-gastos_{fecha inicial}_{fecha final}.xlsx` (o `.pdf`).
+3. Al terminar, el Excel se descarga con el nombre `informe-gastos-causacion-gastos_{fecha inicial}_{fecha final}.xlsx`; el PDF se abre en una pestaña nueva con el nombre `informe-gastos-causacion-gastos_{fecha inicial}_{fecha final}.pdf`.
 
 Topes de exportación:
 
@@ -94,7 +94,7 @@ Mientras se genera el archivo aparece «Generando el archivo…». Si falla, apa
 ## Qué ve cada perfil
 
 - **Con Consultar**: ve el informe, puede cambiar filtros, consultar, buscar y paginar.
-- **Con Consultar y Exportar**: además puede descargar Excel y PDF.
+- **Con Consultar y Exportar**: además puede descargar Excel y abrir el PDF en una pestaña nueva.
 - **Sin Consultar**: ve el aviso **Sin permiso** y ninguna cifra ni botón.
 
 ## Diferencias con el informe anterior

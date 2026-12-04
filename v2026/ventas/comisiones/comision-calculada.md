@@ -46,7 +46,7 @@ También puede llegar desde el **informe** de la pestaña **Comisiones** de la [
 | **Regla aplicada** | Filtra las líneas por la regla usada: **Todas**, **Referencia**, **Cliente**, **General** o **Compañía**, y **Sin regla**. |
 | **Consultar** | Calcula con los filtros elegidos. Cambiar un filtro **no consulta** hasta que pulse el botón. |
 | **Exportar Excel** | Descarga el resultado. Ver [Exportar a Excel](#exportar-a-excel). |
-| **Exportar PDF** | Descarga el resultado en PDF, en papel Carta o A4. Ver [Exportar a PDF](#exportar-a-pdf). |
+| **Exportar PDF** | Abre el resultado en PDF, en una pestaña nueva, en papel Carta o A4. Ver [Exportar a PDF](#exportar-a-pdf). |
 | **Resumen de ventas** y **Resumen de recaudo** | Tarjetas con los totales, las líneas con y sin regla, y la comisión del periodo. Ver [Resumen de ventas y resumen de recaudo](#resumen-de-ventas-y-resumen-de-recaudo). |
 | **Calculado a las [hora] con las reglas vigentes** | Indica cuándo se calculó. |
 | **Actualizar** | Vuelve a calcular con las reglas vigentes en ese momento. |

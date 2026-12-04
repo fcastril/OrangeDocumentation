@@ -53,7 +53,7 @@ Al entrar, la pantalla no muestra datos: elija los filtros y pulse **Consultar**
 | **?** (junto al título) | Abre esta ayuda en un panel lateral. |
 | **Movimientos del … al …** | El periodo al que corresponde lo que está viendo. |
 | **Consultado a las HH:MM** | La hora en que se hizo la consulta. Para ver documentos registrados después, pulse **Consultar** otra vez. |
-| **Exportar Excel** / **Exportar PDF** | Descargan lo que cumple los filtros y la búsqueda. Están deshabilitados mientras no haya resultados. |
+| **Exportar Excel** / **Exportar PDF** | Excel descarga lo que cumple los filtros y la búsqueda; PDF lo abre en una pestaña nueva. Están deshabilitados mientras no haya resultados. |
 | **Fecha inicial** / **Fecha final** | Obligatorias. Por defecto, de **hace un mes** a **hoy**. La fecha final no puede ser futura y el periodo no puede superar **un mes (31 días)**. |
 | **Tipos de movimiento** | **Obligatorio.** Escriba para buscar por código o nombre y marque **uno o varios** (hasta 50). Solo aparecen los tipos de **Entradas/Salidas** y **Traslados** que **su usuario tiene autorizados**. Cada tipo elegido aparece como una etiqueta que puede quitar; **Quitar todos** las borra. |
 | **Centros de costo** | Opcional, uno o varios (hasta 50). Vacío significa **todos**. |
@@ -160,7 +160,7 @@ Si nada coincide verá "No hay movimientos que coincidan con la búsqueda «…�
 
 ## 📤 Exportar a Excel y a PDF
 
-Los botones **Exportar Excel** y **Exportar PDF** (solo con permiso **Exportar**) descargan un archivo con **los mismos filtros, la misma búsqueda y el mismo orden** que tiene en pantalla, y **todos los documentos** (no solo la página visible). El límite de **un mes** también aplica a los exportes.
+Los botones **Exportar Excel** y **Exportar PDF** (solo con permiso **Exportar**): el Excel se descarga y el PDF se abre en una pestaña nueva, con **los mismos filtros, la misma búsqueda y el mismo orden** que tiene en pantalla, y **todos los documentos** (no solo la página visible). El límite de **un mes** también aplica a los exportes.
 
 ![Sin permiso Exportar: los botones no aparecen](../recursos/img/movimientos-por-tipo/17-sin-permiso-exportar.png)
 
@@ -181,7 +181,7 @@ Si supera el máximo, un aviso lo indica: **acote el periodo o los filtros** y v
 
 ![Demasiados documentos para exportar](../recursos/img/movimientos-por-tipo/20-exportar-demasiado.png)
 
-Mientras se genera el archivo aparece "Generando el archivo…" y el botón queda ocupado; al terminar se indica el nombre del archivo descargado. Si algo falla, el mensaje pide intentar de nuevo; sus filtros no se pierden.
+Mientras se genera el archivo aparece "Generando el archivo…" y el botón queda ocupado; al terminar se indica el nombre del archivo: el Excel se descarga y el PDF se abre en una pestaña nueva. Si algo falla, el mensaje pide intentar de nuevo; sus filtros no se pierden.
 
 ---
 

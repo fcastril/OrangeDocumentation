@@ -55,7 +55,7 @@ Desde la lista puede:
 | **Filtros** | Limitan la lista. Ver *Filtros* más abajo. Use **Aplicar filtros** para verlos y **Limpiar filtros** para quitarlos. |
 | **Mis alertas** | Abre el panel de sus alertas, con un contador de **vencidas** y **para hoy**. Ver *Mis alertas*. |
 | **Exportar Excel** | Descarga la lista completa del filtro. Ver *Exportar a Excel*. |
-| **Exportar PDF** | Descarga la lista completa del filtro en PDF horizontal. Ver *Exportar a PDF*. |
+| **Exportar PDF** | Abre la lista completa del filtro en PDF horizontal, en una pestaña nueva. Ver *Exportar a PDF*. |
 | **Buscar por documento o nombre** | Escriba al menos 2 caracteres. |
 | **Gestionar** | Abre el panel de gestión de ese tercero. También puede hacer clic en la fila. |
 | **Tabla** | Un tercero por fila. Haga clic en un encabezado para ordenar por esa columna. |

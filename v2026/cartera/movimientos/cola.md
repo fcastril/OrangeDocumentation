@@ -50,7 +50,7 @@ Cada cobrador ve su propia cola en orden de prioridad. Quien supervisa el equipo
 | **Resumen** | **Pendientes**, **Gestionados**, **Excedentes** y **Sin asignar**. |
 | **Filtros** | **Cobrador** y **Estado** de la fila. |
 | **Gestionar** | Abre el panel de gestión del cliente en [Seguimiento de Cartera](seguimiento.md). |
-| **Exportar Excel** y **Exportar PDF** | Descargan la cola con sus filtros. |
+| **Exportar Excel** y **Exportar PDF** | Excel descarga la cola con sus filtros; PDF la abre en una pestaña nueva. |
 
 ### Columnas
 
