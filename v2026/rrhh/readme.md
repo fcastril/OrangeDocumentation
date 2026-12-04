@@ -19,6 +19,8 @@ Talento Humano reúne los catálogos que usa la compañía para administrar a su
 
 Hoy el menú tiene la opción **Maestros** con estas pantallas. Cada una tiene su manual, al que se llega también con el botón **?** junto al título de la pantalla.
 
+- [Conceptos](conceptos.md): las partidas con las que se arma la nómina (devengados, deducciones, provisiones y prestaciones sociales).
+- [Empleados](empleados.md): la ficha laboral de cada empleado, con sus pagos, su retención, sus colillas y sus certificados laborales.
 - [Tipos de permiso](tipos-permiso.md): las razones por las que un empleado pide un permiso, con su código y su nombre.
 - [Retención en la fuente](retencion-fuente.md): la tabla de rangos en UVT para calcular la retención en la fuente de nómina.
 - [Cargos](cargos.md): los cargos de la compañía, con los documentos que se entregan a quien ocupa cada cargo.
