@@ -17,7 +17,7 @@ Desde aquí consulta, crea, edita y elimina los contratos de su compañía.
 
 ## Permisos
 
-- **Consultar**: ve el listado y puede abrir el archivo de cada contrato.
+- **Consultar**: ve el listado. No puede abrir un contrato ni su archivo; para eso necesita **Actualizar**.
 - **Crear**: ve el botón **Nuevo contrato**.
 - **Actualizar**: puede abrir un contrato, cambiarlo y guardarlo.
 - **Eliminar**: ve el botón **Eliminar** en cada fila.
@@ -30,7 +30,7 @@ La pantalla muestra una tabla con las columnas **Código**, **Nombre**, **Códig
 
 ![Listado de contratos](recursos/img/contratos/01-listado.png)
 
-- **Buscar**: escriba parte del código o del nombre. No importan las mayúsculas ni las tildes.
+- **Buscar**: escriba parte del código, del nombre o del código DIAN. No importan las mayúsculas ni las tildes.
 - **Ordenar**: pulse el encabezado de una columna.
 - **Páginas**: la tabla se divide en páginas, con controles de abajo.
 
@@ -57,7 +57,7 @@ Campos:
 
 - **Código**: obligatorio, hasta 5 caracteres. Puede usar letras, números y guiones. Se guarda en mayúsculas.
 - **Nombre**: obligatorio, hasta 50 caracteres. No admite comas ni punto y coma.
-- **Código DIAN de nómina electrónica**: opcional. Es el tipo de contrato que se reporta a la DIAN en la nómina electrónica. Puede dejarlo sin definir.
+- **Código DIAN de nómina electrónica**: opcional. Es el tipo de contrato que se reporta a la DIAN en la nómina electrónica. Puede dejarlo sin definir. Las opciones son: 1 - Término fijo, 2 - Término indefinido, 3 - Obra o labor, 4 - Aprendizaje y 5 - Prácticas o pasantías.
 - **Texto del contrato**: opcional.
 - **Archivo del contrato**: opcional. Puede ser de tipo PDF, Word (.doc o .docx) o Excel (.xls). Hasta 5 MB.
 
@@ -83,7 +83,7 @@ Si cambia el código de un contrato que ya existía, la pantalla le muestra un a
 
 Si el contrato ya tiene archivo, el diálogo muestra **Adjunto actual**, con el enlace **Ver archivo**.
 
-- Para cambiarlo, elija otro archivo. El nuevo reemplaza al actual, y el anterior no se borra.
+- Para cambiarlo, elija otro archivo. El nuevo reemplaza al actual, y el anterior no se borra del almacenamiento.
 - Si no elige nada, se conserva el archivo actual.
 - Por ahora no se puede quitar un archivo ya guardado. Solo se puede reemplazar.
 - Si el archivo no está disponible, la pantalla muestra **Archivo no disponible**. Puede seguir editando el resto del contrato.
@@ -99,7 +99,7 @@ Si en este entorno no está configurada la carga de archivos, la pantalla deshab
 
 ![Confirmar eliminar](recursos/img/contratos/06-eliminar-confirmar.png)
 
-Si el contrato ya se usa en otros módulos, por ejemplo porque hay empleados con ese contrato o parámetros de prestaciones que lo usan, no se elimina. La pantalla indica que el contrato **tiene información relacionada en otros módulos**, y el contrato sigue en la lista.
+Si el contrato ya se usa en otros módulos, por ejemplo porque otro módulo de la compañía lo está usando, no se elimina. La pantalla indica que el contrato **tiene información relacionada en otros módulos**, y el contrato sigue en la lista.
 
 ![Contrato en uso](recursos/img/contratos/07-eliminar-en-uso.png)
 
@@ -109,7 +109,7 @@ Esta pantalla no exporta ni importa archivos de Excel.
 
 Si otro usuario crea, cambia o elimina un contrato, la lista se actualiza sola, la fila cambiada se resalta por unos segundos y aparece un aviso. Su búsqueda, su orden y la página en que está se conservan.
 
-Si tiene abierto el diálogo de un contrato que otro usuario cambió, verá el aviso **Otro usuario modificó este contrato. Ver sus cambios**. Si el contrato fue eliminado mientras lo edita, el botón **Guardar** se deshabilita.
+Si tiene abierto el diálogo de un contrato que otro usuario cambió, verá el aviso **Otro usuario modificó este contrato mientras lo editabas. Si guardas, reemplazarás sus cambios.** Con el botón **Ver sus cambios** el diálogo se rehace con la versión nueva. Si el contrato fue eliminado mientras lo edita, el botón **Guardar** se deshabilita.
 
 ## Preguntas frecuentes
 

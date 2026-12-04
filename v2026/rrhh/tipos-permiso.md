@@ -70,7 +70,7 @@ Si un campo no cumple, el aviso aparece junto a ese campo y el diálogo conserva
 
 Si no cambia nada, la pantalla no guarda nada.
 
-Si cambia el código de un tipo que ya existía, la pantalla le muestra un aviso antes de guardar. El cambio no afecta a las solicitudes que ya usan el tipo, porque se reconocen por dentro del sistema y no por el código.
+Si cambia el código de un tipo que ya existía, la pantalla le muestra un aviso antes de guardar: **Vas a cambiar el código** del tipo de permiso existente. El cambio no afecta a las solicitudes que ya usan el tipo, porque se reconocen por dentro del sistema y no por el código.
 
 ![Editar un tipo de permiso](recursos/img/tipos-permiso/05-editar.png)
 
@@ -91,7 +91,7 @@ Esta pantalla no exporta ni importa archivos de Excel.
 
 Si otro usuario crea, cambia o elimina un tipo, la lista se actualiza sola, la fila cambiada se resalta por unos segundos y aparece un aviso. Su búsqueda, su orden y la página en que está se conservan.
 
-Si tiene abierto el diálogo de un tipo que otro usuario cambió, verá el aviso **Otro usuario modificó este tipo. Ver sus cambios**. Si el tipo fue eliminado mientras lo edita, el botón **Guardar** se deshabilita.
+Si tiene abierto el diálogo de un tipo que otro usuario cambió, verá el aviso **Otro usuario modificó este tipo de permiso mientras lo editabas. Si guardas, reemplazarás sus cambios.** Con el botón **Ver sus cambios** el diálogo se rehace con la versión nueva. Si el tipo fue eliminado mientras lo edita, el botón **Guardar** se deshabilita.
 
 ## Preguntas frecuentes
 
@@ -105,7 +105,7 @@ Su usuario no tiene permiso para cambiar o eliminar. Pida a su administrador que
 Otro módulo de la compañía lo está usando. Mientras esté en uso, no se elimina.
 
 **¿Puedo cambiar el código de un tipo que ya se usa?**
-Sí, pero la pantalla le pedirá confirmar con un aviso antes de guardar.
+Sí. Antes de guardar, la pantalla muestra un aviso con el código anterior. Los demás módulos reconocen el tipo por dentro del sistema, no por el código.
 
 **¿Puedo cargar varios tipos desde un archivo de Excel?**
 No. Por ahora, los tipos de permiso se registran uno a uno en esta pantalla.

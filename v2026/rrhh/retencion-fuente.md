@@ -83,7 +83,7 @@ Si no cambia nada, la pantalla no guarda nada.
 ## Eliminar un rango
 
 1. Pulse **Eliminar** en la fila del rango.
-2. Revise el rango en el diálogo. Por ejemplo, **Desde 1 hasta 100 UVT, 10 %** (dato de ejemplo).
+2. Revise el rango en el diálogo. El texto muestra el rango, con este formato (dato de ejemplo): **Desde 1 hasta 100 UVT, 10 %**.
 3. Confirme.
 
 ![Confirmar eliminar](recursos/img/retencion-fuente/06-eliminar-confirmar.png)
@@ -96,7 +96,7 @@ Esta pantalla no exporta ni importa archivos de Excel.
 
 Si otro usuario crea, cambia o elimina un rango, la lista se actualiza sola, la fila cambiada se resalta por unos segundos y aparece un aviso. Su búsqueda, su orden y la página en que está se conservan.
 
-Si tiene abierto el diálogo de un rango que otro usuario cambió, verá el aviso **Otro usuario modificó este rango. Ver sus cambios**. Si el rango fue eliminado mientras lo edita, el botón **Guardar** se deshabilita.
+Si tiene abierto el diálogo de un rango que otro usuario cambió, verá el aviso **Otro usuario modificó este rango mientras lo editabas. Si guardas, reemplazarás sus cambios.** Con el botón **Ver sus cambios** el diálogo se rehace con la versión nueva. Si el rango fue eliminado mientras lo edita, el botón **Guardar** se deshabilita.
 
 ## Preguntas frecuentes
 

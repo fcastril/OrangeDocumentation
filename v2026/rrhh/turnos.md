@@ -78,7 +78,7 @@ El código no puede repetirse en la compañía. Si ya existe, la pantalla no gua
 Cada día tiene tres campos, todos obligatorios:
 
 - **Hora inicial** y **Hora final**: en formato de 24 horas, por ejemplo **07:30**.
-- **Descanso (horas)**: número, con hasta 2 decimales. Es el tiempo de descanso de ese día.
+- **Descanso (horas)**: número de 0 en adelante, con hasta 2 decimales. Es el tiempo de descanso de ese día.
 
 Si el turno termina después de medianoche, la **Hora final** puede ser menor que la **Hora inicial**. La pantalla acepta ese horario.
 
@@ -143,7 +143,7 @@ Para cada fila verá las columnas **Lunes** a **Domingo**, y la **Última modifi
 2. Escriba las horas de los siete días. Empiece en **Lunes**.
 3. Pulse **Guardar**.
 
-Todos los días son obligatorios y deben ser números iguales o mayores que 0. La pantalla no llena ningún valor por usted.
+Todos los días son obligatorios. Cada día acepta un número de 0 en adelante, con hasta 2 decimales. La pantalla no llena ningún valor por usted.
 
 ![Crear una fila de horas](recursos/img/turnos/10-horas-crear.png)
 
@@ -164,7 +164,7 @@ Si otro usuario crea, cambia o elimina un turno, la lista se actualiza sola, la 
 
 Si está en la pestaña **Horas de trabajo** y otro usuario cambia esas horas, la tabla se actualiza. Si está en la pestaña **Turnos**, verá un punto junto al nombre de **Horas de trabajo** que indica que hay cambios.
 
-Si tiene abierto el diálogo de un turno que otro usuario cambió, verá el aviso **Otro usuario modificó este turno. Ver sus cambios**. Si el turno fue eliminado mientras lo edita, el botón **Guardar** se deshabilita.
+Si tiene abierto el diálogo de un turno que otro usuario cambió, verá el aviso **Otro usuario modificó este turno mientras lo editabas. Si guardas, reemplazarás sus cambios.** Con el botón **Ver sus cambios** el diálogo se rehace con la versión nueva. Si el turno fue eliminado mientras lo edita, el botón **Guardar** se deshabilita.
 
 ## Preguntas frecuentes
 

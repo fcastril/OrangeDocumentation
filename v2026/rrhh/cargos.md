@@ -22,7 +22,7 @@ Desde aquí consulta, crea, edita y elimina los cargos de su compañía, y admin
 - **Actualizar**: puede editar un cargo y agregar, editar o quitar sus documentos.
 - **Eliminar**: ve el botón **Eliminar** en cada fila.
 
-Si solo tiene **Consultar**, no ve los botones de crear, editar, agregar documentos, quitar documentos ni eliminar. Puede ver la lista y abrir los documentos.
+Si solo tiene **Consultar**, no ve los botones de crear, editar, agregar documentos, quitar documentos ni eliminar. Puede ver la lista, abrir cada cargo en modo **Ver cargo** (solo lectura) y abrir sus documentos.
 
 ## Pantalla principal
 
@@ -64,7 +64,17 @@ Si un campo no cumple, el aviso aparece junto a ese campo y el diálogo conserva
 
 Los documentos se agregan después de guardar el cargo. Mientras el cargo es nuevo, la sección de documentos aparece deshabilitada con el aviso **Guarda el cargo para agregar documentos**.
 
-Si tiene permiso de **Actualizar**, al guardar el cargo nuevo el diálogo se queda abierto en modo edición con el aviso **Cargo creado. Ya puedes agregar documentos**. Si solo tiene **Crear**, el diálogo se cierra.
+Si tiene permiso de **Actualizar**, al guardar el cargo nuevo el diálogo se queda abierto en modo edición con el aviso **Cargo {nombre} creado. Ya puedes agregar documentos.** Si solo tiene **Crear**, el diálogo se cierra.
+
+## Ver un cargo (solo Consultar)
+
+Si su usuario tiene solo **Consultar**, en la fila de cada cargo verá el botón **Ver** en lugar de **Editar**. Al pulsarlo, se abre el cargo en modo **Ver cargo**:
+
+- Los datos (**Código** y **Nombre**) se muestran, pero no se pueden cambiar.
+- El botón de abajo dice **Cerrar**. No hay **Guardar**.
+- La sección **Documentos del cargo** muestra la lista. Puede pulsar **Ver documento** para abrir cada archivo. No hay botones para agregar, editar ni quitar documentos.
+
+Si el perfil tiene **Actualizar**, el botón de la fila es **Editar** y el cargo se abre para cambiarlo.
 
 ## Editar un cargo
 
@@ -90,7 +100,7 @@ Para cada documento verá su **Descripción**, si se **Adjunta al correo** (Sí 
 
 ### Agregar un documento
 
-1. En la sección de documentos, pulse **Agregar documento**.
+1. En la sección de documentos, pulse **Nuevo documento**.
 2. Escriba la **Descripción**.
 3. Elija el **Archivo**.
 4. Si el documento debe ir en el correo del empleado, marque **Adjuntar al correo del empleado**.
@@ -150,7 +160,7 @@ Esta pantalla no exporta ni importa archivos de Excel.
 
 Si otro usuario crea, cambia o elimina un cargo, la lista se actualiza sola, la fila cambiada se resalta por unos segundos y aparece un aviso. Su búsqueda, su orden y la página en que está se conservan.
 
-Si tiene abierto el diálogo de un cargo que otro usuario cambió (incluidos sus documentos), verá el aviso **Otro usuario modificó este cargo. Ver sus cambios**; al pulsarlo, la lista de documentos se actualiza. Si el cargo fue eliminado mientras lo edita, el botón **Guardar** se deshabilita.
+Si tiene abierto el diálogo de un cargo que otro usuario cambió (incluidos sus documentos), verá el aviso **Otro usuario modificó este cargo mientras lo editabas. Si guardas, reemplazarás sus cambios.** Al pulsar **Ver sus cambios**, el diálogo se rehace con la versión nueva, incluida la lista de documentos. Si el cargo fue eliminado mientras lo edita, el botón **Guardar** se deshabilita.
 
 ## Preguntas frecuentes
 
