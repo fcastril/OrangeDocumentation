@@ -106,6 +106,102 @@ La pestaña **Consulta** solo aparece en un empleado que ya está guardado.
 
 ![Pago y salario con cuenta enmascarada](recursos/img/empleados/07-ficha-pago-salario.png)
 
+### Estimación mensual
+
+Al final de **Pago y salario** verá la sección **Estimación mensual**. Sirve para tener una idea de cuánto le costaría al empleado y a la compañía cada mes con los datos de la ficha.
+
+> **Es una estimación informativa, no es la nómina.** Lo dice el aviso de la sección. Los pagos reales salen de la liquidación de nómina.
+
+Es **solo de consulta**: no tiene botones para cambiar nada. Se calcula con lo **guardado** de la ficha y con la configuración de la compañía. Si cambia la ficha y todavía no la guarda, verá el aviso **Guarda la ficha para actualizar la estimación.** Después de guardar, la estimación se vuelve a calcular.
+
+La sección se pide la primera vez que la muestra la pestaña **Pago y salario**. Mientras carga, verá **Cargando**. Si no se puede calcular, verá **No se pudo cargar la estimación mensual.** y el botón **Reintentar**. Si su usuario no tiene permiso, verá **No tienes permiso para ver la estimación mensual.**
+
+![Estimación mensual completa](recursos/img/empleados/19-estimacion-completa.png)
+
+![Estimación con cambios sin guardar](recursos/img/empleados/20-estimacion-cambios-sin-guardar.png)
+
+#### Sueldo mensual y auxilio de transporte
+
+- **Sueldo mensual**: el sueldo que resulta de la jornada completa de la compañía, con sus horas por día y sus días por mes. El turno y el tipo de contrato no cambian este valor.
+- **Auxilio de transporte**: puede tener tres resultados:
+  - **Aplica**: muestra el valor del auxilio.
+  - **No aplica**, con el motivo: por ejemplo, el sueldo supera el tope de la compañía para el auxilio, o el empleado está marcado como sin auxilio de transporte.
+  - **No disponible**, con el motivo: la estimación no tiene los datos para calcularlo.
+
+![Auxilio que no aplica por tope](recursos/img/empleados/21-estimacion-auxilio-supera-tope.png)
+
+#### Tablas de la estimación
+
+Debajo del sueldo hay tres tablas. Cada una tiene las columnas **Concepto**, **Base**, **Porcentaje**, **Valor estimado** y **A cargo de**, que puede ser **Empleado** o **Empleador**. Al final de cada tabla aparece el **Total** de las filas con valor.
+
+1. **Seguridad social y deducciones del empleado**: lo que se descuenta al empleado, como salud, pensión y el fondo de solidaridad si aplica.
+2. **Apropiaciones y provisiones del empleador**: lo que aporta la compañía, una fila por cada concepto configurado. Algunas filas dicen **No estimable sin novedades**: dependen de horas o novedades que esta estimación no incluye.
+3. **Prestaciones sociales**: aparece **No disponible**, con el motivo.
+
+Si una fila no tiene el dato, su valor dice **No disponible** y explica por qué. Si todas las filas de una tabla no tienen valor, la tabla no muestra **Total**.
+
+#### Qué significa cada motivo
+
+| Motivo que ve | Qué significa | Qué hacer |
+|---|---|---|
+| falta el valor hora del empleado. | No hay valor hora en la ficha. | Escriba el valor hora en **Pago y salario**. |
+| la compañía no tiene configuradas las horas por día. | Falta un dato de la compañía. | Pida a su administrador que lo configure. |
+| la compañía no tiene configurados los días por mes. | Falta un dato de la compañía. | Pida a su administrador que lo configure. |
+| la compañía no tiene configurado el salario mínimo. | Falta el salario mínimo en la compañía. | Pida a su administrador que lo configure. |
+| el empleado no tiene concepto de EPS. | Falta el concepto de salud en la ficha. | Elija el concepto de EPS en **Seguridad social y turno**. |
+| el empleado no tiene concepto de pensión. | Falta el concepto de pensión en la ficha. | Elija el fondo de pensiones en **Seguridad social y turno**. |
+| la compañía no configuró el concepto de auxilio de transporte. | Falta el concepto del auxilio. | Pida a su administrador que lo configure. |
+| el concepto elegido ya no existe: revísalo en la ficha. | El concepto que tiene la ficha se eliminó o cambió. | Elija otro concepto en la ficha. |
+| la compañía no configuró apropiaciones. | No hay aportes del empleador configurados. | Pida a su contador que los configure en Conceptos. |
+| depende de horas o novedades, que esta estimación no incluye. | El valor cambia mes a mes con las novedades. | Revise la nómina del período. |
+| las prestaciones sociales no tienen una tarifa mensual configurada. | No hay tarifa mensual para las prestaciones. | Consulte con su contador. |
+| el salario integral no se estima; valida con tu contador y abogado. | Este caso no se calcula aquí. | Consulte con su contador y abogado. |
+| el contrato de aprendiz no se estima; valida con tu contador y abogado. | Este caso no se calcula aquí. | Consulte con su contador y abogado. |
+| el empleado ya está retirado. | La ficha tiene fecha de retiro. | Revise si el empleado sigue vinculado. |
+| el sueldo supera el tope de la compañía para el auxilio. | El auxilio no aplica para ese sueldo. | No requiere acción: es el resultado esperado. |
+| el empleado está marcado como sin auxilio de transporte. | La ficha indica que no recibe auxilio. | Revise la marca en **Trabajo** si no es correcta. |
+| no se pudo estimar este dato. | Un dato no se pudo calcular. | Intente de nuevo más tarde o avise a su administrador. |
+
+Si la pantalla muestra un motivo que no está en esta lista, dirá **no se pudo estimar este dato**.
+
+#### Avisos de la estimación
+
+- **Supone la jornada completa de la compañía**: aviso informativo. Recuerde que el turno y el tipo de contrato no cambian el sueldo mensual.
+- **Los aportes de este caso no se estiman: valida con tu contador y abogado qué base y porcentajes corresponden.** Aparece en un salario integral, un contrato de aprendiz o un empleado retirado. Es un aviso de advertencia.
+
+![Salario integral con aviso del contador](recursos/img/empleados/23-estimacion-salario-integral.png)
+
+![Prestaciones sin tarifa mensual](recursos/img/empleados/22-estimacion-prestacion-no-disponible.png)
+
+#### Estimación en pantallas pequeñas
+
+En pantallas de tablet o de teléfono, cada tabla tiene su propio recuadro con una barra para moverse a los lados. La página no se mueve de lado. Puede tocar la tabla y deslizarla.
+
+![Estimación en móvil](recursos/img/empleados/27-estimacion-movil.png)
+
+#### Preguntas frecuentes de la estimación
+
+**¿Esta estimación es lo que va a recibir el empleado?**
+No. Es una estimación informativa, no es la nómina. Los pagos reales salen de la liquidación.
+
+**¿Por qué no cambia cuando modifico un dato?**
+La estimación usa lo guardado. Pulse **Guardar** en la ficha y la sección se actualiza.
+
+**¿Por qué el auxilio dice No aplica?**
+Porque el sueldo supera el tope de la compañía o porque el empleado está marcado como sin auxilio de transporte.
+
+**¿Por qué una fila dice No disponible?**
+Falta un dato para calcularla. El motivo al lado le dice cuál.
+
+**¿Por qué no veo un Total en una tabla?**
+Ninguna fila de esa tabla tiene valor. Cuando haya filas con valor, aparecerá el total.
+
+**¿Puedo cambiar algo desde la estimación?**
+No. Para cambiar un dato, use la pestaña correspondiente de la ficha.
+
+**¿Por qué no veo la estimación?**
+Está al final de **Pago y salario**, en la ficha de un empleado ya guardado. Si aparece **No tienes permiso para ver la estimación mensual.**, su usuario no tiene ese permiso.
+
 ### Retención en la fuente
 
 - **Tipo de retención**: **Procedimiento 1** o **Procedimiento 2**.
@@ -213,7 +309,7 @@ Una línea de tiempo con las fechas de la propia ficha: la vinculación, el últ
 Las colillas son los pagos de nómina del empleado, por período, del más reciente al más antiguo.
 
 1. Elija un período.
-2. Vea el **desglose por concepto**: código, concepto, horas y valor, con los totales **Total devengado**, **Total deducido** y **Neto a pagar**.
+2. Vea el **desglose por concepto** en una tabla: código, concepto, horas y valor, con los totales **Total devengado**, **Total deducido** y **Neto a pagar**.
 3. Pulse **Ver PDF** para abrir la colilla en una pestaña nueva del navegador.
 
 El PDF no se guarda en el servidor. No hay botón para enviar la colilla por correo. Si el empleado no tiene nómina, la pantalla dice **Este empleado aún no tiene colillas**.
@@ -231,16 +327,18 @@ El certificado se abre en una pestaña nueva, en formato carta. Muestra el nombr
 
 ### Vacaciones y permisos
 
-Dos listas solo de este empleado:
+Dos tablas solo de este empleado:
 
-- **Vacaciones**: período de causación y de disfrute, días, interrupción y motivo.
+- **Vacaciones**: período de causación, disfrute, días, interrupción y motivo.
 - **Permisos**: tipo, fechas, estado, jefe y quién autoriza.
+
+Si la tabla es más ancha que la pantalla, deslícela a los lados dentro de su recuadro. La página no se mueve de lado.
 
 Si no hay registros, la pantalla dice **Sin vacaciones registradas** o **Sin permisos registrados**.
 
 ### Incapacidades
 
-Fechas inicial y final, concepto y motivo de cada incapacidad del empleado. Si no hay, dice **Sin incapacidades registradas**.
+Una tabla con las **fechas** (inicial y final), el **concepto** y el **motivo** de cada incapacidad del empleado. Si no hay, dice **Sin incapacidades registradas**.
 
 ### Historial de cambios
 

@@ -117,7 +117,7 @@ Si cambia el **código** de un concepto que ya existía, la pantalla le muestra 
 
 Las provisiones y apropiaciones dicen cómo se contabiliza el concepto. Aparecen en la sección **Provisiones y apropiaciones**, que se abre sola cuando el concepto tiene renglones.
 
-Cada renglón tiene:
+Los renglones se muestran en una **tabla**, una fila por apropiación. Cada renglón tiene:
 
 - **Comprobante**.
 - **Cuenta contable débito** y **Cuenta contable crédito**, con su tercero si lo necesita.
@@ -134,10 +134,12 @@ Los renglones se guardan con el botón **Guardar** del concepto, no antes.
 
 ## Prestación social
 
-La sección **Prestación social** aparece solo cuando marca la casilla **Prestación social**. Tiene dos listas:
+La sección **Prestación social** aparece solo cuando marca la casilla **Prestación social**. Tiene dos tablas:
 
-- **Conceptos que se aplican**: el concepto que suma a la base de la prestación, con las casillas **Horas** y **Valor** para indicar qué se suma.
-- **Valores por contrato**: por cada tipo de contrato, los **Días para liquidación completa**, los **Días a pagar** y el **Multiplicador**, que puede ser **Novedad** o **Valor**. Si elige **Valor**, aparece el campo **Valor multiplicador**.
+- **Conceptos que se aplican**: una fila por concepto que suma a la base de la prestación, con las casillas **Horas** y **Valor** para indicar qué se suma.
+- **Valores por contrato**: una fila por cada tipo de contrato, con los **Días para liquidación completa**, los **Días a pagar** y el **Multiplicador**, que puede ser **Novedad** o **Valor**. Si elige **Valor**, aparece el campo **Valor multiplicador**.
+
+En una pantalla pequeña, cada tabla tiene su propio recuadro y se desliza a los lados. La página no se mueve de lado.
 
 Si tiene conceptos o valores cargados, **no puede desmarcar Prestación social**. La pantalla le indica: **Quita primero los conceptos que se aplican y los valores por contrato**. Quítelos, y luego desmarque la casilla.
 
