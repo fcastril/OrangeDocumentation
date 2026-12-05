@@ -78,7 +78,7 @@ Si la persona ya está registrada como empleado, la pantalla le indica **Esta pe
 La ficha tiene siete pestañas. Las seis primeras se guardan juntas con el botón **Guardar**:
 
 1. **Persona**: los datos de la persona (documento, nombres, dirección y contacto).
-2. **Trabajo**: el código del empleado, el centro de costos, el cargo, el jefe, el tipo de empleado, el tipo de contrato, el número de contrato, las fechas de vinculación y de retiro, y si está **Activo**.
+2. **Datos laborales**: el código del empleado, el centro de costos, el cargo, el jefe, el tipo de empleado, el tipo de contrato, el número de contrato, las fechas de vinculación y de retiro, y si está **Activo**.
 3. **Seguridad social y turno**: EPS, fondo de pensiones, fondo de cesantías, ARL, porcentaje de riesgos, caja de compensación y turno.
 4. **Pago y salario**: el valor hora, el salario integral y la cuenta bancaria.
 5. **Retención**: el tipo de retención en la fuente (procedimiento 1 o 2) y sus valores.
@@ -87,7 +87,7 @@ La ficha tiene siete pestañas. Las seis primeras se guardan juntas con el botó
 
 La pestaña **Consulta** solo aparece en un empleado que ya está guardado.
 
-![Pestaña Trabajo](recursos/img/empleados/06-ficha-trabajo.png)
+![Pestaña Datos laborales](recursos/img/empleados/06-ficha-trabajo.png)
 
 ### Datos del empleado y del contrato
 
@@ -159,7 +159,7 @@ Si una fila no tiene el dato, su valor dice **No disponible** y explica por qué
 | el contrato de aprendiz no se estima; valida con tu contador y abogado. | Este caso no se calcula aquí. | Consulte con su contador y abogado. |
 | el empleado ya está retirado. | La ficha tiene fecha de retiro. | Revise si el empleado sigue vinculado. |
 | el sueldo supera el tope de la compañía para el auxilio. | El auxilio no aplica para ese sueldo. | No requiere acción: es el resultado esperado. |
-| el empleado está marcado como sin auxilio de transporte. | La ficha indica que no recibe auxilio. | Revise la marca en **Trabajo** si no es correcta. |
+| el empleado está marcado como sin auxilio de transporte. | La ficha indica que no recibe auxilio. | Revise la marca en **Datos laborales** si no es correcta. |
 | no se pudo estimar este dato. | Un dato no se pudo calcular. | Intente de nuevo más tarde o avise a su administrador. |
 
 Si la pantalla muestra un motivo que no está en esta lista, dirá **no se pudo estimar este dato**.
@@ -212,7 +212,7 @@ Está al final de **Pago y salario**, en la ficha de un empleado ya guardado. Si
 
 La pantalla separa dos cosas:
 
-- **Errores**: no dejan guardar. Aparecen junto al campo que los causa y en el resumen de arriba de la ficha. La pestaña que tiene errores muestra un contador, por ejemplo **Trabajo, 2 errores**. Corríjalos y vuelva a pulsar **Guardar**. Si hay uno, no se guarda nada.
+- **Errores**: no dejan guardar. Aparecen junto al campo que los causa y en el resumen de arriba de la ficha. La pestaña que tiene errores muestra un contador, por ejemplo **Datos laborales, 2 errores**. Corríjalos y vuelva a pulsar **Guardar**. Si hay uno, no se guarda nada.
 - **Datos por completar**: son avisos. Aparecen arriba de la ficha, marcados como **Informativo: no impide guardar.** Cada aviso tiene un enlace que lleva al campo.
 
 Los avisos más comunes son:
@@ -240,7 +240,7 @@ Si no cambia nada, el botón **Guardar** está deshabilitado. Si sale con cambio
 
 Dar de baja **no borra** al empleado y **no cambia ninguna nómina**. Para darlo de baja:
 
-1. En la pestaña **Trabajo**, desmarque **Activo**.
+1. En la pestaña **Datos laborales**, desmarque **Activo**.
 2. Escriba la **Fecha de retiro**.
 3. Pulse **Guardar**.
 
