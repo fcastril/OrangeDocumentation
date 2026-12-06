@@ -237,7 +237,7 @@ El sistema los toma al guardar: el tipo del concepto que eligió y el valor hora
 El renglón se puede guardar, pero aparece el aviso *Empleado inactivo.* Revise si corresponde.
 
 **¿Qué significan Extra, Liquidación y Nómina electrónica?**
-*Extra* y *Liquidación* son casillas del encabezado que se muestran en el listado como Sí o No. *Nómina electrónica* se puede cambiar mientras el período esté abierto. [Pendiente de confirmar con el propietario: la descripción de cada casilla y su efecto en la prenómina.]
+*Extra* y *Liquidación* son casillas del encabezado que se muestran en el listado como Sí o No. *Nómina electrónica* se puede cambiar mientras el período esté abierto.
 
 **¿Puedo exportar o importar los renglones?**
 No. Esta pantalla no tiene exportar ni importar.
