@@ -29,6 +29,13 @@ Hoy el menú tiene la opción **Maestros** con estas pantallas. Cada una tiene s
 
 Las pantallas de Talento Humano no exportan ni importan archivos de Excel. Cada registro se crea y se cambia desde su propia pantalla.
 
+## Movimientos
+
+El menú tiene también el grupo **Movimientos**, con las novedades y los conceptos que la prenómina toma en cada período:
+
+- [Novedades](novedades.md): las horas extra, bonificaciones y descuentos de cada período, con sus renglones por empleado.
+- [Conceptos permanentes](conceptos-permanentes.md): los descuentos y devengos que se repiten en cada período para un empleado.
+
 ## Qué verá hoy
 
 - **Bienvenida**: al entrar al módulo verá las opciones que su perfil puede usar.
