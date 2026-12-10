@@ -33,7 +33,7 @@ El menú tiene también el grupo **Movimientos**, con las novedades y los concep
 
 - [Novedades](novedades.md): las horas extra, bonificaciones y descuentos de cada período, con sus renglones por empleado y la **Captura rápida** para registrar un concepto a muchos empleados o importarlo desde Excel.
 - [Conceptos permanentes](conceptos-permanentes.md): los descuentos y devengos que se repiten en cada período para un empleado.
-- [Prenómina](prenomina.md): la revisión de la nómina de un período antes de pagarla. Ver también [Reversar la acumulación](prenomina-reversar.md).
+- [Prenómina](prenomina.md): la revisión de la nómina de un período antes de pagarla. Ver también [Reversar la acumulación](prenomina.md#reversar-la-acumulacion).
 - [Reporte de nómina](reporte-nomina.md): la consulta de lo liquidado, con exportación a Excel y PDF.
 - [Colillas de pago](colillas.md): la consulta, descarga y envío por correo de las colillas.
 - [Prestaciones sociales](prestaciones.md): la simulación de las prestaciones sociales.
