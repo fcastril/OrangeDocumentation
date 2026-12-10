@@ -312,6 +312,8 @@ Estas causas **se muestran tal como quedaron**. La pantalla no corrige el asient
 
 ### Líneas del asiento
 
+El detalle muestra **un asiento a la vez**: al abrir la pestaña ve el de Nómina, y para ver el de **Provisiones y aportes** haga clic en su fila de la tabla de comprobantes (o elija **Documento › Todos** si quiere verlos juntos). La fila elegida queda resaltada y los totales corresponden a ese asiento.
+
 Las líneas se agrupan por cuenta. Pulse una cuenta para ver su detalle: tercero (o **Sin tercero**), centro de costo, débito, crédito y detalle.
 
 - **Filtros:** **Documento** (Todos, Nómina, Provisiones y aportes), **Naturaleza** (Débito y crédito, Débito, Crédito) y **Solo totales de entidades** (EPS, AFP, fondos).
@@ -457,7 +459,7 @@ Abra el período en la lista de Prenómina y entre a la pestaña **Acumulado**. 
 
 ### Paso a paso
 
-1. **Pulse Reversar acumulación.** La ventana revisa qué se puede deshacer y muestra la previsualización: cuántos renglones se eliminan, cuántos empleados vuelven a estar sin acumular y qué números de asiento se anulan.
+1. **Pulse Reversar acumulación.** La ventana revisa qué se puede deshacer y muestra la previsualización: cuántos renglones se eliminan, cuántos empleados vuelven a estar sin acumular y qué asientos se anulan, identificados como los reconoce el área contable: código del tipo de movimiento y consecutivo (por ejemplo, **NO-1** para la nómina y **PV-1** para las provisiones).
 2. **Lea las advertencias.** Si ya se enviaron colillas por correo, si se aplicaron conceptos permanentes o si es posible que ya se hayan hecho pagos, la ventana lo dice. Marque cada casilla para confirmar que la entiende. Sin marcarlas todas, el botón de confirmar no se habilita.
 3. **Escriba el motivo.** Debe tener entre **10 y 120 caracteres**, en una sola línea y sin caracteres especiales. El motivo queda en la bitácora.
 4. **Escriba el código del período** tal como aparece en la ventana. Debe coincidir exactamente.
