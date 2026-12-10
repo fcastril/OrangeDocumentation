@@ -168,6 +168,184 @@ Si el período no tiene renglones, la pantalla dice *Este período aún no tiene
 
 ---
 
+## Captura rápida
+
+La **Captura rápida** sirve para registrar **el mismo concepto a muchos empleados a la vez**, por ejemplo las horas extra de toda una quincena o una bonificación general. Es una tabla que se maneja con el teclado, como una hoja de cálculo, y que también puede llenarse desde un archivo de Excel. Al guardar, todos los renglones se crean juntos o no se crea ninguno.
+
+Para registrar un solo renglón, use el formulario de la sección [Renglones del período](#renglones-del-período).
+
+### Requisitos
+
+- El período debe estar **abierto**. En un período acumulado no aparece el botón **Captura rápida**.
+- Permiso **Crear** de Novedades: para escribir en la tabla y guardar.
+- Permiso **Exportar** de Novedades, además de Crear: para descargar la plantilla y para importar desde Excel. Sin él, esos dos botones no aparecen.
+- Permiso **Consultar**: para ver las columnas **Valor hora** y **Valor estimado**.
+
+### Abrir la captura
+
+1. Abra el período desde el listado.
+2. En la ficha del período, pulse **Captura rápida**.
+3. Se abre la pantalla **Captura rápida**, con el período ya elegido. Sus datos (código, descripción y fechas) solo se leen.
+4. Elija el **Concepto**: escriba el código o el nombre y elija de la lista. Al elegirlo se arma la tabla con los empleados del período.
+5. Elija **Capturar por**: **Horas** o **Valor**. Por defecto está en **Horas**. El modo se elige para toda la captura, no para cada fila.
+
+![Captura rápida: sin concepto](recursos/img/novedades/23-captura-rapida-sin-concepto.png)
+
+
+### Quién aparece en la tabla
+
+- Aparecen los empleados **activos** que no se retiraron antes del inicio del período, ordenados por código.
+- Si el empleado ya tiene ese concepto en el período, su fila muestra el valor existente con la marca **Ya registrado**. La fila queda bloqueada: no se puede cambiar aquí y no se envía. Para corregirla, use la tabla de renglones de la ficha del período.
+
+Columnas de la tabla:
+
+| Columna | Qué muestra |
+|---------|-------------|
+| Código y Empleado | Identifican al empleado. |
+| Valor hora | Solo en modo **Horas** y con permiso de consulta. |
+| Horas o Valor | La columna que usted escribe, según el modo elegido. |
+| Valor estimado | Solo en modo **Horas** y con permiso de consulta (vea más abajo). |
+| Estado | Icono y texto: **Sin dato**, **Con dato**, **Error**, **Aviso**, **Ya registrado** o **Guardada**. |
+
+![Captura rápida: por horas](recursos/img/novedades/24-captura-rapida-por-horas.png)
+
+
+### Digitar en la tabla
+
+- Escriba la cantidad en la celda de **Horas** (o de **Valor**).
+- **Enter** baja a la fila siguiente y **Mayús + Enter** sube. Las flechas **↓** y **↑** también mueven entre filas.
+- **Tab** pasa a la celda siguiente.
+- **Esc** restaura el valor de la celda.
+- Al moverse con el teclado, las filas **Ya registrado** se saltan.
+- Para buscar, escriba en **Buscar filas** el código o el nombre. El filtro **Todas**, **Con dato** o **Con error** reduce la lista. El contador muestra cuántas filas tienen dato.
+
+### Cálculos en la celda
+
+En la celda puede escribir una operación que empiece con `=`, por ejemplo:
+
+- `=8*1,25`
+- `120000/30*4`
+- `8+2,5`
+
+Puede usar los signos `+`, `-`, `*` y `/`, y paréntesis. Los decimales pueden escribirse con coma o con punto. No se admiten referencias a otras celdas ni funciones como SUMA.
+
+- Al salir de la celda queda el **resultado**, redondeado a 2 decimales.
+- Para ver o cambiar la operación, pulse **F2** o vuelva a entrar en la celda.
+- Solo se guarda el resultado: al guardar, el sistema recibe el número, no la operación.
+- Si la operación no es válida, divide entre cero o da un resultado negativo, la fila muestra un error y no se guarda.
+
+### Valor estimado y totales
+
+- En modo **Horas**, la columna **Valor estimado** es horas × valor hora. Es solo informativa: el importe real lo calcula la Prenómina con el porcentaje del concepto. Bajo la tabla aparece el texto *Informativo: el importe lo calcula la Prenómina con el % del concepto.*
+- La fila **Totales**, al pie, muestra la suma de la columna que se captura, la suma del valor estimado y el número de filas con dato.
+
+![Captura rápida: cálculos](recursos/img/novedades/25-captura-rapida-calculos.png)
+
+
+### Rellenar hacia abajo
+
+Para repetir el mismo valor o la misma operación en varias filas:
+
+1. Escriba el valor (o la operación) en la primera celda.
+2. Pulse **Ctrl+D**, o el botón **Rellenar hacia abajo**.
+
+Si antes selecciona varias celdas (con **Mayús + flechas** o **Mayús + clic**), se rellenan solo esas. Si no hay selección, se rellena hasta la última fila visible. Las filas **Ya registrado** no se tocan. Al terminar, la pantalla indica cuántas celdas se rellenaron y cuántas no eran válidas.
+
+![Captura rápida: rellenar hacia abajo](recursos/img/novedades/26-captura-rapida-rellenar-hacia-abajo.png)
+
+
+### Pegar desde Excel
+
+Copie un bloque de celdas de Excel y péguelo en la columna editable, empezando por la celda activa. Los valores se reparten hacia abajo y las filas bloqueadas no se modifican. Si algún valor no es válido (texto, negativo o con más de 2 decimales), esa celda se marca con error y el resto sí se pega. Si hay valores que no caben en la tabla, el contador lo indica. Las operaciones con `=` también funcionan al pegar.
+
+### Guardar
+
+1. Pulse **Guardar** (el botón indica cuántas filas tienen dato, por ejemplo *Guardar (12 filas)*).
+2. Solo se envían las filas con cantidad mayor que 0. Las vacías se ignoran sin error.
+3. Mientras se guarda, el botón muestra *Guardando…*.
+
+Si no hay ninguna fila con dato, **Guardar** queda deshabilitado con la pista *Digita al menos una cantidad*. Si hay más de 1.000 filas con dato, aparece el aviso *Son más de 1.000 filas con dato. Guarda en partes.*
+
+**Resultado:**
+
+- **Éxito:** aparece *N renglones creados* y las filas pasan a **Ya registrado**.
+- **Aviso sin bloqueo:** si un empleado no tiene valor hora registrado, el renglón se guarda igual y su fila muestra **Aviso** con el texto *Se guardó sin valor hora del empleado: revísalo.*
+- **Error:** aparece *Corrige N filas antes de guardar. No se creó ningún renglón.* Cada fila con problema muestra **Error** y su motivo, y el foco va a la primera fila con error. Todo lo digitado se conserva: corrija esas filas y vuelva a guardar.
+
+**Cómo leer los errores por fila:**
+
+| Mensaje | Qué hacer |
+|---------|-----------|
+| *Escribe una cantidad mayor que 0 con hasta 2 decimales.* | Corrija la cantidad. |
+| *El empleado no existe en la compañía.* | Quite la fila o revise el empleado. |
+| *El empleado está inactivo o se retiró antes del período.* | Quite la fila: no es elegible para este período. |
+| *El empleado está repetido en la captura.* | Deje una sola fila para ese empleado. |
+| *El empleado ya tiene este concepto en el período.* | Quite la fila: ya está registrado. |
+| *No se pudo guardar. No se creó ningún renglón.* | Intente guardar de nuevo. |
+
+![Captura rápida: guardar con errores](recursos/img/novedades/27-captura-rapida-errores.png)
+
+
+![Captura rápida: guardado](recursos/img/novedades/28-captura-rapida-guardado.png)
+
+
+### Importar desde Excel
+
+Requiere el permiso **Exportar**.
+
+1. Pulse **Descargar plantilla**. Se descarga un Excel con las columnas **Documento**, **Código**, **Nombre** y la columna **Horas** o **Valor**, según el modo elegido, con los empleados que pueden capturarse.
+2. Llene la columna de Horas o Valor. Las filas vacías se ignoran.
+3. Pulse **Importar** y elija el archivo `.xlsx`. Puede tener hasta **1 MB** y **1.000 filas**. El archivo se lee en su navegador.
+4. Revise la **vista previa**: muestra *N filas con dato · V válidas · E con error*. Las filas con error aparecen en la tabla **Filas con error (no se cargan)**, con la fila del Excel, el documento y el motivo.
+5. Pulse **Cargar en la tabla**. Solo se cargan las filas válidas: reemplazan el valor de esas filas en la tabla, y las demás quedan como estaban.
+6. Revise la tabla y pulse **Guardar**.
+
+**Importar no guarda nada.** Solo llena la tabla; los renglones se crean únicamente al pulsar **Guardar**.
+
+Mensajes del archivo:
+
+- *El archivo pesa más de 1 MB.* / *El archivo trae más de 1.000 filas.*
+- *0 filas con dato*: el archivo no tiene cantidades. **Cargar en la tabla** queda deshabilitado.
+- *El archivo no es .xlsx o no trae el encabezado «Código del empleado» y la columna del modo.* Use la plantilla que descargó.
+- *No se pudo validar el archivo. La tabla no cambió.* Inténtelo de nuevo.
+
+Motivos de error por fila en la vista previa:
+
+| Motivo | Qué hacer |
+|--------|-----------|
+| *El documento del empleado no existe entre los elegibles.* | Revise el documento. Si el empleado no aparece en la tabla, no puede capturarse en este período. |
+| *El documento coincide con más de un empleado elegible.* | Revise la fila; no se puede saber a cuál empleado corresponde. |
+| *El empleado está repetido en la captura.* | Deje una sola fila por documento. |
+| *Escribe una cantidad mayor que 0 con hasta 2 decimales.* | Corrija el valor en el Excel. |
+| *El empleado ya tiene este concepto en el período.* | Quite la fila: ya está registrada. |
+
+![Captura rápida: Excel, elegir archivo](recursos/img/novedades/29-captura-rapida-excel-elegir.png)
+
+
+![Captura rápida: Excel, vista previa con errores](recursos/img/novedades/30-captura-rapida-excel-vista-previa.png)
+
+
+### Si otro usuario registra al mismo tiempo
+
+La pantalla se actualiza sola:
+
+- Si otro usuario registra el mismo concepto para empleados de la tabla, esas filas pasan a **Ya registrado** y **Sin guardar**. Su valor sigue a la vista, pero no se envía. Aparece el aviso *Otro usuario ya registró a N empleados de este concepto. Tus valores sin guardar siguen a la vista y no se enviarán.*
+- Si el período se acumula mientras captura, lo digitado se conserva, pero ya no se puede guardar: *El período fue acumulado. Lo digitado se conserva, pero ya no se puede guardar.*
+- Si aun así se envía una fila que ya estaba registrada, el sistema no escribe nada y responde *El empleado ya tiene este concepto en el período.*
+
+![Captura rápida: tiempo real](recursos/img/novedades/31-captura-rapida-tiempo-real.png)
+
+
+### Confirmaciones
+
+- **Cambiar de concepto o de modo** con valores digitados: aparece *Descartar lo digitado*. Los botones son **Descartar y cambiar** y **Seguir capturando**. Si cambia el modo, la tabla se arma de nuevo.
+- **Cancelar** o **Volver a la ficha del período** con valores sin guardar: aparece *Hay valores sin guardar*. Los botones son **Seguir capturando** y **Salir sin guardar**.
+
+![Captura rápida: confirmar cambio de concepto](recursos/img/novedades/32-captura-rapida-confirmar.png)
+
+
+---
+
 ## Eliminar un período
 
 Solo se puede eliminar un período **abierto**, con permiso de eliminar. Puede hacerlo desde la fila del listado o desde la ficha con **Eliminar período**.
@@ -239,8 +417,14 @@ El renglón se puede guardar, pero aparece el aviso *Empleado inactivo.* Revise 
 **¿Qué significan Extra, Liquidación y Nómina electrónica?**
 *Extra* y *Liquidación* son casillas del encabezado que se muestran en el listado como Sí o No. *Nómina electrónica* se puede cambiar mientras el período esté abierto.
 
-**¿Puedo exportar o importar los renglones?**
-No. Esta pantalla no tiene exportar ni importar.
+**¿Puedo cargar muchos renglones a la vez desde Excel?**
+Sí, desde la **Captura rápida**, con el permiso de exportar. Descargue la plantilla, llénela e impórtela; antes de cargar la tabla verá la vista previa. Nada se guarda hasta que pulse **Guardar**. Vea la sección [Captura rápida](#captura-rápida).
+
+**¿Por qué un empleado no aparece en la Captura rápida?**
+Solo aparecen los empleados activos que no se retiraron antes del inicio del período. Si ya tiene ese concepto en el período, aparece marcado como **Ya registrado**.
+
+**¿Por qué no se creó ningún renglón si solo una fila tenía error?**
+Porque el guardado es todo o nada: si una fila tiene un error, la captura completa no se guarda. Corrija las filas marcadas y guarde de nuevo.
 
 ---
 

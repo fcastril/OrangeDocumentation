@@ -27,14 +27,16 @@ Hoy el menú tiene la opción **Maestros** con estas pantallas. Cada una tiene s
 - [Contratos](contratos.md): los tipos de contrato de los empleados, con su código para la nómina electrónica y su archivo.
 - [Turnos](turnos.md): los turnos de trabajo con su horario semanal y sus conceptos, y la pestaña **Horas de trabajo**.
 
-Las pantallas de Talento Humano no exportan ni importan archivos de Excel. Cada registro se crea y se cambia desde su propia pantalla.
-
 ## Movimientos
 
 El menú tiene también el grupo **Movimientos**, con las novedades y los conceptos que la prenómina toma en cada período:
 
-- [Novedades](novedades.md): las horas extra, bonificaciones y descuentos de cada período, con sus renglones por empleado.
+- [Novedades](novedades.md): las horas extra, bonificaciones y descuentos de cada período, con sus renglones por empleado y la **Captura rápida** para registrar un concepto a muchos empleados o importarlo desde Excel.
 - [Conceptos permanentes](conceptos-permanentes.md): los descuentos y devengos que se repiten en cada período para un empleado.
+- [Prenómina](prenomina.md): la revisión de la nómina de un período antes de pagarla. Ver también [Reversar la acumulación](prenomina-reversar.md).
+- [Reporte de nómina](reporte-nomina.md): la consulta de lo liquidado, con exportación a Excel y PDF.
+- [Colillas de pago](colillas.md): la consulta, descarga y envío por correo de las colillas.
+- [Prestaciones sociales](prestaciones.md): la simulación de las prestaciones sociales.
 
 ## Qué verá hoy
 
