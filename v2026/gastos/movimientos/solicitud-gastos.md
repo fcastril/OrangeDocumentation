@@ -155,7 +155,7 @@ Si la fecha de entrega ya pasó y faltan unidades por causar, la solicitud muest
 
 ## 🖨️ Imprimir
 
-Desde el listado (**Imprimir**) o dentro de la solicitud, puede imprimir la solicitud en tamaño **Carta** o **A4**, como **Original** o **Copia**. Con **Imprimir** la envía a la impresora; con **Guardar PDF** la guarda como archivo. El formato muestra los valores, el valor en letras y los textos de *Solicitud de Gasto*.
+Desde el listado (**Imprimir**) o dentro de la solicitud, puede imprimir la solicitud en tamaño **Carta** o **A4**, como **Original** o **Copia**. Con **Imprimir** la envía a la impresora; con **Ver PDF** la abre en una pestaña nueva del navegador, desde donde puede imprimirla o guardarla. El formato muestra los valores, el valor en letras y los textos de *Solicitud de Gasto*.
 
 Solo se imprimen solicitudes **cerradas y no anuladas**. Para imprimir necesita el permiso *Imprimir*.
 

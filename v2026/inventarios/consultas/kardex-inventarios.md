@@ -54,7 +54,7 @@ Al entrar, la pantalla no muestra datos: elija los filtros y pulse **Consultar**
 | **Movimientos del … al …** | El periodo al que corresponde lo que está viendo. |
 | **Calculado a las HH:MM** | La hora en que se calculó el kardex que ve. Los movimientos registrados después no aparecen hasta que pulse **Actualizar**. |
 | **Actualizar** | Vuelve a calcular el kardex con los movimientos registrados hasta ahora. Está deshabilitado mientras no haya resultado o mientras se calcula. |
-| **Exportar Excel** / **Exportar PDF** | Descargan lo que cumple los filtros y la búsqueda. Están deshabilitados mientras no haya resultados. |
+| **Exportar Excel** / **Exportar PDF** | Excel descarga lo que cumple los filtros y la búsqueda; PDF lo abre en una pestaña nueva. Están deshabilitados mientras no haya resultados. |
 | **Fecha inicial** / **Fecha final** | Por defecto, del **primer día del mes** a **hoy**. La fecha final no puede ser futura y el periodo no puede superar **12 meses**. |
 | **Bodegas** | Escriba para buscar por código o nombre y marque **una o varias** (hasta 50). Cada bodega elegida aparece como una etiqueta que puede quitar; **Quitar todos** las borra. Vacío significa **todas las bodegas**. |
 | **Referencia** | Opcional. Escriba para buscar por código o nombre. Vacío significa **todas las referencias**. También encuentra las referencias **inactivas**, marcadas "(inactiva)". |
@@ -260,7 +260,7 @@ Si ve "El kardex no está disponible por ahora", no se pudo calcular el kardex d
 
 ## 📤 Exportar a Excel y a PDF
 
-Los botones **Exportar Excel** y **Exportar PDF** (solo con permiso **Exportar**) descargan un archivo con **los mismos filtros, la misma búsqueda y el mismo orden** que tiene en pantalla, y **todas las filas** (no solo la página visible). Se arman con el resultado ya calculado: si el kardex aún se está calculando, espere a que termine.
+Los botones **Exportar Excel** y **Exportar PDF** (solo con permiso **Exportar**): el Excel se descarga y el PDF se abre en una pestaña nueva, con **los mismos filtros, la misma búsqueda y el mismo orden** que tiene en pantalla, y **todas las filas** (no solo la página visible). Se arman con el resultado ya calculado: si el kardex aún se está calculando, espere a que termine.
 
 ![Exportando a Excel](../recursos/img/kardex-inventarios/14-exportar-excel.png)
 
@@ -277,7 +277,7 @@ Si supera el máximo, un aviso lo indica: **acote el periodo, las bodegas o la r
 
 ![Demasiados movimientos](../recursos/img/kardex-inventarios/15-exportar-demasiado.png)
 
-Mientras se genera el archivo aparece "Generando el archivo…" y el botón queda ocupado; al terminar se indica el nombre del archivo descargado. Si algo falla, el mensaje pide intentar de nuevo; sus filtros no se pierden.
+Mientras se genera el archivo aparece "Generando el archivo…" y el botón queda ocupado; al terminar se indica el nombre del archivo: el Excel se descarga y el PDF se abre en una pestaña nueva. Si algo falla, el mensaje pide intentar de nuevo; sus filtros no se pierden.
 
 ---
 

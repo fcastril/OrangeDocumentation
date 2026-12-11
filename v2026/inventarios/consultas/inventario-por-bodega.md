@@ -50,7 +50,7 @@ Al entrar, la pantalla no muestra datos: elija los filtros y pulse **Consultar**
 | **Información con corte al…** | La fecha a la que corresponde lo que está viendo. |
 | **Calculado a las HH:MM** | La hora en que se calculó esa información. |
 | **Actualizar** | Vuelve a calcular el inventario. Ver *El día en curso*. |
-| **Exportar Excel** / **Exportar PDF** | Descargan lo que cumple los filtros y la búsqueda. Están deshabilitados mientras no haya resultados. |
+| **Exportar Excel** / **Exportar PDF** | Excel descarga lo que cumple los filtros y la búsqueda; PDF lo abre en una pestaña nueva. Están deshabilitados mientras no haya resultados. |
 | **Fecha de corte** | Por defecto es **hoy**. No puede ser una fecha futura. |
 | **Bodega** | Escriba para buscar por código o nombre. Vacío significa **todas las bodegas**. Se consulta **una bodega o todas**, no varias a la vez. |
 | **Atributos** | Ver *Con y sin atributos*. |
@@ -154,7 +154,7 @@ La primera vez que consulta una fecha, el inventario se calcula en segundo plano
 
 ## 📤 Exportar a Excel y a PDF
 
-Los botones **Exportar Excel** y **Exportar PDF** (solo con permiso **Exportar**) descargan un archivo con el encabezado de la compañía, la fecha de corte, los filtros usados y **todas las filas** que cumplen la bodega, la búsqueda y el orden de pantalla (no solo la página visible).
+Los botones **Exportar Excel** y **Exportar PDF** (solo con permiso **Exportar**): el Excel se descarga y el PDF se abre en una pestaña nueva, con el encabezado de la compañía, la fecha de corte, los filtros usados y **todas las filas** que cumplen la bodega, la búsqueda y el orden de pantalla (no solo la página visible).
 
 ![Exportando a Excel](../recursos/img/inventario-por-bodega/06-exportar-excel.png)
 
@@ -167,7 +167,7 @@ Si supera el máximo, un aviso lo indica; **filtre por bodega** (o busque algo m
 
 ![Demasiadas filas](../recursos/img/inventario-por-bodega/07-exportar-demasiado.png)
 
-Mientras se genera el archivo, el botón aparece ocupado y al terminar se indica el nombre del archivo descargado. Si algo falla, el mensaje pide intentar de nuevo; sus filtros no se pierden.
+Mientras se genera el archivo, el botón aparece ocupado y al terminar se indica el nombre del archivo: el Excel se descarga y el PDF se abre en una pestaña nueva. Si algo falla, el mensaje pide intentar de nuevo; sus filtros no se pierden.
 
 ---
 

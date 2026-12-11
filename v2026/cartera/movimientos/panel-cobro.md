@@ -111,7 +111,7 @@ En la columna azul aparecen:
 | **Llamar** | Inicia la llamada al teléfono del cliente. Si no tiene teléfono, no está disponible. |
 | **Enviar mensaje** | Abre un mensaje de WhatsApp al celular del cliente. Si no tiene celular, no está disponible y la pantalla le dice por qué. |
 | **Detalle** | Abre la ficha del cliente. Solo aparece con el permiso correspondiente. |
-| **Historial del cliente en PDF** | Descarga un PDF con las facturas del cliente y los recibos que las afectan. Ver [Historial del cliente en PDF](#historial-del-cliente-en-pdf). |
+| **Historial del cliente en PDF** | Abre en una pestaña nueva un PDF con las facturas del cliente y los recibos que las afectan. Ver [Historial del cliente en PDF](#historial-del-cliente-en-pdf). |
 | **Registrar pago** (icono de billetera) | Abre el recibo de caja con el cliente ya cargado. Ver [Registrar un pago](#-registrar-un-pago). |
 | **Enviar estado de cuenta** | Envía por correo el estado de cuenta del cliente. Ver [Estado de cuenta por correo](estado-cuenta.md). |
 
@@ -121,7 +121,7 @@ En la columna azul aparecen:
 2. Elija el rango de fechas: **Desde** y **Hasta**.
 3. Si quiere ver también los documentos anulados, marque **Incluir anulados**.
 4. Si lo necesita, marque la opción de **color**.
-5. Descargue el PDF.
+5. Confirme: el PDF se abre en una pestaña nueva del navegador, desde donde puede imprimirlo o guardarlo.
 
 El PDF lista las facturas del cliente y los recibos de caja que las afectan.
 

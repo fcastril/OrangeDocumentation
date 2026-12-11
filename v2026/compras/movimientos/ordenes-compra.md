@@ -298,7 +298,7 @@ Solo se imprimen órdenes **cerradas** y **no anuladas**. El botón **Imprimir**
 
 1. Abra la orden cerrada y haga clic en **Imprimir**.
 2. Elija **Color** o **Blanco y negro**.
-3. Haga clic en **Imprimir** para mandarla a la impresora, o en **Descargar PDF** para guardarla.
+3. Haga clic en **Imprimir** para mandarla a la impresora, o en **Ver PDF** para verla en una pestaña nueva del navegador, desde donde puede imprimirla o guardarla.
 
 En la ventana de impresión puede elegir el **papel** (**Carta** o **A4**) y si el PDF sale a color. El documento muestra la empresa, el número y la fecha, el proveedor, el comprador, las fechas de entrega, las líneas con sus valores y totales, el valor en letras, las observaciones, la información tributaria y los espacios de firma.
 
@@ -368,7 +368,7 @@ La **Bitácora** de la orden (quién y cuándo creó la orden, agregó o cambió
 | Actualizar | Órdenes de compra (48) | Agregar, cambiar y quitar líneas; cambiar el encabezado; **Cerrar orden**. |
 | Anular | Órdenes de compra (48) | **Anular orden**. |
 | Eliminar | Órdenes de compra (48) | **Eliminar orden**. |
-| Imprimir | Órdenes de compra (48) | **Imprimir** y **Descargar PDF**. |
+| Imprimir | Órdenes de compra (48) | **Imprimir** y **Ver PDF**. |
 | Editar documentos cerrados (permiso especial del usuario) | Órdenes de compra (48) | Editar una orden cerrada con periodo abierto. |
 | Consultar | Disponibilidad de Inventarios (327) | Ver el número **En tránsito (compras)** y el disponible proyectado. |
 

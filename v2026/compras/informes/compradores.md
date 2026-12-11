@@ -44,7 +44,7 @@ Las compras y las órdenes se abren desde el informe solo si tiene permiso para 
 | **?** (junto al título) | Abre esta ayuda en un panel lateral. |
 | **Del … al …** | Periodo de las **órdenes**. Por defecto, los **últimos 90 días** hasta hoy. |
 | **Vista del informe** | **Resumido** o **Detallado**. |
-| **Exportar Excel** / **Exportar PDF** | Descarga el resultado con los mismos filtros. Ver *Exportar*. |
+| **Exportar Excel** / **Exportar PDF** | Excel descarga el resultado y PDF lo abre en una pestaña nueva, con los mismos filtros. Ver *Exportar*. |
 | **Filtros** | Comprador, Proveedor, Tipo de orden de compra, Recepción, Solo vencidas e Incluir anuladas. Ver *Filtros*. |
 | **Consultar** | Ejecuta el informe con los filtros elegidos. |
 | Totales | Cifras de **todo el filtro**, no solo de la página. |
@@ -123,7 +123,7 @@ Para el detalle completo, vea el [informe de órdenes de compra](ordenes-compra.
 
 ## Exportar a Excel y a PDF
 
-Con el permiso **Exportar** verá **Exportar Excel** y **Exportar PDF**. Descargan el informe con **los mismos filtros** y la misma vista.
+Con el permiso **Exportar** verá **Exportar Excel** y **Exportar PDF**. Excel lo descarga y PDF lo abre en una pestaña nueva, con **los mismos filtros** y la misma vista.
 
 | Formato | Límite | Qué incluye |
 |---------|--------|-------------|
