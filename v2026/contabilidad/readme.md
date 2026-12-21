@@ -38,6 +38,9 @@ Estos manuales describen pantallas de Contabilidad que se habilitan en esta etap
 - **Movimientos**
   - [Importar asientos contables](asientos-importar.md): carga de asientos desde Excel, con vista previa y todo o nada.
 - **Consultas/Reportes**
+  - [Balance comparativo](reportes-gestion/balance-comparativo.md): saldos por cuenta en cuatro momentos, con variación, cuentas mayores, terceros y revisiones de cuadre. Con Excel y PDF.
+  - [Estado de la situación financiera](reportes-gestion/estado-situacion-financiera.md): activos, pasivos y patrimonio por rubros, frente a otro período. Con Excel y PDF.
+  - [Estado de resultados](reportes-gestion/estado-resultados.md): ingresos, costos, gastos y utilidades por rubros, en el mes y en el acumulado del año. Con Excel y PDF.
   - [Balance de prueba](balance-prueba.md): saldos por cuenta por período, en vista General, Por tercero o Por centros de costo, con Excel y PDF.
   - [Mis reportes](mis-reportes.md): bandeja de informes generados en segundo plano. Disponible cuando el administrador la habilite.
   - [Auxiliar contable](auxiliar-contable.md): movimientos y saldos por cuenta y tercero en un período contable, con Excel y PDF.
