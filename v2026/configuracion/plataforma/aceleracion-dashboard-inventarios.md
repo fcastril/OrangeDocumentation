@@ -203,7 +203,7 @@ Use **Recalcular ahora** para volver a preparar los meses que faltan, por ejempl
 
 ## 📜 Historial
 
-Pulse **Ver historial** en el detalle de una empresa para ver los cambios que se hicieron en ella: cuándo, quién y qué hizo (activar, activar sin evidencia completa, volver a cálculo completo, pausar, reanudar o pedir recalcular). Cuando aplica, muestra también el motivo.
+Pulse **Ver historial** arriba de la tabla para ver los cambios de todas las empresas (puede filtrar por una), o en el detalle de una empresa para ver solo los de ella. Se muestran de la más reciente a la más antigua, con los botones Anterior y Siguiente para pasar de página. Cada fila indica: cuándo, quién y qué hizo (activar, activar sin evidencia completa, volver a cálculo completo, pausar, reanudar o pedir recalcular). Cuando aplica, muestra también el motivo.
 
 ![Historial de la empresa](../recursos/img/aceleracion-procesos/11-historial.png)
 
