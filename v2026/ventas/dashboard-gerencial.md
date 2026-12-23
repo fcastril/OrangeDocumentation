@@ -65,7 +65,7 @@ Es solo de consulta: no cambia ventas, clientes ni inventario.
 
 El widget **Evolución de ventas netas** muestra cómo cambian las ventas netas dentro del periodo.
 
-> Captura pendiente: evolución en granularidad Mes, modo Barras con comparativo (story `Mensual: barras con comparativo`, 800 px).
+![Evolución mensual en barras frente al mismo periodo del año anterior](recursos/img/dashboard-gerencial/01-mensual-barras.png)
 
 ### Granularidad: Día, Semana, Mes
 
@@ -75,6 +75,10 @@ El widget **Evolución de ventas netas** muestra cómo cambian las ventas netas 
 
 El gráfico muestra la **marca de parcial con texto**, además del color, para que se distinga sin depender de los colores.
 
+![Evolución semanal con comparación contra el periodo anterior](recursos/img/dashboard-gerencial/05-semanal.png)
+
+![Periodo de más de 62 días: la opción Día aparece deshabilitada](recursos/img/dashboard-gerencial/06-dia-no-disponible.png)
+
 ### Modos del gráfico mensual
 
 Cuando la granularidad es **Mes**, el gráfico ofrece tres modos:
@@ -83,7 +87,9 @@ Cuando la granularidad es **Mes**, el gráfico ofrece tres modos:
 - **Barras y línea**: las barras con la línea de la evolución encima.
 - **Líneas**: solo las líneas de la evolución y, si hay comparación, la línea de la base.
 
-> Captura pendiente: los tres modos del gráfico mensual (stories `Mensual: barras y línea` y `Mensual: líneas`, 800 px).
+![Modo Barras y línea del gráfico mensual](recursos/img/dashboard-gerencial/02-mensual-barras-linea.png)
+
+![Modo Líneas del gráfico mensual](recursos/img/dashboard-gerencial/03-mensual-lineas.png)
 
 Cambiar de modo no vuelve a pedir datos al servidor: es inmediato. El dashboard **recuerda el modo que eligió** para su usuario; si recarga la pantalla o cambia de periodo, sigue en el mismo modo. Otra persona que use el mismo navegador conserva su propio modo.
 
@@ -95,19 +101,23 @@ Cuando hay comparación, cada mes muestra su valor y, al lado, el valor de la ba
 
 Con **Sin comparar** no aparecen la serie de comparación ni su leyenda.
 
-### Sin dato
+**Cómo se alinea la base en cada granularidad**
+
+- **Mensual**: cada mes se compara con su base. Con **Mismo periodo del año anterior**, es el mismo mes del año pasado. Con **Periodo anterior**, es el tramo de igual duración inmediatamente anterior al periodo que eligió.
+- **Semanal con año anterior**: la comparación se alinea **por fecha de calendario**, no semana contra semana. Cada día de la semana se compara con el mismo día del año anterior. Por eso el valor «anterior» de una semana puede mezclar días de dos semanas del año previo.
+  - *Ejemplo:* la semana del lunes 12 al domingo 18 de octubre de 2026 se compara con el 12 al 18 de octubre de 2025. El 12 de octubre de 2025 cayó en domingo, así que ese domingo pertenece a la semana anterior del año pasado, mientras que de lunes 13 a sábado 18 sí son de la semana siguiente. El valor «anterior» de la semana suma días de dos semanas distintas.
+- **29 de febrero**: si el año de comparación no es bisiesto, no hay día equivalente y el comparativo de ese día es 0.
+- **Sin dato**: un mes o una semana sin ventas ni clientes atendidos sale como **Sin dato**, tanto en el periodo actual como en la base de comparación.
 
 ### Sin dato
 
-> Captura pendiente: mes sin dato (story `Mensual: meses sin dato`, 800 px).
+![Meses sin ventas ni clientes atendidos, rotulados Sin dato](recursos/img/dashboard-gerencial/04-mensual-sin-dato.png)
 
 Cuando un mes, una semana o un día **no tiene ventas ni clientes atendidos** (por ejemplo, antes de la apertura de una bodega), se muestra el rótulo **Sin dato**. No se dibuja una barra y la línea se corta en ese punto. En la vista **Tabla** no aparece un 0 para ese periodo.
 
 Un mes con ventas en cero pero con clientes atendidos sí se muestra con sus valores.
 
 ---
-
-## Selección por clic
 
 ## Selección por clic
 
@@ -128,9 +138,7 @@ Los elementos **Otros** y la fila de contado no filtran el dashboard.
 
 ## Datos al y recálculo
 
-## Datos al y recálculo
-
-> Captura pendiente: línea «Datos al…» con la línea de recálculo (story `Frescura llana y recálculo`, 800 px).
+![Hora de los datos y aviso de recálculo](recursos/img/dashboard-gerencial/08-frescura-llana.png)
 
 - En el encabezado de la pantalla aparece **Datos al** seguido de la hora de la consulta (hora de Colombia). Es un texto informativo, sin enlaces.
 - Si algunos días recientes todavía se están recalculando, aparece debajo la línea **Algunos días se están recalculando**. Mientras esa línea esté, las cifras de esos días pueden cambiar en la siguiente consulta.
