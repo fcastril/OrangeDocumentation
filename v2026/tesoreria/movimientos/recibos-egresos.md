@@ -10,7 +10,7 @@
 ![Static Badge](https://img.shields.io/badge/Opcion-RecibosDeCaja-green)
 ![Static Badge](https://img.shields.io/badge/Version-V2026-purple)
 
-![Static Badge](https://img.shields.io/badge/Actualizacion-20261118-yellow)
+![Static Badge](https://img.shields.io/badge/Actualizacion-20261223-yellow)
 
 ---
 
@@ -20,7 +20,7 @@ Un **recibo de caja** registra el dinero que **entra** a la compañía por un co
 
 Un **egreso** registra el dinero que **sale** de la compañía por un pago a un proveedor: a qué **compras por pagar** se aplica, con sus retenciones e intereses, y de qué **forma de pago** sale el dinero.
 
-Cada documento tiene una **fecha**, un **tercero** (cliente o proveedor), las **facturas que cruza** (una fila por factura, con sus valores) y uno o varios **pagos**. El total de los pagos debe ser igual al total de las líneas. Los asientos contables se registran al **guardar**, y **cerrar** el documento lo deja firme: ya no se edita (salvo con la marca especial que se describe en [Editar un recibo cerrado](#-editar-un-recibo-cerrado)).
+Cada documento tiene una **fecha**, un **tercero** (cliente o proveedor), las **facturas que cruza** (una fila por factura, con sus valores) y uno o varios **pagos**. El total de los pagos debe ser igual al total de las líneas. En una compañía que lleva contabilidad, los asientos contables se registran al **guardar**; en una que no la lleva, el documento se guarda sin asientos (ver [Empresas sin contabilidad](#-empresas-sin-contabilidad)). **Cerrar** el documento lo deja firme: ya no se edita (salvo con la marca especial que se describe en [Editar un recibo cerrado](#-editar-un-recibo-cerrado)).
 
 Use esta pantalla cuando un cliente le pagó (recibo de caja) o cuando usted le paga a un proveedor (egreso). El banco que se mueve por su cuenta se registra en [Notas bancarias](notas-bancarias.md).
 
@@ -317,7 +317,7 @@ En la parte inferior, el **Total a pagar** se ve siempre. Con **Ver desglose** p
 
 **Guardar** guarda el documento completo: encabezado, facturas, pagos y adjuntos. Todo se guarda junto o no se guarda nada. Si hace doble clic en **Guardar**, el documento se guarda una sola vez.
 
-Al guardar, el sistema registra los **asientos contables** del cobro o del pago.
+Al guardar, el sistema registra los **asientos contables** del cobro o del pago, si la compañía lleva contabilidad. Si la compañía no lleva contabilidad, el documento se guarda igual, sin asientos y sin exigir cuentas contables al tipo de movimiento. Vea [Empresas sin contabilidad](#-empresas-sin-contabilidad).
 
 Si los pagos no suman el total, el sistema no guarda y muestra: *Los pagos no suman el total; no se guardó nada.* También verá *Revisa los campos marcados: hay datos por corregir.* y los campos con error quedan señalados.
 
@@ -568,6 +568,29 @@ En la pestaña **Bitácora** queda el historial del documento, de solo lectura, 
 
 ---
 
+## 🏢 Empresas sin contabilidad
+
+Una compañía puede no llevar contabilidad en Orange 2026. Esta decisión la toma el **SuperUsuario** en la ficha de la compañía (vea [Compañías](../../configuracion/companias/companias.md#-la-empresa-lleva-contabilidad)). Si no sabe si su compañía la lleva, consúltelo con su administrador.
+
+Cuando la compañía **no** lleva contabilidad:
+
+- Al guardar, el recibo o el egreso se guarda **sin asientos contables**.
+- **No se piden cuentas contables** al tipo de movimiento. Un tipo sin cuentas configuradas se puede usar.
+- Siguen aplicándose las reglas de siempre: los pagos deben sumar el total, el período debe estar abierto, el tercero debe estar activo, las facturas cruzadas deben ser válidas y su perfil debe tener los permisos.
+- **Editar**, **cerrar**, **anular** y **eliminar** funcionan con sus mismas reglas. No se busca ni se borra ningún asiento, porque no existe.
+
+Cuando la compañía **sí** lleva contabilidad, el tipo de movimiento debe tener sus cuentas configuradas. Si no las tiene, el documento no se guarda y aparece el mensaje *Este tipo de movimiento no tiene cuentas contables configuradas…* (vea [Mensajes de error frecuentes](#-mensajes-de-error-frecuentes)).
+
+### ¿Qué saldos e informes reflejan estos documentos?
+
+> ℹ️ **Los saldos de los informes salen de los pagos, no de los asientos.** Los informes [Por formas de pago](../reportes/formas-pago.md) (251), [Por tipo de movimiento](../reportes/tipo-movimiento.md) (252), [Por tercero](../reportes/tercero.md) (253) y [Por vendedor/comprador](../reportes/comprador-vendedor.md) (254), y los reportes de cartera, leen los recibos y egresos directamente. Por eso reflejan también los documentos de Orange 2026 en una compañía que no lleva contabilidad.
+
+El único saldo que sí depende de los asientos es el **saldo por cuenta contable** del dashboard de Tesorería. En una compañía que no lleva contabilidad ese bloque no aparece: consulte el saldo por forma de pago, que sí incluye estos documentos (vea [Dashboard de Tesorería](../dashboard.md#-saldos-de-caja-y-bancos)).
+
+Si abre una consulta contable (libros, balance, auxiliar), verá el aviso *Esta empresa no lleva contabilidad. Los asientos que aparezcan fueron generados por el sistema anterior y no incluyen los documentos de Orange 2026.*
+
+---
+
 ## ⚠️ Mensajes de error frecuentes
 
 | Mensaje | Qué significa | Qué hacer |
@@ -575,6 +598,7 @@ En la pestaña **Bitácora** queda el historial del documento, de solo lectura, 
 | *Los pagos no suman el total; no se guardó nada.* | Los pagos no igualan el total de las líneas. | Revise los pagos y las facturas. Guarde de nuevo. |
 | *Tercero inactivo.* | El cliente o proveedor fue desactivado. | Elija otro tercero. |
 | *Ese tipo de movimiento no está autorizado para tu usuario.* | Su usuario no puede usar ese tipo. | Elija otro tipo o pida el permiso a su administrador. |
+| *Este tipo de movimiento no tiene cuentas contables configuradas. Configúralas en el tipo de movimiento o pide al soporte de Orange que indique que la empresa no lleva contabilidad.* | La compañía lleva contabilidad, pero el tipo de movimiento elegido no tiene cuentas contables. No se guardó nada. | Pida a su administrador que configure las cuentas del tipo de movimiento. Si la compañía no lleva contabilidad, solo el SuperUsuario puede cambiarlo en la ficha de la compañía (vea [Compañías](../../configuracion/companias/companias.md#-la-empresa-lleva-contabilidad)). |
 | *Una de las facturas ya no es válida para este tercero (anulada, de otro tercero o de otra cartera).* | Una factura cambió después de elegirla. | Quite la línea, seleccione las facturas de nuevo y guarde. |
 | *Ya hay un pago con la misma forma, banco y referencia.* | Hay dos pagos iguales. | Cambie la referencia o quite uno de los pagos. |
 | *No se pudo asignar el número. Intenta de nuevo; si se repite, avisa al administrador.* | Falló la asignación del número. | Intente de nuevo. Si se repite, avise al administrador. |
@@ -628,6 +652,9 @@ En un celular, la ayuda ocupa toda la pantalla y se cierra con la **✕**.
 ---
 
 ## ❓ Preguntas frecuentes
+
+**¿Por qué mi recibo no tiene asientos contables?**
+Porque la compañía no lleva contabilidad en Orange 2026. El documento está completo y sus pagos y facturas aparecen en los informes de Tesorería y de cartera. Vea [Empresas sin contabilidad](#-empresas-sin-contabilidad).
 
 **¿Puedo eliminar un recibo?**
 Sí, si su perfil tiene el permiso **Eliminar**, el documento no está anulado, no tiene dependientes y su periodo está abierto. Eliminar borra el documento por completo y no se puede deshacer. Si solo quiere corregirlo, anúlelo con un motivo: queda en el listado como **Anulado**, con su historia. Vea [Eliminar un documento](#-eliminar-un-documento).
