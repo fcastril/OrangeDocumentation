@@ -23,4 +23,5 @@ Manuales de las pantallas de la nueva versión de **OrangeERP (V2026)**. Son los
 - [Configuración](configuracion/readme.md)
 - [Gastos](gastos/readme.md)
 - [Inventarios](inventarios/readme.md)
+- [Talento Humano](rrhh/readme.md)
 - [Tesorería](tesoreria/readme.md)
