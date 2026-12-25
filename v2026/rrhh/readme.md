@@ -38,13 +38,6 @@ El menú tiene también el grupo **Movimientos**, con las novedades y los concep
 - [Colillas de pago](colillas.md): la consulta, descarga y envío por correo de las colillas.
 - [Prestaciones sociales](prestaciones.md): la simulación de las prestaciones sociales.
 
-## Movimientos
-
-El menú tiene también el grupo **Movimientos**, con las novedades y los conceptos que la prenómina toma en cada período:
-
-- [Novedades](novedades.md): las horas extra, bonificaciones y descuentos de cada período, con sus renglones por empleado.
-- [Conceptos permanentes](conceptos-permanentes.md): los descuentos y devengos que se repiten en cada período para un empleado.
-
 ## Qué verá hoy
 
 - **Bienvenida**: al entrar al módulo verá las opciones que su perfil puede usar.
