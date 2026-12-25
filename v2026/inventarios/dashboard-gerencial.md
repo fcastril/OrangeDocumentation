@@ -9,7 +9,7 @@
 ![Static Badge](https://img.shields.io/badge/Opcion-DashboardGerencial-green)
 ![Static Badge](https://img.shields.io/badge/Version-V2026-purple)
 
-![Static Badge](https://img.shields.io/badge/Actualizacion-20260929-yellow)
+![Static Badge](https://img.shields.io/badge/Actualizacion-20261225-yellow)
 
 ---
 
@@ -22,6 +22,9 @@ En esta pantalla puede:
 - Ver cuatro **indicadores**: valor total, unidades, bodegas y referencias con saldo.
 - Analizar el inventario **por bodega, grupo y subgrupo** con rankings de barras, y profundizar con un clic (*drill-down*).
 - Consultar el **detalle** de cada combinación (bodega, referencia y variante) con su saldo y su valor.
+- Ver la **evolución del inventario** de los últimos 12 meses en un histograma, con el mismo mes del año anterior al lado.
+- Comparar el inventario de la fecha de corte con el **mes anterior** y con el **mismo mes del año anterior**.
+- Saber de dónde salen las cifras: desde el **último cierre** de período o con el cálculo completo (*origen de las cifras*).
 - Ver la **rotación de inventarios** (rotación, días de inventario y tendencia mensual) en un bloque al final de la pantalla.
 - **Exportar** ese detalle a Excel.
 
@@ -53,6 +56,9 @@ Es solo de consulta: no modifica el inventario.
 | **Indicadores** | Valor total, Unidades, Bodegas y Referencias. |
 | **Valor $ / Unidades** | Cambia la métrica de los rankings. |
 | **Bodega**, **Grupo**, **Subgrupo** | Rankings de barras con *drill-down*. |
+| **Origen de las cifras** | Línea que dice si las cifras salen de un cierre (y de qué fecha) o del cálculo completo. Ver *Origen de las cifras*. |
+| **Comparativo** | Tres tarjetas: el día del corte, el mes anterior y el mismo mes del año anterior. Ver *Comparativo*. |
+| **Evolución del inventario** | Histograma mensual de los últimos 12 meses, con el año anterior al lado. Ver *Evolución del inventario*. |
 | **Detalle de combinaciones** | La tabla con cada combinación con saldo. |
 | **Rotación de inventarios** | Bloque con cuatro gráficos de rotación de los últimos 12 meses. Ver *Rotación*. |
 
@@ -291,6 +297,114 @@ En el celular los gráficos se apilan en una columna. Las tablas tienen su propi
 
 ---
 
+## 📈 Evolución del inventario
+
+Debajo de los indicadores aparece el widget **Evolución del inventario**: un histograma con el inventario de **cada fin de mes de los últimos 12 meses**. Cada mes muestra una barra del año en curso y, al lado, la barra del **mismo mes del año anterior**, para ver si el inventario crece o decrece frente al año pasado.
+
+[captura pendiente: Pantallas/Inventario/Dashboard gerencial v2/Histograma · Barras]
+
+- **Medida**: *Valor*, *Unidades*, *Referencias con saldo* o *Variantes*.
+- **Agrupar por**: *Total* (toda la compañía o la bodega del filtro), *Bodega*, *Grupo* o *Subgrupo*. Al agrupar aparece **Mostrar**, para elegir un miembro de la lista (*Todos (total)* al inicio). Con cada agrupación, el histograma muestra una serie por bodega, grupo o subgrupo, con su *Código - Nombre*.
+- **Forma del gráfico**: puede cambiarla entre barras, barras con línea y línea. La elección se recuerda para su usuario en ese navegador.
+
+El subtítulo recuerda lo que está viendo: *"Últimos 12 meses con el mismo mes del año anterior; el mes del corte es parcial («a la fecha»)"*. El último mes es el de la fecha de corte y **es parcial**: se calcula con los movimientos hasta esa fecha, no con el cierre del mes. Si el mes del año anterior no tiene cierre, esa barra queda como hueco y no se estima.
+
+Sigue la **fecha de corte**, la **bodega** del filtro y la selección de los rankings. Cambiar la medida o la agrupación no vuelve a calcular nada.
+
+### Meses sin cierre
+
+Un mes solo tiene valor si la compañía **cerró** ese período. Un mes sin cierre aparece como **hueco** en el gráfico, nunca como cero ni con un valor estimado, y el dashboard avisa:
+
+> ℹ️ *"1 mes sin cierre: aparece como hueco, sin estimar su valor"* (o *"{n} meses sin cierre…"* si son varios).
+
+[captura pendiente: Pantallas/Inventario/Dashboard gerencial v2/Histograma · PorBodega]
+
+Si la compañía todavía no tiene meses cerrados, el histograma queda vacío con el mensaje *"Aún no hay meses cerrados; el dashboard sigue calculándose completo"*. Los indicadores, los rankings y el detalle siguen funcionando igual.
+
+[captura pendiente: Pantallas/Inventario/Dashboard gerencial v2/Estados · Vacio]
+
+Si la serie no carga, verá *"No se pudo cargar la evolución mensual"* con el botón **Reintentar**. Mientras carga, dice *"Cargando la evolución mensual"*.
+
+---
+
+## ⚖️ Comparativo
+
+Debajo del histograma, el bloque **Comparativo** muestra tres tarjetas con el **valor** (en pesos) y las **unidades** de:
+
+| Tarjeta | Qué compara |
+|---------|-------------|
+| **Hoy (corte …)** | El inventario de la fecha de corte que está viendo. |
+| **Mes anterior (fin …)** | El inventario al fin del mes calendario anterior al mes del corte. |
+| **Mismo mes del año anterior (fin …)** | El inventario al fin de ese mismo mes, un año atrás. |
+
+Las comparaciones se anclan a la **fecha de corte** que eligió. Ejemplo (ficticio): con corte el 10 de diciembre de 2026, el *mes anterior* es el cierre del 30 de noviembre de 2026 y el *mismo mes del año anterior* es el cierre del 31 de diciembre de 2025.
+
+[captura pendiente: Pantallas/Inventario/Dashboard gerencial v2/Comparativo · Completo]
+
+Cada tarjeta de referencia trae la **variación** en texto, no solo con color:
+
+- **▲ 3,2 % · sube** (o **▼ … · baja**, o **▬ sin cambio**), con la **diferencia** en pesos (por ejemplo, *Diferencia +$1.250.000*).
+- Si el mes de comparación no tenía saldo, la variación en porcentaje es **n/d** y dice *"n/d · el período de comparación no tenía saldo"*.
+
+La tarjeta **Hoy** dice *"Hoy es parcial frente a un mes completo"* cuando la fecha de corte todavía no completa su mes, porque se compara una fecha intermedia contra un mes entero.
+
+### Cuando una tarjeta dice "Sin cierre"
+
+Si el mes de comparación no tiene cierre vigente, esa tarjeta muestra **Sin cierre** y *"Ese mes no tiene cierre vigente"*. Las otras tarjetas se calculan normal. Nunca se muestra cero en su lugar.
+
+[captura pendiente: Pantallas/Inventario/Dashboard gerencial v2/Comparativo · MesAnteriorSinCierre]
+
+Con la base en cero, el porcentaje queda en **n/d** (no se divide entre cero).
+
+---
+
+## 🧭 Origen de las cifras
+
+Cuando la compañía trabaja con el **cálculo desde cierre**, el dashboard le dice **de dónde salen sus cifras** en una línea bajo el título. Las cifras son las mismas en cualquiera de los dos casos; lo que cambia es cómo se obtienen (desde el último cierre, o recorriendo todos los movimientos).
+
+Textos que puede ver:
+
+| Texto | Qué significa |
+|-------|---------------|
+| **Saldos desde el cierre al *dd/mm/aaaa*** | Las cifras salen del último cierre de período y de los movimientos posteriores a él. |
+| **Cifras al día hasta el *dd/mm/aaaa*; hoy se calcula al momento** | Igual, con el cierre al día y el día en curso calculado al momento. |
+| **Cifras calculadas al momento** | Las cifras se calculan completas en ese momento. |
+| **Cifras calculadas al momento · Preparando el modo rápido: *X* de *Y*** | La compañía se está preparando para usar el cierre; *X* de *Y* pasos están hechos. |
+| **Cálculo completo: sin cierre** | No hay un cierre válido para usar, y el dashboard calcula todo. Debajo puede aparecer el motivo (ver tabla siguiente). |
+
+Motivos que pueden aparecer debajo de *Cálculo completo: sin cierre*:
+
+| Motivo | Qué pasa |
+|--------|----------|
+| *la compañía aún no tiene meses cerrados* | No hay ningún período cerrado para usar. |
+| *el último cierre queda muy atrás de la fecha de corte* | El cierre es demasiado antiguo para la fecha que eligió. |
+| *la fecha de corte queda fuera de la ventana de los cierres* | La fecha es más antigua que los cierres guardados. |
+| *el último cierre fue reabierto y está pendiente de recalcular* | Un cierre se reabrió y todavía no se vuelve a calcular. Pida a quien cierra los períodos que lo recalcule. |
+
+[captura pendiente: Pantallas/Inventario/Dashboard gerencial v2/Frescura · DesdeCierre]
+
+[captura pendiente: Pantallas/Inventario/Dashboard gerencial v2/Frescura · SinCierre]
+
+> ℹ️ Esta línea **solo aparece** en las compañías que usan el cálculo desde cierre. En las demás no hay línea y las cifras son las de siempre.
+
+En la línea *Cifras calculadas al momento* y *Cifras al día hasta…*, el usuario con permiso de **Nivel 1** (SuperUsuario) ve además el enlace **Ver seguimiento**, que lo lleva al seguimiento del cierre. Los demás usuarios no ven el enlace.
+
+---
+
+## ⚠️ Cuándo no hay histograma ni comparativo
+
+El histograma y el comparativo necesitan los cierres de período guardados. Si no están disponibles, el dashboard **sigue funcionando** con el cálculo completo de siempre y lo indica así:
+
+| Situación | Qué ve en el histograma y el comparativo |
+|-----------|------------------------------------------|
+| La función **no está activada** para la compañía. | Histograma vacío (*"Aún no hay meses cerrados…"*) y tarjetas del comparativo en **Sin cierre**. |
+| La compañía **calcula siempre el cálculo completo** (no usa el cierre). | Lo mismo que en el caso anterior. |
+| La mejora **aún no está lista en esta instalación**: falta preparar la base de datos. | Lo mismo que en el caso anterior. Avise al administrador del sistema. |
+
+Estas tres situaciones se ven igual en la pantalla. Si aparece **Sin cierre** en todas las tarjetas del comparativo, o el histograma queda vacío de manera permanente, pida al administrador que revise la configuración del cierre de períodos.
+
+---
+
 ## 📤 Exportar a Excel
 
 Haga clic en **Exportar** (en la banda de arriba). Se descarga `inventario-gerencial_AAAA-MM-DD.xlsx` (con la fecha de corte), hoja **Detalle**, con **lo que está viendo en el detalle**, completo y no solo la página visible:
@@ -317,6 +431,7 @@ Elija una bodega en el filtro, seleccione una bodega, grupo o subgrupo en los ra
 |-------|--------------------|
 | Ver este dashboard | Permiso de **Consultar** sobre **Reportes Gerenciales**, su grupo de reportes y la opción **Inventarios** (además del acceso al módulo Inventarios). Sin ese permiso, verá el [Resumen del módulo](dashboard.md). |
 | **Actualizar** | El mismo permiso de consultar. |
+| **Evolución del inventario** y **Comparativo** | El mismo permiso de consultar que el dashboard. No necesitan permisos adicionales. |
 | **Exportar** | Además, el permiso de **Exportar** sobre la opción **Inventarios** de Reportes Gerenciales. Sin él, el botón **Exportar** no aparece. |
 | Abrir el informe de rotación desde las barras o el encabezado del bloque | Además, el permiso de **Consultar** sobre **Rotación de inventarios**. Sin él, las barras no son interactivas. |
 
@@ -377,6 +492,18 @@ Cuando se vende sin existencias registradas (el saldo queda en cero o negativo) 
 
 **¿Por qué no veo un documento que acabo de registrar?**
 Si el documento es de **hoy**, elija la fecha de hoy y haga clic en **Actualizar**. Si tiene **fecha pasada** (dentro del corte que está viendo), haga clic en **Actualizar**: el cálculo guardado no lo incluía. Ver *Documentos registrados con fecha pasada* más arriba.
+
+**¿Por qué el último mes del histograma dice que es parcial?**
+Porque es el mes de la fecha de corte y se calcula con los movimientos hasta esa fecha. No es el cierre del mes: los meses cerrados son los que muestran la cifra del cierre.
+
+**Veo "Sin cierre" en una tarjeta del comparativo. ¿Está mal?**
+No. Ese mes de comparación no tiene un período cerrado válido. Las otras tarjetas se calculan normal. Si el cierre existe, pida al administrador que revise el cierre del período.
+
+**¿Por qué el histograma tiene huecos?**
+Porque un mes sin cierre no se estima. Aparece como hueco y el aviso indica cuántos meses están en esa condición.
+
+**No veo la línea de "Origen de las cifras".**
+Esa línea solo aparece en las compañías que usan el cálculo desde cierre. En las demás, las cifras son las de siempre.
 
 **¿Por qué "Calculado a las" muestra una hora anterior a la que entré?**
 Porque usa el cálculo que ya estaba hecho para esa fecha (quizá lo pidió otro usuario). Si necesita lo más reciente, haga clic en **Actualizar**.
