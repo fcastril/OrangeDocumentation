@@ -17,14 +17,20 @@ Esta pantalla guarda los **formatos** de Inventarios de su empresa. Cada documen
 1. En el menú principal, haga clic en **Inventarios**.
 2. Abra el grupo **Documentación** y haga clic en **Formatos**.
 
+Si su usuario no tiene el permiso **Consultar**, la pantalla muestra el aviso **No tienes acceso a esta sección**.
+
+![Sin acceso](recursos/img/documentacion/05-sin-acceso.png)
+
 Permisos de la pantalla:
 
 | Permiso | Qué permite |
 |---------|-------------|
 | **Consultar** | Ver la lista y abrir o descargar los archivos. Sin este permiso la pantalla muestra "No tienes acceso a esta sección". |
 | **Crear** | Ver el botón **Nuevo documento** y guardar un formato nuevo. |
-| **Actualizar** | Editar la descripción del formato, agregar versiones y editar versiones. |
+| **Actualizar** | Editar la descripción y el código del formato, agregar versiones y editar versiones. |
 | **Eliminar** | Quitar una versión y eliminar el formato completo. Sin este permiso esas acciones no aparecen. |
+
+Con solo **Consultar**, la pantalla muestra los documentos en modo de lectura.
 
 ---
 
@@ -45,13 +51,13 @@ La pantalla muestra una tabla con un renglón por formato.
 Arriba de la tabla encontrará:
 
 - **Nuevo documento** (verde): abre el formulario para guardar un formato nuevo. Solo aparece con el permiso **Crear**.
-- **Buscar**: escriba una parte del código, de la descripción o del nombre del archivo. La tabla se filtra mientras escribe.
+- **Buscar**: escriba una parte del código, de la descripción o del nombre del documento. La tabla se filtra mientras escribe.
 - **Versiones**: filtro con dos opciones, **Todos** y **Solo sin versión**. Use **Limpiar filtros** para volver a ver todo.
 - El contador de documentos de la sección y el indicador de actualización en vivo.
 
-Si la sección no tiene formatos todavía, verá el mensaje **Aún no hay documentos**. Con el permiso **Crear** le indica que guarde el primero.
+![Lista de formatos](recursos/img/documentacion/03-lista-formatos.png)
 
-![Lista de formatos](pendiente)
+Si la sección no tiene formatos todavía, verá el mensaje **Aún no hay documentos**. Con el permiso **Crear** le indica que guarde el primero.
 
 ---
 
@@ -60,16 +66,24 @@ Si la sección no tiene formatos todavía, verá el mensaje **Aún no hay docume
 1. Con el permiso **Crear**, haga clic en **Nuevo documento**.
 2. En **Datos del documento**, escriba:
    - **Código** (hasta 40 caracteres). Se guarda en mayúsculas y no puede repetirse en la misma sección. Por ejemplo, FOR-001.
-   - **Descripción** (hasta 300 caracteres). Por ejemplo, "Formato de solicitud de traslado".
+   - **Descripción** (hasta 300 caracteres). Por ejemplo, "Formato de solicitud interna".
 3. En **Primera versión**, escriba:
    - **Número de versión**: un número entero mayor que cero, por ejemplo 1.
-   - **Nombre del documento**: el nombre con el que se identifica el archivo, por ejemplo "Solicitud de traslado v1".
+   - **Nombre del documento**: el nombre con el que se identifica el archivo, por ejemplo "Solicitud interna v1".
    - **Archivo**: arrastre el archivo al recuadro o haga clic para elegirlo. Puede ser Word, Excel o PDF, de hasta 20 MB.
 4. Haga clic en **Guardar**.
 
 > 💡 Puede guardar el formato **sin archivo** y subirlo después desde **Editar**. El formato aparecerá en la lista con la marca **Sin versión**.
 
-![Nuevo formato](pendiente)
+![Nuevo formato](recursos/img/documentacion/07-dialogo-crear.png)
+
+Si deja campos obligatorios vacíos, la pantalla los marca antes de guardar.
+
+![Faltan datos](recursos/img/documentacion/08-dialogo-faltan-datos.png)
+
+Si el código ya existe en la sección, verá el aviso de código repetido. Use otro código o abra el existente con **Editar**.
+
+![Código repetido](recursos/img/documentacion/09-codigo-duplicado.png)
 
 ---
 
@@ -77,8 +91,11 @@ Si la sección no tiene formatos todavía, verá el mensaje **Aún no hay docume
 
 1. En la fila del formato, haga clic en **Editar** (con el permiso **Actualizar**). Si solo tiene **Consultar**, el botón se llama **Ver** y no permite cambios.
 2. Cambie la **Descripción** si lo necesita.
-3. Revise la tabla **Versiones**. Las más recientes aparecen primero.
-4. Haga clic en **Guardar** para confirmar los cambios.
+3. Si cambia el **Código**, la pantalla le pide confirmar el cambio. Las versiones y sus archivos **no se renombran**.
+4. Revise la tabla **Versiones**. Las más recientes aparecen primero.
+5. Haga clic en **Guardar** para confirmar los cambios.
+
+![Editar formato](recursos/img/documentacion/11-dialogo-editar.png)
 
 El diálogo muestra un aviso con el resultado. Si otra persona cambió el formato mientras lo tenía abierto, verá el aviso y puede revisar los datos antes de guardar.
 
@@ -94,6 +111,8 @@ Una versión es un archivo con su número, su nombre y la fecha en que se guard�
 2. En **Versiones**, haga clic en **Agregar versión**.
 3. Escriba el **Número de versión** (no puede repetir uno que ya existe), el **Nombre** y elija el **Archivo**.
 4. Haga clic en **Guardar versión**. El aviso confirma que la versión quedó guardada.
+
+![Agregar versión](recursos/img/documentacion/12-agregar-version.png)
 
 **Editar una versión**
 
@@ -125,6 +144,8 @@ Si su navegador bloquea la pestaña, verá el aviso **Tu navegador bloqueó la p
 2. Lea el aviso: se borran el formato, **todas** sus versiones y sus archivos.
 3. Confirme con **Eliminar**.
 
+![Eliminar formato](recursos/img/documentacion/13-eliminar-documento.png)
+
 > ⚠️ Esta acción **no se puede deshacer**. Si solo quiere quitar una versión vieja, use **Quitar versión** en su lugar.
 
 ---
@@ -137,6 +158,8 @@ Si su navegador bloquea la pestaña, verá el aviso **Tu navegador bloqueó la p
 | Tamaño | Hasta **20 MB** por archivo |
 
 El sistema revisa el contenido del archivo, no solo su extensión. Un archivo renombrado (por ejemplo, un Word con extensión .pdf) será rechazado.
+
+![Archivo no permitido](recursos/img/documentacion/10-archivo-no-permitido.png)
 
 ---
 
@@ -165,11 +188,11 @@ Si la conexión se corta, la pantalla indica que está reconectando. Cuando vuel
 | **Solo se aceptan archivos Word, Excel o PDF.** | El tipo de archivo no está permitido. | Convierta el archivo a Word, Excel o PDF. |
 | **El contenido no corresponde al tipo de archivo.** | El archivo está dañado o tiene otra extensión. | Abra el archivo en su programa y guárdelo de nuevo. |
 | **El almacenamiento de archivos no está disponible por ahora.** | El sistema no puede guardar archivos en este momento. | Guarde sin archivo y súbalo más tarde. |
-| **El formato ya no existe.** | Otra persona lo eliminó. | Cierre el diálogo y revise la lista. |
+| **El documento ya no existe.** | Otra persona lo eliminó. | Cierre el diálogo y revise la lista. |
 | **Esta versión no tiene archivo disponible.** | La versión no tiene archivo guardado. | Agregue el archivo con **Editar versión**. |
 | **No tienes permiso para hacer esto.** | Su usuario no tiene el permiso necesario. | Pida a un administrador que le dé el permiso. |
 | **No pudimos guardar. Inténtalo de nuevo.** | Hubo un problema al guardar. Nada quedó a medias. | Espere un momento e intente de nuevo. |
-| **No pudimos cargar los documentos.** | La lista no llegó desde el servidor. | Revise su conexión y haga clic en **Reintentar**. |
+| **No pudimos cargar los documentos** | La lista no llegó desde el servidor. | Revise su conexión y haga clic en **Reintentar**. |
 | **No tienes acceso a esta sección.** | No tiene permiso de **Consultar**. | Pida a un administrador que se lo dé. |
 
 ---
@@ -180,7 +203,7 @@ Si la conexión se corta, la pantalla indica que está reconectando. Cuando vuel
 Su usuario no tiene el permiso **Crear** en esta sección. Pida el permiso a un administrador.
 
 **¿Qué hago si me equivoqué en el código?**
-Compruebe en el diálogo si el campo **Código** permite cambios. Si no los permite, elimine el formato y guárdelo de nuevo con el código correcto.
+Abra el formato con **Editar**, corrija el **Código** y confirme en el aviso **Cambiar el código**. Las versiones y sus archivos conservan su nombre.
 
 **¿Qué significa «Sin versión»?**
 El formato existe, pero todavía no tiene ningún archivo guardado. Use **Editar** y **Agregar versión** para subirlo.

@@ -70,3 +70,9 @@ Su usuario no tiene permiso de consulta sobre el módulo. Pida a su administrado
 
 **¿Dónde están los datos contables de hoy?**
 Hoy puede consultar el movimiento contable de cada tercero desde su ficha, en la pestaña **Contabilidad** de [Terceros](terceros.md), y los movimientos y saldos de cada cuenta desde su ficha en [Plan de cuentas](plan-cuentas.md). Las demás consultas llegarán con las siguientes etapas.
+
+## Documentación
+
+- [Manuales](documentacion/manuales.md)
+- [Procesos](documentacion/procesos.md)
+- [Formatos](documentacion/formatos.md)
