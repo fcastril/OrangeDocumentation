@@ -47,3 +47,9 @@ Manuales de las pantallas de Inventarios en la nueva versión.
   - [Importar unidades de medida desde Excel](maestros/unidades-medida-importar.md)
 - [Ubicaciones](maestros/ubicaciones.md)
   - [Importar ubicaciones desde Excel](maestros/ubicaciones-importar.md)
+
+## Documentación
+
+- [Manuales](documentacion/manuales.md)
+- [Procesos](documentacion/procesos.md)
+- [Formatos](documentacion/formatos.md)

@@ -40,3 +40,8 @@ Consultas de solo lectura del menú **Consultas/Reportes**. Todos exportan a Exc
 ## Movimientos
 
 - [Órdenes de compra](movimientos/ordenes-compra.md): crear, editar, cerrar, anular o eliminar órdenes, estados de documento y de recepción, impresión, adjuntos y el inventario en tránsito.
+
+## Documentación
+
+- [Manuales](documentacion/manuales.md)
+- [Formatos](documentacion/formatos.md)
