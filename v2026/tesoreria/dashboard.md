@@ -154,6 +154,8 @@ Por eso, si hubo movimientos de caja o banco que no pasaron por un recibo o un e
 
 ![Saldos por cuenta contable](recursos/img/td-03-saldos-por-cuenta.png)
 
+> ℹ️ En una compañía que no lleva contabilidad, la vista **Por cuenta contable** no aparece. Use **Por forma de pago**, que sí incluye todos los recibos y egresos. Vea [Empresas sin contabilidad](movimientos/recibos-egresos.md#-empresas-sin-contabilidad).
+
 - **Mostrar saldos en cero**: si está activo, aparecen las formas de pago o cuentas sin saldo. Por defecto no aparecen.
 - **Total**: la suma de las filas que se ven.
 

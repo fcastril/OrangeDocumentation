@@ -93,6 +93,7 @@ Los motivos más comunes son:
 - **El asiento queda descuadrado**: débitos y créditos del asiento no son iguales.
 - **Tipo de movimiento no válido**: el tipo no existe, no es de asientos o no está autorizado para su usuario.
 - **El consecutivo solo se acepta si el tipo permite editarlo (0 = automático).**
+- **Tipo con cartera no soportado**: el tipo es de cliente o de proveedor (cartera). La importación todavía no trae la sucursal, el proveedor, el comprador ni el valor cartera. Cree esos asientos a mano en [Asientos contables](asientos-contables.md), sección Asientos con cartera.
 
 Una advertencia no impide aplicar. Por ejemplo, si escribe un tercero o un centro de costos que la cuenta no pide, se ignora y la pantalla lo indica en la vista previa.
 
@@ -138,7 +139,7 @@ No. La importación es todo o nada. Si una fila tiene error, no se crea ningún 
 Hay filas con error. Corrija las filas indicadas en la columna **Motivo** y vuelva a cargar el archivo.
 
 **¿Qué pasa con los asientos importados?**
-Quedan cerrados. Para corregirlos, use la pantalla de [Asientos contables](asientos.md), con el permiso de editar documentos cerrados.
+Quedan cerrados. Para corregirlos, use la pantalla de [Asientos contables](asientos-contables.md), con el permiso de editar documentos cerrados.
 
 **¿Cómo cargo más asientos de los que permite el archivo?**
 Divida el archivo en varios, cada uno dentro del límite de filas y de 2 MB, y cargue cada uno. Recuerde que cada asiento debe quedar completo dentro de un mismo archivo.

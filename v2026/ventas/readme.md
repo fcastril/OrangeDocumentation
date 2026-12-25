@@ -47,3 +47,9 @@ Manuales de las pantallas de Ventas en la nueva versión.
 ## Comisiones
 
 - [Comisión calculada](comisiones/comision-calculada.md): cuánto le corresponde comisión a un vendedor en un periodo, con la regla aplicada a cada línea.
+
+## Documentación
+
+- [Manuales](documentacion/manuales.md)
+- [Procesos](documentacion/procesos.md)
+- [Formatos](documentacion/formatos.md)

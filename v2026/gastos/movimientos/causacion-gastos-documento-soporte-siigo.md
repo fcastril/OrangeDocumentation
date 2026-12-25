@@ -12,19 +12,19 @@
 
 ---
 
-> ⚠️ **[pendiente: pantalla 102]** La pantalla **Causación de Gastos** (opción 102) y su botón **Enviar a SIIGO** todavía no están disponibles en V2026. Este manual describe cómo funcionará el envío cuando la pantalla esté lista. Los pasos, los nombres de los botones y las capturas se confirmarán entonces.
+> **Próxima entrega.** La pantalla **Causación de Gastos** (opción 102) ya está disponible. El botón **Enviar a SIIGO** y el estado del envío se activarán en una próxima entrega. Lo que sigue describe cómo funcionará el envío.
 
 ## 📋 Descripción
 
-Un **documento soporte** es un comprobante de compra o gasto que se registra en Causación de Gastos con un tipo de movimiento de *documento soporte*.
+Un **documento soporte** es un comprobante de compra o gasto que se registra en Causación de Gastos con un tipo de causación que tiene marcada la casilla **Facturación electrónica**.
 
-Desde esa pantalla puede enviar el documento a **SIIGO**, el proveedor de facturación electrónica de la compañía, con el botón **Enviar a SIIGO**. El envío es **manual** y se hace **documento por documento**: Orange no envía documentos soporte solos, ni al guardar ni al cerrar.
+Desde esa pantalla puede enviar el documento a **SIIGO**, el proveedor de facturación electrónica de la compañía, con el botón **Enviar a SIIGO**. El envío se hace **documento por documento**. Hoy está previsto que sea manual: el envío automático al cerrar el documento llegará en una próxima entrega.
 
 El envío se hace en segundo plano. No tiene que quedarse esperando en la pantalla: el resultado le llega a sus notificaciones.
 
 ## 🎯 Acceso
 
-1. En el menú principal, entre a **Gastos** y abra **Causación de Gastos**. [pendiente: pantalla 102; confirmar la ruta del menú al construir la pantalla]
+1. En el menú principal, entre a **Gastos**, abra **Movimientos** y elija **Causación de Gastos**.
 
 Permisos:
 
@@ -44,7 +44,7 @@ El documento solo se envía si cumple todo lo siguiente. Si algo falta, no se en
 | Requisito | Qué revisar |
 |-----------|-------------|
 | **El documento está cerrado** | Un documento abierto o anulado no se envía. Ciérrelo antes. |
-| **Es del tipo documento soporte** | Solo se envían los tipos de movimiento de documento soporte que la compañía tiene configurados. En los demás tipos el botón no aparece. [pendiente: pantalla 102] |
+| **Es del tipo documento soporte** | Solo se envían los tipos de causación con la casilla **Facturación electrónica** marcada. En los demás tipos el botón no aparece. |
 | **El proveedor existe en SIIGO** | El proveedor debe estar enviado a SIIGO. Si no lo está, envíelo desde su ficha con **Enviar a SIIGO** (vea [Proveedores de Gastos](../maestros/proveedores.md), sección *Enviar a SIIGO*), espere el aviso y luego envíe el documento. |
 | **Los ítems existen en SIIGO** | Cada línea de gasto se busca en SIIGO por su código. Si un código no existe allá, el aviso lista los códigos que faltan. Créelos en SIIGO con el mismo código y reenvíe. |
 | **Tiene el número del documento del proveedor** | Es el número de la factura o soporte del proveedor (campo *Documento de referencia*). Puede tener letras al principio y números al final, por ejemplo `GR-123`. Máximo 20 caracteres. Sin números al final, el aviso marca el campo *referencia*. |
@@ -53,7 +53,7 @@ El documento solo se envía si cumple todo lo siguiente. Si algo falta, no se en
 
 ## ▶️ Cómo enviar un documento soporte
 
-1. Abra el documento en **Causación de Gastos** y verifique que está cerrado y cumple los requisitos. [pendiente: pantalla 102]
+1. Abra el documento en **Causación de Gastos** y verifique que está cerrado y cumple los requisitos.
 2. Haga clic en **Enviar a SIIGO**.
 3. El documento muestra el estado *Enviando*. Puede seguir trabajando.
 4. Cuando termina, le llega un aviso a sus notificaciones (campana). En el documento queda el estado del último envío.
@@ -111,7 +111,7 @@ No reenvíe de inmediato. Busque en SIIGO el documento por el número de soporte
 Por defecto no. Orange no pide a SIIGO que transmita el documento a la DIAN desde este envío. Confirme con su contador cómo debe quedar en SIIGO.
 
 **¿Se envía solo al guardar o al cerrar el documento?**
-No. El envío siempre es manual: usted decide cuándo pulsar **Enviar a SIIGO**.
+No. Hoy usted decide cuándo pulsar **Enviar a SIIGO**. El envío automático al cerrar el documento está previsto para una próxima entrega.
 
 **¿Puedo corregir o anular en SIIGO lo que envié desde aquí?**
 No desde Orange. Si necesita cambiar o anular el documento, hágalo en SIIGO.
@@ -122,7 +122,7 @@ No desde Orange. Si necesita cambiar o anular el documento, hágalo en SIIGO.
 |---------|-----------|
 | El envío no está habilitado para la compañía. | Pida al administrador que habilite la facturación electrónica con SIIGO. |
 | El documento debe estar cerrado. | Ciérrelo y vuelva a intentarlo. |
-| Este documento no está configurado para enviarse a SIIGO. | Verifique que es un documento soporte. Si lo es, pida al administrador que lo configure. |
+| Este documento no está configurado para enviarse a SIIGO. | Verifique que su tipo de causación tiene marcada la casilla **Facturación electrónica**. Si la tiene, pida al administrador que lo revise. |
 | Ya hay un envío de este documento en curso. | Espere el aviso. No pulse otra vez. |
 | No se pudo enviar la solicitud. | Espere un momento e inténtelo de nuevo. |
 

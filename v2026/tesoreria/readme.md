@@ -29,3 +29,9 @@ Manuales de las pantallas de Tesorería en la nueva versión.
 - [Por tipo de movimiento](reportes/tipo-movimiento.md): los recibos o egresos de un tipo, agrupados por tercero, con sus diez valores y el total a pagar.
 - [Por tercero](reportes/tercero.md): todo lo recibido o pagado de cada tercero para un tipo de movimiento.
 - [Por vendedor/comprador](reportes/comprador-vendedor.md): los pagos de un tipo agrupados por vendedor o por comprador, con plazo, vencimiento, días y el grupo Sin asignar.
+
+## Documentación
+
+- [Manuales](documentacion/manuales.md)
+- [Procesos](documentacion/procesos.md)
+- [Formatos](documentacion/formatos.md)
