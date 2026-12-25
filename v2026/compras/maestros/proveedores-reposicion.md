@@ -363,7 +363,7 @@ El botón **Exportar** solo se habilita cuando hay un resultado vigente. El arch
 
 **Sobre el PDF para el proveedor:**
 
-- El sistema **no lo envía**. Usted lo descarga y se lo envía al proveedor por su correo u otro medio, por fuera del sistema.
+- El sistema **no lo envía**. Usted lo abre en una pestaña nueva, lo guarda y se lo envía al proveedor por su correo u otro medio, por fuera del sistema.
 - Si ninguna referencia tiene sugerido, el PDF dice *No hay sugerido de compra para este proveedor.*
 - Si necesita un pedido menor, acote el resultado con la búsqueda o con el filtro de zona antes de exportar.
 
@@ -461,4 +461,4 @@ No desde esta pantalla. Son de la instalación.
 No. Esta pantalla solo sugiere cuánto comprar. La orden la registra usted por el procedimiento habitual.
 
 **¿El sistema envía el PDF para el proveedor?**
-No. Usted lo descarga y se lo envía al proveedor por su correo u otro medio, por fuera del sistema.
+No. Usted lo abre en una pestaña nueva, lo guarda y se lo envía al proveedor por su correo u otro medio, por fuera del sistema.

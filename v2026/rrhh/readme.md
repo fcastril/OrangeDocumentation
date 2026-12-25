@@ -51,3 +51,9 @@ Su usuario no tiene permiso de consulta sobre el módulo. Pida a su administrado
 
 **¿Por qué solo veo algunas opciones de Maestros?**
 Cada opción aparece solo si su perfil tiene permiso de **Consultar** sobre ella. Las demás opciones de Talento Humano se habilitan en etapas posteriores.
+
+## Documentación
+
+- [Manuales](documentacion/manuales.md)
+- [Procesos](documentacion/procesos.md)
+- [Formatos](documentacion/formatos.md)

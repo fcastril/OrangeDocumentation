@@ -838,7 +838,7 @@ Haga clic en **Imprimir** en el documento o en la fila del listado. **Imprime en
 
 ![Imprimir con formato carta estándar](../recursos/img/ventas-devoluciones/31-carta-estandar.png)
 
-Si el navegador bloquea la pestaña nueva, la pantalla lo dice: *El navegador bloqueó la pestaña nueva. El PDF está listo:* y ofrece el botón **Abrir PDF**.
+Si el navegador bloquea la pestaña nueva, el PDF se descarga a su equipo. Para evitarlo, permita las **ventanas emergentes** para OrangeERP en la configuración de su navegador.
 
 ### Otras opciones
 
@@ -847,7 +847,7 @@ Para elegir otro formato o papel, use **Otras opciones** en el documento. Se abr
 - **Formato**: el formato que sugiere el tipo. Puede elegir otro.
 - **Papel**: el papel del formato (por ejemplo, *Carta* o *80 mm*).
 - **Vista previa (PDF)**: muestra el resultado sin imprimir. No cuenta como impresión.
-- **Descargar PDF**: guarda el archivo.
+- **Ver PDF**: abre el PDF en una pestaña nueva del navegador, desde donde puede imprimirlo o guardarlo.
 - **Imprimir**: envía el documento a la impresora.
 
 ### Formatos

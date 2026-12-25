@@ -55,7 +55,7 @@ Al entrar, la pantalla no muestra datos. Elija los filtros y pulse **Consultar**
 | **Información con corte al …** | La fecha de los datos. |
 | **Calculado a las HH:MM** | La hora en que se calculó el resultado que ve. Los movimientos registrados después de esa hora no aparecen hasta que pulse **Actualizar**. |
 | **Actualizar** | Descarta el cálculo guardado y lo vuelve a ejecutar con los movimientos registrados hasta ahora. Está deshabilitado mientras no haya resultado o mientras se calcula. |
-| **Exportar Excel** / **Exportar PDF** | Descargan lo que cumple los filtros, los umbrales, la búsqueda y el orden de la pantalla. Están deshabilitados mientras no haya resultados. |
+| **Exportar Excel** / **Exportar PDF** | Excel descarga lo que cumple los filtros, los umbrales, la búsqueda y el orden de la pantalla; PDF lo abre en una pestaña nueva. Están deshabilitados mientras no haya resultados. |
 | **Filtros** | Ver *Cómo consultar*. |
 | **Umbrales de clasificación** | Panel plegable para cambiar los días que separan Alta, Media y Baja. Ver *Clasificación y umbrales*. |
 | **KPIs** | Cuatro cifras del periodo completo: rotación global, días de inventario global, inventario promedio y consumo. Debajo, cuántas referencias hay en cada clasificación. |
@@ -274,7 +274,7 @@ Si el panel **Ver movimientos** está abierto cuando se actualiza el resultado, 
 
 ## 📤 Exportar a Excel y a PDF
 
-Los botones **Exportar Excel** y **Exportar PDF** (solo con permiso **Exportar**) descargan un archivo con **los mismos filtros, los mismos umbrales, la misma búsqueda y el mismo orden** que tiene en pantalla, y **todas las filas** (no solo la página visible).
+Los botones **Exportar Excel** y **Exportar PDF** (solo con permiso **Exportar**): el Excel se descarga y el PDF se abre en una pestaña nueva, con **los mismos filtros, los mismos umbrales, la misma búsqueda y el mismo orden** que tiene en pantalla, y **todas las filas** (no solo la página visible).
 
 ![Exportando](../recursos/img/rotacion-inventarios/14b-exportando.png)
 

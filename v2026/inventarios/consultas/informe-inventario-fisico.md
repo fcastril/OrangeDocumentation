@@ -60,7 +60,7 @@ La banda superior muestra cuándo se hizo el último conteo (corte), si el resul
 | **Calculado a las HH:MM** | La hora en que se calculó el informe. Si cambia los filtros o selecciona otros conteos, el cálculo se hace de nuevo y esta hora se actualiza. |
 | **Actualizar** | Vuelve a calcular el informe sin cambiar los filtros. Está deshabilitado mientras se calcula. |
 | **Exportar Excel** | Descargan la tabla de detalle completa. Está deshabilitado mientras no haya resultado. Solo visible con permiso **Exportar**. |
-| **Exportar PDF** | Descargan la tabla de detalle en PDF oficio horizontal. Solo visible con permiso **Imprimir**. |
+| **Exportar PDF** | Abre la tabla de detalle en PDF oficio horizontal, en una pestaña nueva. Solo visible con permiso **Imprimir**. |
 | **Presentar** | Abre una presentación de una página (carta vertical) con un resumen ejecutivo, listo para imprimir o guardar como PDF. Solo visible con permiso **Imprimir**. |
 
 ### Filtros
@@ -231,7 +231,7 @@ Si ve **El informe no está disponible por ahora**, no se pudo calcular. Pulse *
 
 ## 📤 Exportar a Excel y a PDF
 
-Los botones **Exportar Excel** y **Exportar PDF** (solo con permiso **Exportar** e **Imprimir** respectivamente) descargan la **tabla de detalle** con **los mismos filtros, la misma búsqueda y el mismo orden** que tiene en pantalla.
+Los botones **Exportar Excel** y **Exportar PDF** (solo con permiso **Exportar** e **Imprimir** respectivamente): el Excel se descarga y el PDF se abre en una pestaña nueva con la **tabla de detalle** con **los mismos filtros, la misma búsqueda y el mismo orden** que tiene en pantalla.
 
 - **Encabezado:** datos de la compañía, el título "Dashboard de Inventarios Físicos", el rango de fechas, las bodegas (o "Todas"), el tipo de conteo (Completo, Aleatorio, Ambos), el estado (Cerrado, Ajustado, Ambos), la búsqueda, la fecha y hora de generación y el usuario que lo generó.
 - **Contenido:** las mismas columnas de la pantalla.
@@ -242,7 +242,7 @@ Los botones **Exportar Excel** y **Exportar PDF** (solo con permiso **Exportar**
 | **Excel** | 50.000 |
 | **PDF** | 4.000 |
 
-Si supera el máximo, un aviso lo indica: **acote el periodo, las bodegas o la búsqueda** y vuelva a exportar. Mientras se genera el archivo aparece **Generando el archivo…** y el botón queda ocupado; al terminar se indica el nombre del archivo descargado.
+Si supera el máximo, un aviso lo indica: **acote el periodo, las bodegas o la búsqueda** y vuelva a exportar. Mientras se genera el archivo aparece **Generando el archivo…** y el botón queda ocupado; al terminar se indica el nombre del archivo: el Excel se descarga y el PDF se abre en una pestaña nueva.
 
 ---
 

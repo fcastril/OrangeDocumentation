@@ -45,3 +45,9 @@ Están en el grupo **Consultas** del menú de Cartera. Cada reporte se consulta 
 ## Accesos desde otros módulos
 
 - **Clientes** y **Vendedores** se abren desde Cartera, pero sus pantallas están en el módulo [Ventas](../ventas/readme.md). **Proveedores** y **Compradores** se abren desde Cartera con las pantallas de [Compras](../compras/readme.md); ver [Maestros de Cartera por tipo](maestros.md).
+
+## Documentación
+
+- [Manuales](documentacion/manuales.md)
+- [Procesos](documentacion/procesos.md)
+- [Formatos](documentacion/formatos.md)

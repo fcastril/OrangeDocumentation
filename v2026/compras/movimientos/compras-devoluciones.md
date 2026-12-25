@@ -143,7 +143,7 @@ Si una acción no está disponible, el botón no aparece o el diálogo le explic
 
 ## Imprimir
 
-Solo se imprimen documentos **cerrados y no anulados**. Verá la vista previa con las copias **Original** y **Copia**. Desde ahí puede **Imprimir** o **Descargar PDF**.
+Solo se imprimen documentos **cerrados y no anulados**. Verá la vista previa con las copias **Original** y **Copia**. Desde ahí puede **Imprimir** o **Ver PDF**. Ver PDF abre el documento en una pestaña nueva del navegador, desde donde puede imprimirlo o guardarlo.
 
 El documento impreso muestra el proveedor, el comprador, el documento referencia, las fechas, las líneas con su orden de compra, los totales, las retenciones, el valor en letras y los espacios de **Elabora** y **Aprueba**.
 

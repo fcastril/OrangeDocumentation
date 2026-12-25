@@ -62,7 +62,7 @@ Al entrar, la pantalla no muestra datos: elija la bodega y pulse **Consultar**.
 | **?** (junto al título) | Abre esta ayuda en un panel lateral. |
 | **Calculado a las HH:MM** | Hora del cálculo. |
 | **Actualizar** | Recalcula si han pasado 60+ segundos. Ver *El día en curso*. |
-| **Exportar Excel** / **Exportar PDF** | Descargan todo lo filtrado. Deshabilitados sin resultados. |
+| **Exportar Excel** / **Exportar PDF** | Excel descarga todo lo filtrado; PDF lo abre en una pestaña nueva. Deshabilitados sin resultados. |
 | **Bodega principal** | **Obligatoria.** El sistema la recuerda. Es también la bodega que se usa para las compras en tránsito (ver abajo). |
 | **Existencia: Solo bodega principal / Todas las bodegas** | Por defecto solo la bodega elegida. Active para incluir todas. |
 | **Más filtros** | Despliega **Referencia**, **Grupo**, **Subgrupo**, el grupo **Qué se cuenta** y los interruptores de estado. |

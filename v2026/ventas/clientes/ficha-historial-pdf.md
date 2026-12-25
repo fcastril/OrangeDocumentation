@@ -44,14 +44,14 @@ El PDF sirve para **uso interno** y para **entregarlo al cliente**.
 
 | Elemento | Para qué sirve |
 |----------|----------------|
-| **Exportar PDF** | Descarga el documento con el rango y los filtros que están en pantalla. |
+| **Exportar PDF** | Abre el documento en PDF, en una pestaña nueva, con el rango y los filtros que están en pantalla. |
 | **Imprimir en: Color / Blanco y negro** | Elige cómo sale el PDF. Viene en **Blanco y negro** por defecto. |
 
 El selector **recuerda su elección mientras la ficha esté abierta**: si elige **Color**, los siguientes PDF de esa ficha también saldrán a color. Al cerrar la ficha, vuelve a **Blanco y negro**.
 
 Debajo del botón aparece una **vista previa** del contenido. Es solo una muestra con datos de ejemplo: el archivo real lo arma el sistema y su letra y márgenes son los del documento oficial.
 
-El nombre del archivo que se descarga es **historial-facturas-recibos-[NIT del cliente]-[fecha desde]-[fecha hasta].pdf**.
+El nombre del archivo (que aparece como título de la pestaña) es **historial-facturas-recibos-[NIT del cliente]-[fecha desde]-[fecha hasta].pdf**.
 
 ![Selector Imprimir en con Color elegido y vista previa a color](../recursos/img/ficha-historial-pdf/02-maqueta-color.png)
 
@@ -110,7 +110,7 @@ Si necesita esa información, pida el permiso de **Recibos de caja** a su admini
 2. Pulse **Consultar** y revise que las facturas sean las que quiere entregar.
 3. Elija **Imprimir en**: **Blanco y negro** (por defecto) o **Color**.
 4. Pulse **Exportar PDF**.
-5. Si el cálculo es rápido, el archivo se descarga de inmediato.
+5. Si el cálculo es rápido, el PDF se abre de inmediato en una pestaña nueva.
 
 Si pasa de un momento, vea la sección siguiente.
 
@@ -134,7 +134,7 @@ Qué puede hacer:
 
 ![Sigue en proceso: puede salir de la pestaña](../recursos/img/ficha-historial-pdf/05-sigue-en-proceso.png)
 
-> 💡 Si pulsa **Exportar PDF** otra vez poco después, con el mismo rango, filtros y color, el documento ya preparado se descarga de inmediato.
+> 💡 Si pulsa **Exportar PDF** otra vez poco después, con el mismo rango, filtros y color, el documento ya preparado se abre de inmediato.
 
 ---
 
@@ -176,7 +176,7 @@ Qué hacer:
 
 ## 🔄 Cambios de otros usuarios (en vivo)
 
-El PDF muestra los datos **en el momento en que se arma**. Si otro usuario registra un recibo o anula una factura después, el PDF ya descargado no cambia: vuelva a pulsar **Consultar** y **Exportar PDF** para obtener la versión actual.
+El PDF muestra los datos **en el momento en que se arma**. Si otro usuario registra un recibo o anula una factura después, el PDF ya abierto no cambia: vuelva a pulsar **Consultar** y **Exportar PDF** para obtener la versión actual.
 
 ---
 
@@ -203,8 +203,8 @@ El recibo no tiene un medio de pago registrado. No es un error: el sistema no lo
 **¿Por qué no me aparece el botón Exportar PDF?**
 Porque no tiene permiso para consultar las facturas de venta. Pídalo a su administrador.
 
-**¿Dónde queda el PDF después de descargarlo?**
-En la carpeta de descargas de su navegador. El sistema no lo guarda.
+**¿Dónde queda el PDF después de verlo?**
+En la pestaña que se abrió. Puede guardarlo desde el visor del navegador; si lo descargó, queda en la carpeta de descargas de su navegador. El sistema no lo guarda.
 
 ---
 

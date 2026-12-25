@@ -120,7 +120,7 @@ Al entrar, la pantalla muestra solo los filtros y el mensaje **Elige la vista y 
 | Filtros de selección | **Clientes**, **Sucursales**, **Vendedores**, **Bodegas**, **Tipos de movimiento**, **Referencias** y **Centros de costo**. Vacío significa todos. |
 | **Atributo principal** y **Atributo secundario** | Solo aparecen en las vistas por línea (vea [Filtros](#filtros)). |
 | **Consultar** | Calcula el informe con los filtros elegidos. |
-| **Exportar Excel** y **Exportar PDF** | Descargan el informe de la vista activa (vea [Exportar](#exportar)). |
+| **Exportar Excel** y **Exportar PDF** | Excel descarga el informe de la vista activa; PDF lo abre en una pestaña nueva (vea [Exportar](#exportar)). |
 | **Nivel de exportación** | **Resumido** (por defecto) o **Completo**. |
 | **Totales del filtro completo** | Documentos, líneas y cantidad (en vistas por línea), subtotal, IVA y total. |
 | **Resumen jerárquico** | El árbol de grupos de la vista. Cada grupo se abre con su botón. |
@@ -279,7 +279,7 @@ En Detallado no aparecen retenciones ni seguros, fletes y otros valores.
 <a id="exportar"></a>
 ## 📤 Exportar
 
-Los botones **Exportar Excel** y **Exportar PDF** descargan el informe de la vista activa, con los mismos filtros, el mismo orden y los mismos totales que ve en pantalla.
+Los botones **Exportar Excel** y **Exportar PDF** muestran el informe de la vista activa; el Excel se descarga y el PDF se abre en una pestaña nueva, con los mismos filtros, el mismo orden y los mismos totales que ve en pantalla.
 
 1. Elija el **Nivel de exportación**:
    - **Resumido** (por defecto).

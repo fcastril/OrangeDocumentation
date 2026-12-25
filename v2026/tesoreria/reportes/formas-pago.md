@@ -66,7 +66,7 @@ El reporte se autoriza por su propia opción. Cada acción depende de los permis
 |----------|----------------|
 | **?** (junto al título) | Abre esta ayuda en un panel lateral, sin salir de la pantalla. |
 | **Detallado / Resumido** | Cambia la vista. El reporte se vuelve a leer con los filtros que ya tiene. |
-| **Exportar Excel** y **Exportar PDF** | Descargan el resultado con los mismos filtros. Ver [Exportar a Excel y a PDF](#-exportar-a-excel-y-a-pdf). |
+| **Exportar Excel** y **Exportar PDF** | Excel descarga el resultado y PDF lo abre en una pestaña nueva, con los mismos filtros. Ver [Exportar a Excel y a PDF](#-exportar-a-excel-y-a-pdf). |
 | **Filtros** | Fechas, tipos de movimiento, terceros, formas de pago y bancos. Ver [Filtros](#-filtros). |
 | **Mostrar saldo inicial** | Agrega el saldo de cada forma de pago al inicio del rango. Ver [Saldo inicial](#-saldo-inicial). |
 | **Consultar** | Ejecuta el reporte. Cambiar un filtro no lo ejecuta hasta que pulse **Consultar**. |
@@ -186,7 +186,7 @@ Si ninguna línea coincide, verá *Sin resultados para la búsqueda* y el texto 
 
 Los botones **Exportar Excel** y **Exportar PDF** necesitan el permiso **Exportar** de este reporte. Están deshabilitados mientras no hay un resultado cargado.
 
-- El archivo sale con los **mismos filtros**, la misma vista y la misma búsqueda que tiene en pantalla.
+- El Excel se descarga y el PDF se abre en una pestaña nueva, con los **mismos filtros**, la misma vista y la misma búsqueda que tiene en pantalla.
 - Las cifras del archivo son las mismas de la pantalla.
 - **Excel**: hasta **50.000** filas.
 - **PDF**: hasta **4.000** filas, en hoja carta horizontal, con el nombre de la compañía, el NIT, los filtros usados, el usuario y la fecha y hora de generación.

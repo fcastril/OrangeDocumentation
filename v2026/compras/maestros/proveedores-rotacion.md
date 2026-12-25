@@ -75,7 +75,7 @@ Al elegir **Rotación**, verá, de arriba hacia abajo:
 | **Consulta de rotación** | Las **fechas** del periodo, la **vista** (A o B) y el botón **Consultar** (o **Actualizar**, después de la primera consulta). |
 | **Tarjetas** | Tres cifras del proveedor: **Rotación ponderada**, **Días de inventario (DIO)** y **Cobertura**. |
 | **Línea de frescura** | El periodo, los días, la vista y la hora en que se calculó. |
-| **Exportar** | Menú para descargar la rotación en Excel o en PDF. |
+| **Exportar** | Menú para descargar la rotación en Excel o abrirla en PDF, en una pestaña nueva. |
 | **Valor del inventario por clase** | El valor del inventario en cada clase, en gráfico o en tabla. |
 | **Clases de rotación** | Qué significa cada clase y con qué regla se asigna. |
 | **¿Qué cuenta como consumo?** | Una explicación plegable (haga clic para abrirla). |
@@ -288,7 +288,7 @@ El botón **Exportar** solo se habilita cuando hay un resultado vigente. El arch
 
 Mientras se prepara el archivo la pantalla dice *Preparando el archivo…*. Al terminar aparece *{archivo} descargado.* y el archivo queda en la carpeta de descargas de su equipo.
 
-**Sobre el PDF para el proveedor:** el sistema **no lo envía**. Usted lo descarga y se lo envía al proveedor por su correo u otro medio, por fuera del sistema.
+**Sobre el PDF para el proveedor:** el sistema **no lo envía**. Usted lo abre en una pestaña nueva, lo guarda y se lo envía al proveedor por su correo u otro medio, por fuera del sistema.
 
 Si el resultado es demasiado grande para exportar, vea la sección 1️⃣2️⃣. Si la descarga falla, la pantalla dice *No se pudo exportar. No se descargó ningún archivo.* Inténtelo de nuevo.
 
@@ -359,7 +359,7 @@ Con las mismas referencias y las mismas fechas, las cifras deben ser las mismas.
 Es mejor comparar periodos de la misma duración. La rotación es la del periodo que eligió y no se anualiza.
 
 **¿El sistema envía el PDF para el proveedor?**
-No. Usted lo descarga y se lo envía por su correo u otro medio, por fuera del sistema.
+No. Usted lo abre en una pestaña nueva, lo guarda y se lo envía por su correo u otro medio, por fuera del sistema.
 
 **¿Dónde veo cuándo conviene pedir?**
 En el modo **Reposición** de esta misma pestaña: un semáforo por referencia y un pedido sugerido. Se explica en [Reposición del proveedor](proveedores-reposicion.md). Este manual solo describe el modo Rotación.
