@@ -52,7 +52,7 @@ El listado, los filtros (**Desde**, **Hasta**, **Tipo de movimiento**, **Bodega*
 | Actualizar | Agregar, cambiar y quitar líneas, cambiar el encabezado y **Cerrar transacción** |
 | Anular | **Anular** |
 | Eliminar | **Eliminar** |
-| Imprimir | **Imprimir** y **Descargar PDF** |
+| Imprimir | **Imprimir** y **Ver PDF** |
 | Exportar | **Exportar a Excel** |
 | Editar documentos cerrados (permiso especial del usuario) | **Editar cerrado** |
 
@@ -137,11 +137,11 @@ La pestaña **Adjuntos** guarda los soportes del traslado (actas, remisiones, fo
 
 ---
 
-## 🖨️ Imprimir y descargar PDF
+## 🖨️ Imprimir y ver PDF
 
 ![Formato impreso del traslado](../recursos/img/traslados/06-imprimir.png)
 
-**Imprimir** (en el listado o en el documento) abre el formato en tamaño carta. El formato de traslados agrega la columna **B. destino** junto a la bodega de origen. Puede elegir **Carta** o **A4**, **Color** o **Blanco y negro**, imprimir en la impresora o guardar en PDF con **Descargar PDF** (por ejemplo `TR-9.pdf`). La primera impresión dice **Original** y las siguientes **Copia**. Más información en [Imprimir](entradas-salidas.md#-imprimir).
+**Imprimir** (en el listado o en el documento) abre el formato en tamaño carta. El formato de traslados agrega la columna **B. destino** junto a la bodega de origen. Puede elegir **Carta** o **A4**, **Color** o **Blanco y negro**, imprimir en la impresora o pulsar **Ver PDF** (por ejemplo `TR-9.pdf`): el PDF se abre en una pestaña nueva del navegador, donde puede imprimirlo o guardarlo. Si el navegador bloquea la pestaña nueva, la pantalla avisa y ofrece descargar el archivo; para evitarlo, permita las ventanas emergentes para OrangeERP. La primera impresión dice **Original** y las siguientes **Copia**. Más información en [Imprimir](entradas-salidas.md#-imprimir).
 
 ---
 

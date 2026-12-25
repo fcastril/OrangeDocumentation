@@ -137,7 +137,7 @@ Desde la ficha puede usar **Editar**, **Anular**, **Imprimir**, **Ver la orden**
 **Imprimir** abre una **vista previa** del comprobante dentro de la pantalla. Desde ella:
 
 - **Imprimir** envía el comprobante a su impresora.
-- **Guardar PDF** descarga el comprobante como archivo PDF.
+- **Ver PDF** abre el comprobante en una pestaña nueva del navegador, desde donde puede imprimirlo o guardarlo.
 - **Cerrar** vuelve a la pantalla.
 
 Un movimiento anulado no se imprime: verá «El traslado está anulado y no se imprime.».

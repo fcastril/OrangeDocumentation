@@ -85,7 +85,7 @@ El **PDF no se guarda**: se vuelve a generar cuando hace falta, con el mismo cor
 
 Los cambios de **Para** y **CC** tienen que ser direcciones válidas y no repetidas. Si escribe más de 5 en CC, aparece **Máximo 5 direcciones en CC.**. Si el asunto queda vacío, aparece **Escribe el asunto.**
 
-Puede **Descargar PDF** sin enviar nada. Descargar requiere el permiso **Imprimir**.
+Puede **Ver PDF** sin enviar nada. El PDF se abre en una pestaña nueva del navegador; desde ahí puede imprimirlo o guardarlo. Ver el PDF requiere el permiso **Imprimir**.
 
 ### Antes de enviar
 

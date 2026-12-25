@@ -21,7 +21,7 @@ Lo que ve depende de sus permisos:
 
 - **Consultar**: puede usar los filtros, consultar y ver el resultado.
 - **Exportar**: puede descargar el resultado en **Exportar Excel**.
-- **Imprimir**: puede descargar el resultado en **Exportar PDF**.
+- **Imprimir**: puede abrir el resultado en **Exportar PDF**, en una pestaña nueva.
 
 Sin **Exportar** o sin **Imprimir**, el botón correspondiente no está disponible. Sus filtros y la consulta siguen funcionando.
 
@@ -117,6 +117,7 @@ Puede descargar el resultado con los filtros que tiene puestos al pulsar el bot�
 ### Exportar PDF
 
 - Necesita permiso de **Imprimir**.
+- El PDF se abre en una pestaña nueva del navegador, desde donde puede imprimirlo o guardarlo.
 - Genera un PDF horizontal, tamaño carta, con el encabezado de la compañía, los datos de la consulta (desde y hasta), las mismas columnas de la pantalla, la fecha y hora de impresión y el usuario que lo imprimió. No tiene totales.
 - El límite es de **4.000 filas**.
 

@@ -70,7 +70,7 @@ Con un resultado, la pantalla se ve así:
 | **?** (junto al título) | Abre esta ayuda en un panel lateral, sin salir de la pantalla. |
 | **Cómo leer los valores** | **Valores** o **Rangos de edad**. Cambiarlo vuelve a leer el resultado con los mismos filtros. |
 | **Nivel de detalle** | **Resumido** o **Detallado**. Cambiarlo vuelve a leer el resultado con los mismos filtros. |
-| **Exportar Excel** y **Exportar PDF** | Descargan el resultado. Están deshabilitados hasta que haya un resultado. Ver *Exportar a Excel y a PDF*. |
+| **Exportar Excel** y **Exportar PDF** | Excel descarga el resultado; PDF lo abre en una pestaña nueva. Están deshabilitados hasta que haya un resultado. Ver *Exportar a Excel y a PDF*. |
 | **Consultar** | Ejecuta el reporte con los filtros de la pantalla. |
 | **Limpiar filtros** | Devuelve los filtros a su valor inicial. No consulta. |
 | **Franja de totales** | Vendedores, saldo total de todo el filtro y el saldo de los terceros **Sin ciudad/zona**. |
