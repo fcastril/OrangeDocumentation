@@ -19,13 +19,24 @@ Talento Humano reúne los catálogos que usa la compañía para administrar a su
 
 Hoy el menú tiene la opción **Maestros** con estas pantallas. Cada una tiene su manual, al que se llega también con el botón **?** junto al título de la pantalla.
 
+- [Conceptos](conceptos.md): las partidas con las que se arma la nómina (devengados, deducciones, provisiones y prestaciones sociales).
+- [Empleados](empleados.md): la ficha laboral de cada empleado, con sus pagos, su retención, sus colillas y sus certificados laborales.
 - [Tipos de permiso](tipos-permiso.md): las razones por las que un empleado pide un permiso, con su código y su nombre.
 - [Retención en la fuente](retencion-fuente.md): la tabla de rangos en UVT para calcular la retención en la fuente de nómina.
 - [Cargos](cargos.md): los cargos de la compañía, con los documentos que se entregan a quien ocupa cada cargo.
 - [Contratos](contratos.md): los tipos de contrato de los empleados, con su código para la nómina electrónica y su archivo.
 - [Turnos](turnos.md): los turnos de trabajo con su horario semanal y sus conceptos, y la pestaña **Horas de trabajo**.
 
-Las pantallas de Talento Humano no exportan ni importan archivos de Excel. Cada registro se crea y se cambia desde su propia pantalla.
+## Movimientos
+
+El menú tiene también el grupo **Movimientos**, con las novedades y los conceptos que la prenómina toma en cada período:
+
+- [Novedades](novedades.md): las horas extra, bonificaciones y descuentos de cada período, con sus renglones por empleado y la **Captura rápida** para registrar un concepto a muchos empleados o importarlo desde Excel.
+- [Conceptos permanentes](conceptos-permanentes.md): los descuentos y devengos que se repiten en cada período para un empleado.
+- [Prenómina](prenomina.md): la revisión de la nómina de un período antes de pagarla. Ver también [Reversar la acumulación](prenomina.md#reversar-la-acumulacion).
+- [Reporte de nómina](reporte-nomina.md): la consulta de lo liquidado, con exportación a Excel y PDF.
+- [Colillas de pago](colillas.md): la consulta, descarga y envío por correo de las colillas.
+- [Prestaciones sociales](prestaciones.md): la simulación de las prestaciones sociales.
 
 ## Qué verá hoy
 
@@ -40,7 +51,6 @@ Su usuario no tiene permiso de consulta sobre el módulo. Pida a su administrado
 
 **¿Por qué solo veo algunas opciones de Maestros?**
 Cada opción aparece solo si su perfil tiene permiso de **Consultar** sobre ella. Las demás opciones de Talento Humano se habilitan en etapas posteriores.
-Manuales de las pantallas de Talento Humano en la nueva versión.
 
 ## Documentación
 
