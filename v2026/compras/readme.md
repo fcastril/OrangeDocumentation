@@ -8,6 +8,7 @@ Manuales de las pantallas de Compras en la nueva versión.
 
 ## Dashboard
 
+- [Resumen del módulo](dashboard.md): pantalla de inicio de Compras cuando el perfil no tiene el dashboard gerencial; hoy muestra el título, la descripción y el aviso «Sin datos para mostrar», y sirve de punto de partida al submenú.
 - [Dashboard gerencial de Compras](dashboard-gerencial.md): órdenes de compra abiertas, saldo, vencidas y en tránsito; compras, devoluciones y neto del periodo frente al anterior; rankings de proveedores, referencias y tipos de movimiento, con drill-down y exportación a Excel.
 
 ## Informes
