@@ -16,7 +16,7 @@
 
 Los **clientes** son los terceros a quienes la compañía les vende. Cada cliente tiene su ficha con los datos de identificación, la información tributaria, las condiciones comerciales (descuento, plazo, tipo de cliente, impuestos, cupo de crédito y días de mora), sus **sucursales**, sus contactos, un logo y los archivos adjuntos.
 
-En esta pantalla puede **consultar, crear, editar y eliminar** clientes, y **exportar** el listado a Excel. Trabaje siempre con la compañía que aparece en el título de la pestaña.
+En esta pantalla puede **consultar, crear, editar y eliminar** clientes, y **exportar** el listado a Excel con sus datos de contacto y ubicación (ver *Exportar a Excel*). Trabaje siempre con la compañía que aparece en el título de la pestaña.
 
 > 📘 La búsqueda, el orden, la paginación y la ayuda funcionan igual en todas las tablas: ver [Manejo general de la información](../../Generales/manejo-general-informacion.md).
 
@@ -43,7 +43,7 @@ Para ver la pantalla necesita el permiso **Consultar** sobre la opción Clientes
 | **En vivo** | La pantalla está conectada: los cambios de otros usuarios aparecen solos. Ver *Cambios de otros usuarios* más abajo. |
 | **Nuevo cliente** | Abre la ficha vacía para crear un cliente. |
 | **Buscar por documento o nombre** | Muestra solo los clientes que coinciden con lo que escribe. Para quitar el texto, use la **✕**. |
-| **Exportar a Excel** | Descarga los clientes que cumplen la búsqueda y el orden actuales. Ver *Exportar a Excel* más abajo. |
+| **Exportar a Excel** | Descarga los clientes que cumplen la búsqueda y el orden actuales, con sus datos de contacto y ubicación. Ver *Exportar a Excel* más abajo. |
 | **Lápiz** / **Papelera** | Editar o eliminar el cliente de esa fila. Están en la **primera columna**. Si no tiene permiso para actualizar, el lápiz dice **Ver** y abre la ficha en solo lectura. |
 | **Encabezados** | Un clic ordena de forma ascendente, el segundo descendente y el tercero quita el orden. Por defecto aparece primero el último cliente registrado. |
 | **Filas por página** y paginación | Cambian cuántos clientes ve por página (10, 20, 50 o 100) y la página. La búsqueda y el orden se aplican sobre todos los clientes de la compañía, no solo sobre la página visible. |
@@ -60,7 +60,7 @@ Las columnas del listado son: **Nro. documento**, **Nombre completo**, **Nombre 
 | Crear | **Nuevo cliente** y convertir en cliente a un tercero que ya existe en la compañía. |
 | Actualizar | **Editar**, **Guardar** en la ficha, agregar y editar sucursales, contactos, el logo y los adjuntos. |
 | Eliminar | **Papelera**, **Eliminar** en la ficha y quitar una sucursal. |
-| Exportar | **Exportar a Excel**. |
+| Exportar | **Exportar a Excel**. El archivo incluye datos personales (ver *Exportar a Excel*). |
 
 Si solo tiene **Consultar**, la ficha aparece con el aviso *"Solo tienes permiso de consulta: la ficha no se puede modificar."* Si no tiene **Consultar**, la pantalla muestra *"No tienes acceso a clientes"* y no aparece en el menú.
 
@@ -276,6 +276,24 @@ Haga clic en **Exportar a Excel**. Se descarga el archivo con los clientes que c
 
 Para exportar necesita el permiso **Exportar** sobre la opción Clientes. Si no lo tiene, el botón no aparece.
 
+### Columnas del archivo
+
+El archivo es una tabla plana: la primera fila tiene los encabezados y no lleva bloque con datos de la empresa. Las columnas salen en este orden:
+
+| Columnas | Qué contienen |
+|----------|---------------|
+| **Tipo documento**, **Documento**, **Nombre completo**, **Nombre comercial**, **Activo**, **Cliente**, **Vendedor** y **Fecha modificación UTC** | Las mismas columnas que ya traía el archivo. |
+| **Teléfono**, **Celular**, **Correo electrónico** y **Dirección** | Los datos de contacto del tercero, tal como están en su ficha. |
+| **País**, **Departamento** y **Ciudad** | La ubicación en la forma **código – nombre**. Se toma de la compañía del cliente. Si el cliente no tiene ciudad, la celda queda vacía. |
+| **Género** | El género del tercero, si está registrado. |
+| **Naturaleza**, **Régimen** y **Tipo de cliente** | Cada uno en la forma **código – nombre**. |
+| **Fecha de creación** | La fecha en que se creó el cliente, en fecha de Bogotá. |
+| **Observaciones** | El texto de observaciones de la pestaña Tercero. |
+
+> ℹ️ Este cambio aplica solo al Excel de **Clientes**. El Excel de **Vendedores** sigue con sus columnas de siempre.
+
+> 🔒 **El archivo contiene datos personales** (teléfono, celular, correo y dirección). Descárguelo solo si lo necesita, guárdelo en un lugar seguro y compártalo únicamente con quien debe usarlo. El sistema no lo envía por correo ni lo guarda. Cada descarga queda en la bitácora con su usuario, la compañía, los filtros y el número de filas; la bitácora **no** guarda los datos.
+
 ---
 
 ## 🔄 Cambios de otros usuarios (en vivo)
@@ -329,6 +347,15 @@ La conexión en vivo no está disponible en este momento (por ejemplo, por la re
 
 **¿Por qué no aparece el botón Eliminar?**
 Necesita el permiso **Eliminar** sobre la opción Clientes. Pida ese permiso a su administrador.
+
+**¿Qué datos personales trae el Excel de clientes?**
+Además de las columnas de siempre, trae teléfono, celular, correo electrónico, dirección, observaciones y el género y la ubicación del cliente. Trátelo como información confidencial (ver el aviso de *Exportar a Excel*).
+
+**¿Por qué la ciudad, el departamento o el país salen vacíos en el Excel?**
+Porque el cliente no tiene esa ubicación registrada en la pestaña **Tercero** de su ficha. Complétela y vuelva a exportar.
+
+**¿Por qué el Excel no muestra el nombre de la empresa en la primera fila?**
+El archivo es una tabla plana para filtrar o hacer tablas dinámicas. El nombre del archivo y la bitácora identifican la compañía y la fecha de la descarga.
 
 ---
 

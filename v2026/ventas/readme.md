@@ -21,6 +21,8 @@ Manuales de las pantallas de Ventas en la nueva versión.
 ## Consultas
 
 - [Ventas por cliente / detallado](consultas/ventas-por-cliente.md): ventas y devoluciones por cliente, tipo de movimiento o referencia, y el detalle con referencias, con exportación a Excel y PDF.
+- [Reporte de Remisiones](consultas/remisiones.md): remisiones por tipo de movimiento y por cliente, con exportación a Excel y PDF.
+- [Reporte de Pedidos](consultas/pedidos.md): pedidos con lo despachado y el saldo, en tres vistas (General, Cliente y Referencia), con exportación a Excel y PDF.
 
 ## Maestros
 
