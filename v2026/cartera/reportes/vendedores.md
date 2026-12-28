@@ -139,7 +139,7 @@ El detallado se pagina por documentos. Elija **10, 25, 50 o 100** filas por pág
 
 ![Grupo Sin ciudad/zona](../recursos/img/reportes/v-03-sin-ciudad-zona.png)
 
-> ℹ️ El **Nombre comercial** y la **Dirección** no se ven en pantalla porque ocupan mucho espacio. Están en el Excel y en el PDF completo.
+> ℹ️ El **Nombre comercial** y la **Dirección** no se ven en pantalla porque ocupan mucho espacio. Están en el Excel; el PDF no los incluye.
 
 ---
 

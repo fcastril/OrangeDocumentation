@@ -142,7 +142,7 @@ El detallado se pagina por documentos. Elija **10, 25, 50 o 100** filas por pág
 
 ![Terceros sin ciudad](../recursos/img/reportes/t-05-fila-sin-ciudad.png)
 
-> ℹ️ El **Nombre comercial** y la **Dirección** no se ven en pantalla porque ocupan mucho espacio. Están en el Excel y en el PDF completo.
+> ℹ️ El **Nombre comercial** y la **Dirección** no se ven en pantalla porque ocupan mucho espacio. Están en el Excel; el PDF no los incluye.
 
 ---
 
