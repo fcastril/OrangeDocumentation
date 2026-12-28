@@ -501,7 +501,7 @@ Haga clic en **Imprimir** (en el listado o en el documento). Se abre la vista de
 
 ![Formato FRT-INV-001](../recursos/img/movimientos/17-imprimir.png)
 
-El formato por defecto **FRT-INV-001** incluye, en este orden: datos de la compañía; tipo, número, doc. referencia y fecha; datos del tercero; líneas (referencia, atributos, lote, bodega, centro de costos, cantidad, valor unitario y subtotal); total de cantidad, total de valor y el valor en letras; el detalle contable con sus sumas; observaciones; firma de recibido; y el pie con quién lo elaboró, **Original** o **Copia**, y la fecha y hora de impresión.
+El formato por defecto **FRT-INV-001** incluye, en este orden: datos de la compañía; tipo, número, doc. referencia y fecha; datos del tercero; líneas (referencia, atributos, lote, bodega, centro de costos, cantidad, valor unitario y subtotal); total de cantidad, total de valor y el valor en letras; el detalle contable con sus sumas; observaciones; y el pie con quién lo elaboró, **Original** o **Copia**, y la fecha y hora de impresión.
 
 - La **primera** impresión dice **Original**; las siguientes, **Copia**. Cada impresión queda registrada (*"Impresión n.º N registrada"*) y el encabezado del documento muestra cuántas veces se ha impreso.
 - **Papel y color:** en la barra superior elija **Carta** o **A4** y, en la hoja, **Color** o **Blanco y negro**.
