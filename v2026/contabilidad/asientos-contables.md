@@ -40,6 +40,7 @@ Para importar asientos desde Excel, use la importación de asientos (opción 239
 | **Consultar** | Ver el listado, buscar y ver el detalle de los asientos y sus adjuntos. |
 | **Crear** | Crear asientos y cerrarlos. |
 | **Actualizar** | Editar asientos abiertos, agregar y quitar adjuntos, y cerrar. |
+| **Anular** | Botón **Anular** de la fila y de la ficha. |
 | **Eliminar** | Botón **Eliminar** de la fila y de la ficha. |
 | **Imprimir** | Botón **Imprimir** del listado y de la ficha. |
 | **Editar documentos cerrados** (permiso aparte) | Editar un asiento cerrado que cuadre al terminar. |
@@ -72,9 +73,10 @@ Si escribe **descuadrados**, la lista muestra solo los asientos abiertos cuyos d
 - **Ver detalle**: siempre disponible.
 - **Imprimir**: con permiso de **Imprimir**. No aparece en los asientos anulados.
 - **Editar**: con permiso de **Actualizar** y el período de la fecha abierto. En un asiento cerrado, además se necesita el permiso de editar documentos cerrados.
+- **Anular**: en asientos abiertos o cerrados, con permiso de **Anular** y en período abierto (ver [Anular](#anular)).
 - **Eliminar**: solo en asientos abiertos, con permiso de **Eliminar**, en período abierto y que no sean de cierre anual (ver [Eliminar](#eliminar)).
 
-Un asiento **Anulada** solo se puede consultar. Esta versión no permite anular asientos.
+Un asiento **Anulada** solo se puede consultar.
 
 ## Ver el detalle
 
@@ -238,6 +240,25 @@ Para cerrar, el asiento debe cumplir:
 
 Después de cerrar, el asiento queda **Cerrada** y puede **Imprimir**.
 
+## Anular
+
+Anular saca un asiento de los saldos y conserva su consecutivo y su rastro. **No se puede deshacer** y no crea un asiento de reverso.
+
+1. Pulse **Anular** en la fila del listado o dentro del asiento.
+2. Escriba el **motivo** (obligatorio, hasta 200 caracteres).
+3. Confirme con **Anular**.
+
+El asiento queda **Anulada**, con el motivo, el usuario y la fecha. Si estaba abierto, queda además cerrado.
+
+No se puede anular un asiento:
+
+- Que ya esté anulado.
+- Con fecha en un período cerrado.
+- Con recibos, egresos u otros documentos aplicados: anule primero esos documentos en su pantalla.
+- De un tipo de cierre anual o de inventarios.
+
+Solo se anulan aquí los asientos creados en **Asientos contables**. Los movimientos de Ventas, Compras, Tesorería y otros módulos se anulan en la pantalla donde se generaron.
+
 ## Eliminar
 
 Eliminar borra el encabezado, las líneas y los adjuntos del asiento. **No se puede recuperar.**
@@ -314,7 +335,10 @@ El consecutivo se asigna al guardar. Si otro usuario tomó el mismo número al m
 Revise que sea PDF, imagen, Word o Excel, que el contenido corresponda a su extensión, que tenga descripción y que la suma de los adjuntos no supere 10 MB. El asiento debe estar guardado y poder editarse.
 
 **¿Cómo cambio un asiento anulado?**
-No se puede. Esta versión no permite anular asientos ni hacer reversos.
+No se puede. Un asiento anulado solo se consulta; si hace falta, cree uno nuevo.
+
+**¿Elimino o anulo?**
+Elimine un asiento abierto que no quiere conservar. Anule cuando el asiento ya está cerrado o necesita dejar rastro.
 
 **¿Por qué veo movimientos de Ventas o Tesorería en el listado?**
 Son movimientos contables de otros módulos, en solo lectura. Para cambiarlos, use el módulo donde se generaron.
