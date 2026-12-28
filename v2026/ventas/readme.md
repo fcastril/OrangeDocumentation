@@ -6,6 +6,10 @@
 
 Manuales de las pantallas de Ventas en la nueva versión.
 
+## Dashboard
+
+- [Dashboard gerencial](dashboard-gerencial.md): indicadores de ventas netas, evolución por día, semana o mes con su comparación, rankings con selección por clic y exportación a Excel.
+
 ## Movimientos
 
 - [Pedidos](movimientos/pedidos.md): pedidos de venta al cliente, con su captura por línea y por matriz de tallas y colores, cierre, anulación, despacho, impresión y lo que comprometen de inventario.
