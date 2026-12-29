@@ -96,10 +96,18 @@ Marque los días que cuentan como **hábiles**: **Lun**, **Mar**, **Mié**, **Ju
 
 Los festivos son días que **no** cuentan como hábiles, aunque caigan en un día hábil.
 
-1. Elija la **Fecha** del festivo y escriba una **Descripción**.
+La lista de festivos es **la misma** que usa Administrativos › Maestros › Festivos. Un festivo creado en una de las dos pantallas aparece en la otra. Cada festivo guarda solo la **fecha**: esta pantalla ya no pide ni muestra descripción.
+
+1. Elija la **Fecha** del festivo.
 2. Haga clic en **Agregar festivo**.
 
-La lista muestra la fecha y la descripción de cada festivo. Para quitar uno, haga clic en **Quitar** y confirme. Antes de quitar un festivo, la pantalla le pide confirmar y le indica que ese día volverá a contar como día hábil si cae en un día hábil.
+La lista muestra la fecha y el día de la semana de cada festivo. Para quitar uno, haga clic en **Quitar** y confirme. Quitar un festivo requiere el permiso **Actualizar** de esta opción. Antes de quitarlo, la pantalla le pide confirmar y le indica que ese día volverá a contar como día hábil si cae en un día hábil.
+
+![Lista de festivos de producción](../recursos/img/festivos/01-lista.png)
+
+**Períodos liquidados.** Si la fecha cae en un período de nómina ya liquidado, no se puede agregar ni quitar el festivo. La pantalla explica la regla y el festivo de ese período aparece sin la opción de quitar. Las nóminas extra no bloquean.
+
+![Festivos con período liquidado](../recursos/img/festivos/02-periodo-liquidado.png)
 
 Si no hay festivos registrados, verá: «No hay festivos registrados.». Una fecha ya registrada no se puede repetir: verá «Esa fecha ya está registrada como festivo.».
 
@@ -159,6 +167,7 @@ Del mismo modo, si ve que los parámetros de entrega o los festivos «aún no es
 | «Escribe un número entero entre 1 y 1440.» | Corrija los minutos productivos por día. |
 | «Esa fecha ya está registrada como festivo.» | La fecha ya existe en la lista. |
 | «El festivo ya no existe; recargue la lista.» | Recargue la pantalla. |
+| «La fecha está en un período de nómina ya liquidado: no se pueden agregar ni quitar festivos de ese período.» | El período ya está liquidado; no se puede cambiar esa fecha. Consulte con quien administra la nómina. |
 | «La operación ya no existe; recargue la lista.» | Recargue la pantalla. |
 | «Revisa los datos: alguno no es válido.» | Revise los campos marcados y guarde otra vez. |
 | «No hay conexión con el servidor. Revisa tu red e inténtalo de nuevo.» | Revise su conexión y vuelva a intentar. |
