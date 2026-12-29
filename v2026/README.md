@@ -15,9 +15,11 @@ Manuales de las pantallas de la nueva versión de **OrangeERP (V2026)**. Son los
 - [Pantalla de Inicio y menú](Generales/pantalla-inicio.md)
 - [Manejo general de la información (tablas, exportar, ayuda)](Generales/manejo-general-informacion.md)
 - [Notificaciones (campana, mensajes y procesos)](Generales/notificaciones.md)
+- [Cambiar contraseña (voluntario, obligatorio y cada 90 días)](Generales/cambiar-contrasena.md)
 
 ## Módulos
 
+- [Administrativos](administrativos/readme.md)
 - [Cartera](cartera/readme.md)
 - [Compras](compras/readme.md)
 - [Configuración](configuracion/readme.md)
