@@ -225,7 +225,7 @@ Cada fila tiene cuatro columnas: **Concepto**, **Cuenta contable**, **Naturaleza
 3. Si la cuenta exige centro de costos, la fila muestra **La cuenta lo exige.** y debe elegir un **Centro de costos**. Si la cuenta no lo exige, el centro es opcional.
 4. Si quita la cuenta, la naturaleza se vacía. El centro de costos se conserva.
 
-Un concepto sin cuenta queda **sin contabilizar**. No se le exige naturaleza ni centro.
+Un concepto sin cuenta queda **sin contabilizar** (en su campo aparece **Sin cuenta**). No se le exige naturaleza ni centro.
 
 > **Tipos creados antes.** Si un tipo ya existente tiene un concepto cuya cuenta exige centro de costos, el sistema no lo deja guardar hasta que complete el centro. Esto aplica aunque usted no haya tocado ese concepto. Si no puede guardar, revise el mensaje **Concepto: la cuenta exige centro de costos** y complete el campo.
 
