@@ -142,7 +142,7 @@ El sistema también valida estas reglas al guardar. Si una línea no cumple, la 
 
 ### Guardar un asiento descuadrado
 
-Puede **guardar** un asiento aunque sus débitos y créditos no sean iguales: queda **abierto** y puede terminarlo después. Lo que no se puede es **cerrarlo** descuadrado (ver [Cerrar](#cerrar)).
+Puede **guardar** un asiento aunque sus débitos y créditos no sean iguales: queda **abierto** y puede terminarlo después. Lo que no se puede es **cerrarlo** descuadrado (ver [Cerrar](#cerrar)), salvo que su tipo permita documentos descuadrados (ver [Documentos descuadrados permitidos por el tipo](#documentos-descuadrados-permitidos-por-el-tipo)).
 
 ## Asientos con cartera
 
@@ -237,6 +237,44 @@ Para cerrar, el asiento debe cumplir:
 - Estar en un período abierto.
 
 Después de cerrar, el asiento queda **Cerrada** y puede **Imprimir**.
+
+## Documentos descuadrados permitidos por el tipo
+
+Algunos tipos de movimiento de esta opción permiten cerrar un asiento **con diferencia** entre débitos y créditos. Un tipo lo permite solo si su administrador marcó **Permite documentos descuadrados** en [Tipos de movimiento](../configuracion/seguridad/tipos-movimiento.md#documentos-descuadrados). Si el tipo no lo permite, el asiento descuadrado no se cierra, como siempre.
+
+Si el tipo lo permite, la pantalla no bloquea el cierre: pide confirmación con la diferencia.
+
+### Cerrar con diferencia
+
+1. Pulse **Cerrar Transacción**.
+2. Se abre el diálogo **Cerrar con diferencia**. Muestra el aviso, el **Total Débitos**, el **Total Créditos** y el **Total Diferencia**.
+3. Pulse **Cerrar con diferencia** para confirmar, o **No** para volver al asiento sin cerrarlo.
+
+![Cerrar con diferencia](recursos/img/asientos-contables/09-cerrar-con-diferencia.png)
+
+Al confirmar, el asiento queda cerrado con su diferencia. Si la diferencia cambió antes de confirmar (por ejemplo, porque otra persona modificó el asiento), la pantalla vuelve a pedir la confirmación con el valor nuevo.
+
+### Editar un asiento cerrado con diferencia
+
+Si un asiento cerrado de un tipo que lo permite queda descuadrado, al pulsar **Guardar** aparece el diálogo **Guardar con diferencia**, con el mismo contenido. Confirme con **Guardar con diferencia**. Sigue haciendo falta el permiso para editar documentos cerrados.
+
+![Guardar un asiento cerrado con diferencia](recursos/img/asientos-contables/10-editar-cerrado-con-diferencia.png)
+
+### Lo que ve después
+
+- El asiento sigue marcado como **Descuadrado**, con su diferencia, y aparece al buscar **descuadrados** en el listado.
+- El balance de prueba y los saldos pueden no cuadrar. Por eso, antes de cerrar un período, revise los documentos permitidos en [Cuadrar descuadres](cuadrar-descuadres.md#permitido-por-el-tipo).
+- En los cierres de período y de año, la pantalla avisa si hay documentos con descuadre, incluidos los permitidos por su tipo. En el cierre de año, el aviso indica cuántos son, cuánto suman la diferencia y que también entran a la utilidad o pérdida del año.
+
+### Si el tipo no lo permite
+
+El asiento descuadrado no se cierra. La pantalla muestra el error de descuadre con la diferencia, igual que antes de esta regla.
+
+![Tipo que no permite documentos descuadrados](recursos/img/asientos-contables/11-tipo-sin-casilla.png)
+
+### Reconstruir contabilidad
+
+El proceso **Reconstruir contabilidad** no reconstruye los asientos manuales de esta opción ni los tipos que permiten documentos descuadrados, porque reconstruir reemplaza sus líneas. Los documentos de nómina sí se siguen reconstruyendo. Ver [Reconstruir contabilidad](reconstruir.md).
 
 ## Eliminar
 
