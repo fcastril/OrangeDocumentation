@@ -79,6 +79,7 @@ Si el rango no tiene documentos, la pantalla lo indica y no crea ningún proceso
 | Las líneas de los documentos que no tenían ninguna (aparecen como **Generado**). | Documentos de **períodos cerrados**: se omiten para todos. |
 | La marca de cuadre de cada documento reconstruido. | Documentos **cerrados** en un período abierto, si su usuario no tiene el permiso de editar documentos cerrados. |
 | | Los descuadres de centavos (use **Cuadrar descuadres**). |
+| | Los asientos manuales de la opción Asientos contables, y los tipos que **permiten documentos descuadrados** (ver [Asientos contables](asientos-contables.md#documentos-descuadrados-permitidos-por-el-tipo)). Su contabilidad no se reemplaza. |
 | | Los saldos guardados. Esta opción no los recalcula. Si cambió documentos de períodos abiertos, consulte con su administrador si debe recalcularlos. |
 
 Un documento **nunca** se queda sin contabilidad por un error: si falla, se deshace solo ese documento y conserva sus líneas anteriores.

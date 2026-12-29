@@ -212,6 +212,7 @@ La confirmación le muestra:
 - Los tipos de saldos que se calcularán.
 - Las opciones que se cerrarán (como el botón solo aparece con todo desmarcado, normalmente dice "Ninguna opción está abierta").
 - Que, después del cierre, **no se podrá registrar ninguna transacción con fecha dentro del período**.
+- Un aviso, si el período tiene asientos descuadrados cuyo [tipo de movimiento](tipos-movimiento.md) lo permite: cuántos son y cuánto suma la diferencia. Es informativo y no impide cerrar.
 
 El cierre **no se espera en pantalla**: puede tardar varios minutos (en el primer cierre de un período grande, hasta cerca de 20 minutos). Mientras tanto verá el formulario en estado **Cerrando período…** y la fila en la lista como **En proceso**. Ver [Cierre y apertura en proceso](#-cierre-y-apertura-en-proceso).
 

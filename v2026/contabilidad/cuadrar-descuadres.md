@@ -119,6 +119,18 @@ Cada fila tiene un enlace para ver el documento:
 
 ---
 
+## Permitido por el tipo
+
+Algunos documentos descuadrados pertenecen a un tipo de movimiento que **permite documentos descuadrados** (ver [Tipos de movimiento](../configuracion/seguridad/tipos-movimiento.md#documentos-descuadrados)). La pantalla los muestra en un bloque aparte, **Permitido por el tipo**, con su documento, fecha, débitos, créditos y diferencia.
+
+![Bloque Permitido por el tipo](recursos/img/cuadrar-descuadres/14-permitidos-por-el-tipo.png)
+
+Estos documentos:
+
+- **No se seleccionan ni se ajustan** desde esta pantalla. El botón **Abrir** lleva al asiento en [Asientos contables](asientos-contables.md), donde se revisan.
+- **No impiden** que el período quede **Listo para cerrar**.
+- Pueden hacer que el balance de prueba no cuadre. Revíselos antes de cerrar el mes.
+
 ## Vista previa
 
 Antes de aplicar, use **Vista previa**. Muestra, por documento, el asiento **antes** y **después** del ajuste: las líneas actuales, las líneas nuevas (marcadas como **AJUSTE CUADRE**) y los totales. La vista previa no escribe nada.

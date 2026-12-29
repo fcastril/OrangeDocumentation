@@ -4,7 +4,7 @@
 
 # IMPORTAR ASIENTOS CONTABLES
 
-> **Estado de esta importación.** Esta opción todavía no está activa en el menú. Mientras no se habilite, no se importa ningún archivo. Cuando se habilite, siga los pasos de este manual. Los asientos que se importan **quedan cerrados** (ver [Asientos importados](#asientos-importados)). Los **documentos adjuntos** todavía no están disponibles en la pantalla de asientos.
+> **Antes de empezar.** Siga los pasos de este manual. Los asientos que se importan **quedan cerrados** (ver [Asientos importados](#asientos-importados)). Los **documentos adjuntos** todavía no están disponibles en la pantalla de asientos.
 
 ## Qué es
 
@@ -14,7 +14,7 @@ Antes de crear nada, la pantalla le muestra una **vista previa** de todo el arch
 
 ## Cómo llegar
 
-- Abra **Contabilidad** en el menú principal y luego la opción **Importar asientos contables**, en el grupo de **Importaciones**.
+- Abra **Contabilidad**, luego **Asientos contables**, y pulse **Importar** en el listado. La importación no aparece como opción del menú.
 - Necesita permiso de **Crear** sobre la importación de asientos. Si no tiene el permiso, la pantalla dice **No tienes permiso para importar asientos contables.** y no muestra la carga del archivo.
 
 La importación tiene tres pasos, que se ven arriba de la pantalla: **Archivo**, **Vista previa** y **Resultado**.
@@ -90,12 +90,41 @@ Los motivos más comunes son:
 - **La cuenta no es de movimiento**: la cuenta es de mayor.
 - **El NIT no existe o está inactivo**: el tercero no existe o está inactivo.
 - **Débitos y Créditos ambos cero**: la línea no tiene valor.
-- **El asiento queda descuadrado**: débitos y créditos del asiento no son iguales.
+- **El asiento queda descuadrado**: débitos y créditos del asiento no son iguales, y su tipo no permite documentos descuadrados. Si el tipo lo permite, no es un error (ver [Asientos descuadrados permitidos](#asientos-descuadrados-permitidos-por-el-tipo)).
 - **Tipo de movimiento no válido**: el tipo no existe, no es de asientos o no está autorizado para su usuario.
 - **El consecutivo solo se acepta si el tipo permite editarlo (0 = automático).**
 - **Tipo con cartera no soportado**: el tipo es de cliente o de proveedor (cartera). La importación todavía no trae la sucursal, el proveedor, el comprador ni el valor cartera. Cree esos asientos a mano en [Asientos contables](asientos-contables.md), sección Asientos con cartera.
 
 Una advertencia no impide aplicar. Por ejemplo, si escribe un tercero o un centro de costos que la cuenta no pide, se ignora y la pantalla lo indica en la vista previa.
+
+### Asientos descuadrados permitidos por el tipo
+
+Si un asiento del archivo está descuadrado y su tipo permite documentos descuadrados (ver [Tipos de movimiento](../configuracion/seguridad/tipos-movimiento.md#documentos-descuadrados)), la vista previa no lo marca como error. En su lugar:
+
+- En la tabla **Asientos detectados en el archivo**, el estado es **Permitido por el tipo**.
+- La tabla muestra la columna **Diferencia**, con débitos menos créditos.
+- Arriba aparece el aviso **N asiento(s) quedan con diferencia. Su tipo lo permite; al aplicar se pide confirmación.**
+
+![Vista previa con asientos permitidos por el tipo](recursos/img/asientos-importar/03-vista-previa-permitidos.png)
+
+Si el archivo tiene asientos descuadrados de tipos que no lo permiten, esos siguen como error y la importación no se puede aplicar.
+
+## Asientos descuadrados: confirmar al aplicar
+
+Cuando la vista previa tiene asientos permitidos con diferencia, al pulsar **Aplicar** aparece el diálogo **Importar con diferencia**:
+
+- El aviso: estos asientos se crearán descuadrados y el balance de prueba puede no cuadrar.
+- **Asientos descuadrados**: cuántos son.
+- **Suma de diferencias**: la suma de las diferencias de esos asientos.
+- La lista de los primeros cinco asientos, y **y N más** si hay más.
+
+Pulse **Aplicar con diferencia** para continuar, o cancele el diálogo: en ese caso no se crea ningún asiento.
+
+![Confirmar la importación con diferencia](recursos/img/asientos-importar/04-confirmar-diferencia.png)
+
+Si hay muchos asientos descuadrados, el diálogo muestra el resumen y no la lista completa.
+
+![Confirmación con muchos asientos](recursos/img/asientos-importar/05-confirmar-muchos.png)
 
 ## Paso 3: aplicar la importación
 
