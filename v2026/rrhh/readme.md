@@ -37,6 +37,18 @@ El menú tiene también el grupo **Movimientos**, con las novedades y los concep
 - [Reporte de nómina](reporte-nomina.md): la consulta de lo liquidado, con exportación a Excel y PDF.
 - [Colillas de pago](colillas.md): la consulta, descarga y envío por correo de las colillas.
 - [Prestaciones sociales](prestaciones.md): la simulación de las prestaciones sociales.
+- [Control de acceso](control-acceso.md): las marcaciones de entrada y salida de los empleados, base del cálculo de horas.
+- [Cálculo de horas](calculo-horas.md): las horas extra y los recargos calculados desde las marcaciones, con las filas que hay que revisar y la exportación a novedades, apagada por defecto.
+
+## Permisos, vacaciones e incapacidades
+
+- [Solicitud de permisos](solicitud-permisos.md): registro de los permisos que piden los empleados, pendientes hasta que se respondan.
+- [Autorización de permisos](autorizacion-permisos.md): bandeja de solicitudes por resolver, con la respuesta **Aprobada** o **Anulada**.
+- [Permisos autorizados](permisos-autorizados.md): consulta de los permisos ya respondidos y reenvío de su correo.
+- [Vacaciones](vacaciones.md): registro del disfrute de vacaciones, con sus novedades de nómina y el cálculo de fechas.
+- [Interrupción de vacaciones](interrupcion-vacaciones.md): marca de las vacaciones que el empleado dejó antes de terminar.
+- [Reporte de vacaciones](reporte-vacaciones.md): empleados con vacaciones pendientes, con exportación a Excel y PDF.
+- [Incapacidades](incapacidades.md): los días de incapacidad de cada empleado; la prenómina los lee directamente, sin crear novedades.
 
 ## Qué verá hoy
 
