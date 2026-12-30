@@ -225,7 +225,7 @@ Si no hay capacidad para calcular, verá la sugerencia por plazo de siempre, sin
 - Usa solo la **operación de destino** de la ruta.
 - Por cada referencia, las operaciones con unidad **días** aportan su plazo fijo por lote: el plazo no se multiplica por la cantidad. Las operaciones con unidad **horas** o **minutos** multiplican el tiempo por la cantidad y lo convierten en días con los **minutos productivos por día** de su compañía (con redondeo hacia arriba).
 - El movimiento toma los días de la referencia que más tarde.
-- La fecha sugerida es la **fecha del movimiento más esos días hábiles**. Los días hábiles y los festivos son los de la [configuración de producción](../configuracion/configuracion-produccion.md) de su compañía.
+- La fecha sugerida es la **fecha del movimiento más esos días hábiles**. Los días hábiles y los días no laborables son los de la [configuración de producción](../configuracion/configuracion-produccion.md) de su compañía.
 - Pulse **Ver cómo se calculó** para ver el detalle por referencia.
 
 La sugerencia es **solo una ayuda**: nunca bloquea el guardado ni cambia lo que usted escribió. Si la fecha sugerida no es posterior a la del movimiento, verá: «La fecha sugerida no es posterior a la del movimiento: no se aplicó. Escribe la fecha de entrega.».

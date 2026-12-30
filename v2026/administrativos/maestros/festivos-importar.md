@@ -1,12 +1,12 @@
-[Regresar a Festivos](festivos.md)
+[Regresar a Días no laborables](festivos.md)
 
 ---
 
-# 📥 Importar festivos desde Excel
+# 📥 Importar días no laborables desde Excel
 
 ![Static Badge](https://img.shields.io/badge/Module-Administrativos-orange)
 ![Static Badge](https://img.shields.io/badge/Submodule-Maestros-blue)
-![Static Badge](https://img.shields.io/badge/Opcion-Festivos-green)
+![Static Badge](https://img.shields.io/badge/Opcion-Dias_no_laborables-green)
 ![Static Badge](https://img.shields.io/badge/Version-V2026-purple)
 
 ![Static Badge](https://img.shields.io/badge/Actualizacion-20261229-yellow)
@@ -15,17 +15,17 @@
 
 ## 📋 Descripción
 
-Crea festivos nuevos a partir de un archivo de Excel. Antes de guardar, el sistema le muestra qué va a crear, qué fechas ya están registradas y qué filas tienen errores. **Nunca elimina festivos.**
+Crea días no laborables nuevos a partir de un archivo de Excel. Antes de guardar, el sistema le muestra qué va a crear, qué fechas ya están registradas y qué filas tienen errores. **Nunca elimina días no laborables.**
 
-La clave de cada fila es la **fecha**. Si la fecha ya existe, la fila aparece como **Sin cambios**: como el festivo solo tiene fecha, no hay nada que actualizar.
+La clave de cada fila es la **fecha**. Si la fecha ya existe, la fila aparece como **Sin cambios**: como el día no laborable solo tiene fecha, no hay nada que actualizar.
 
-> 🔐 Necesita el permiso **Exportar** sobre la opción Festivos (es el mismo permiso de Exportar a Excel).
+> 🔐 Necesita el permiso **Exportar** sobre la opción Días no laborables (es el mismo permiso de Exportar a Excel).
 
 ---
 
 ## 🎯 Acceso
 
-En [Festivos](festivos.md), haga clic en **Importar** (junto a **Exportar a Excel**).
+En [Días no laborables](festivos.md), haga clic en **Importar** (junto a **Exportar a Excel**).
 
 La importación tiene tres pasos: **Plantilla y carga → Revisión → Resultado**.
 
@@ -36,7 +36,7 @@ La importación tiene tres pasos: **Plantilla y carga → Revisión → Resultad
 ![Plantilla y carga](../recursos/img/festivos/10-importar-plantilla.png)
 
 1. Haga clic en **Descargar plantilla**. Se descarga `festivos-plantilla.xlsx` con la columna **Fecha**.
-2. Llene **una fila por festivo** con la fecha.
+2. Llene **una fila por día no laborable** con la fecha.
 3. Guarde el archivo y arrástrelo al recuadro, o haga clic en **Seleccionar archivo**.
 
 | Regla | Detalle |
@@ -86,7 +86,7 @@ Al terminar verá **Importación terminada** con el número de nuevas, sin cambi
 
 ### Si los datos cambiaron antes de aplicar
 
-Si otro usuario cambió los festivos, o un período de nómina se liquidó después de la revisión, la importación **no se aplica**. Verá el aviso **"Los datos cambiaron desde la revisión … No se guardó nada: vuelve a validar."**.
+Si otro usuario cambió los días no laborables, o un período de nómina se liquidó después de la revisión, la importación **no se aplica**. Verá el aviso **"Los datos cambiaron desde la revisión … No se guardó nada: vuelve a validar."**.
 
 ![Conflicto](../recursos/img/festivos/13-importar-conflicto.png)
 
@@ -96,11 +96,11 @@ Haga clic en **Volver a validar** para revisar el archivo con los datos actuales
 
 ## ❓ Preguntas frecuentes
 
-**¿Puedo importar festivos para varios años?**
+**¿Puedo importar días no laborables para varios años?**
 Sí, mientras el archivo no pase de 1.000 filas. Para más, divídalo.
 
-**¿La importación borra festivos que no estén en el archivo?**
+**¿La importación borra días no laborables que no estén en el archivo?**
 No. Solo agrega fechas nuevas.
 
 **¿Y si una fecha ya existe con otro horario?**
-Un festivo es un día completo; la fecha ya registrada aparece como **Sin cambios**.
+Un día no laborable es un día completo; la fecha ya registrada aparece como **Sin cambios**.

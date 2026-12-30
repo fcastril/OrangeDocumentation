@@ -81,7 +81,7 @@ Si el recurso no tiene capacidad registrada, verá **Sin capacidad**, no 0 %.
 
 ### Qué quiere decir «libera el…»
 
-Es la fecha en que el recurso termina el trabajo que ya tiene. Se cuenta con los días hábiles y los festivos del calendario de su compañía. Si no tiene carga, libera **hoy**.
+Es la fecha en que el recurso termina el trabajo que ya tiene. Se cuenta con los días hábiles y los días no laborables del calendario de su compañía. Si no tiene carga, libera **hoy**.
 
 ---
 
