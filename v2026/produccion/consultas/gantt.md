@@ -143,7 +143,7 @@ Debajo de la etiqueta hay 14 casillas. Cada casilla es un día: la primera es **
 | Baja, verde | **Libre** | Casilla baja, de color verde y plana. |
 | Media, naranja con puntos | **Casi lleno** | Casilla de altura media, naranja y con puntos. |
 | Alta, roja con rayas | **Lleno** | Casilla alta, roja y con rayas. |
-| Línea gris punteada, atenuada | **No trabaja** | Fines de semana y festivos. Ese día no cuenta como trabajo. |
+| Línea gris punteada, atenuada | **No trabaja** | Fines de semana y días no laborables. Ese día no cuenta como trabajo. |
 
 Cada estado se distingue por color, dibujo y altura, así que se lee también en blanco y negro.
 

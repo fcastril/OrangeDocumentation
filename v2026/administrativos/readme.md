@@ -10,7 +10,7 @@
 
 | Pantalla | Manual | Importar |
 |----------|--------|----------|
-| Festivos | [Festivos](maestros/festivos.md) | [Importar](maestros/festivos-importar.md) |
+| Días no laborables | [Días no laborables](maestros/festivos.md) | [Importar](maestros/festivos-importar.md) |
 | Áreas | [Áreas](maestros/areas.md) | [Importar](maestros/areas-importar.md) |
 | Zonas | [Zonas](maestros/zonas.md) | [Importar](maestros/zonas-importar.md) |
 | Rutas | [Rutas](maestros/rutas.md) | [Importar](maestros/rutas-importar.md) |

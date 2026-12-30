@@ -43,7 +43,7 @@ Solo aparecen las opciones para las que su perfil tiene el permiso **Consultar**
 
 ## Configuración
 
-- [Configuración de producción](configuracion/configuracion-produccion.md): capacidades de la compañía, unidad de tiempo por defecto, minutos productivos por día, días hábiles, festivos y la configuración de cada operación.
+- [Configuración de producción](configuracion/configuracion-produccion.md): capacidades de la compañía, unidad de tiempo por defecto, minutos productivos por día, días hábiles, días no laborables y la configuración de cada operación.
 
 ---
 

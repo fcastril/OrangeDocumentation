@@ -166,7 +166,7 @@ La **fecha de entrega es obligatoria** y la escribe usted. El sistema **no la ca
 
 - Se calcula **por referencia**. Cada operación de la ruta aporta su **tiempo estándar**. Si la unidad del tiempo es **días**, el plazo se toma tal cual, en días. Si es **horas** o **minutos**, el tiempo se multiplica por la cantidad y se convierte en días con los **minutos productivos por día** de su compañía (con redondeo hacia arriba).
 - La orden toma los días de la referencia que más tarde.
-- La fecha sugerida es la **fecha de la orden más esos días hábiles**. Los días hábiles y los festivos son los de la **configuración de producción** de su compañía (ver [Configuración de producción](../configuracion/configuracion-produccion.md)).
+- La fecha sugerida es la **fecha de la orden más esos días hábiles**. Los días hábiles y los días no laborables son los de la **configuración de producción** de su compañía (ver [Configuración de producción](../configuracion/configuracion-produccion.md)).
 - Pulse **Cómo se calculó** para ver el detalle por referencia y por operación.
 
 Si el cálculo trae advertencias, las verá en **Cómo se calculó**:
