@@ -37,6 +37,8 @@ El menú tiene también el grupo **Movimientos**, con las novedades y los concep
 - [Reporte de nómina](reporte-nomina.md): la consulta de lo liquidado, con exportación a Excel y PDF.
 - [Colillas de pago](colillas.md): la consulta, descarga y envío por correo de las colillas.
 - [Prestaciones sociales](prestaciones.md): la simulación de las prestaciones sociales.
+- [Control de acceso](control-acceso.md): las marcaciones de entrada y salida de los empleados, base del cálculo de horas.
+- [Cálculo de horas](calculo-horas.md): las horas extra y los recargos calculados desde las marcaciones, con las filas que hay que revisar y la exportación a novedades, apagada por defecto.
 
 ## Permisos, vacaciones e incapacidades
 
