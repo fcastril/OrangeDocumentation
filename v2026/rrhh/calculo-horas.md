@@ -96,7 +96,7 @@ Si no hay cálculos guardados, la pantalla dice *No hay cálculos guardados*.
 
 Exportar crea **novedades de nómina** con las horas del cálculo, para un período de nómina. Esta función viene **apagada por defecto**. Mientras esté apagada, la pantalla no crea nada.
 
-El botón **Exportar a novedades** solo aparece a quien tiene el permiso de exportar. Si el servidor responde que la exportación está apagada, el botón se cambia por el aviso que se explica más abajo. Para exportar:
+El botón **Exportar a novedades** solo aparece a quien tiene el permiso de exportar y cuando la exportación está encendida. Mientras esté apagada, en su lugar verás el aviso que se explica más abajo. Para exportar:
 
 1. En el resultado, pulse **Exportar a novedades**.
 2. Elija el **Período de nómina**.
