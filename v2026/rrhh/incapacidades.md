@@ -35,7 +35,9 @@ Columnas del listado:
 
 Las acciones están en la primera columna.
 
-<!-- Captura pendiente: 01-listado -->
+Si el empleado o el concepto de una incapacidad antigua ya no existe, la columna muestra *Ya no existe* con su número interno. Puede eliminar el registro o avisar a soporte.
+
+![Listado](recursos/img/incapacidades/01-listado.png)
 
 Si no hay incapacidades, la pantalla dice *No hay incapacidades registradas*. Si la carga falla, aparece *No fue posible cargar la información* con el botón **Actualizar**.
 
@@ -70,7 +72,7 @@ Si parte de las fechas ya se acumuló en la nómina, aparece el aviso *Parte de 
 
 Si todas las fechas caen en un período ya acumulado, el sistema no guarda y dice *El período de nómina de esas fechas ya se acumuló.*
 
-<!-- Captura pendiente: 02-crear -->
+![Crear](recursos/img/incapacidades/02-crear.png)
 
 ---
 
@@ -81,7 +83,7 @@ Si todas las fechas caen en un período ya acumulado, el sistema no guarda y dic
 
 Si la incapacidad tiene bloqueo parcial, solo puede cambiar el motivo y la fecha final; el resto aparece deshabilitado. Si tiene bloqueo total, la acción **Editar** no está disponible.
 
-<!-- Captura pendiente: 03-editar-bloqueo-parcial -->
+![Editar bloqueo parcial](recursos/img/incapacidades/03-editar-bloqueo-parcial.png)
 
 ---
 
@@ -94,7 +96,7 @@ La ventana advierte: *La prenómina que calcules después ya no la tendrá en cu
 
 Una incapacidad con bloqueo parcial o total no se puede eliminar. El mensaje *Incapacidad eliminada.* confirma la acción.
 
-<!-- Captura pendiente: 04-eliminar-confirmacion -->
+![Eliminar confirmacion](recursos/img/incapacidades/04-eliminar-confirmacion.png)
 
 ---
 

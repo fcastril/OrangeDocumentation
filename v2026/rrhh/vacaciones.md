@@ -36,7 +36,7 @@ Columnas del listado:
 
 Las acciones están en la primera columna.
 
-<!-- Captura pendiente: 01-listado -->
+![Listado](recursos/img/vacaciones/vacaciones-01-listado.png)
 
 Debajo del listado aparece el panel **Vacaciones pendientes**: los empleados activos que tienen días de vacaciones pendientes según las reglas de la compañía. Si no hay ninguno, dice *Nadie tiene vacaciones pendientes*. Solo lo ve un administrador de Talento Humano. Quien no tiene ese perfil ve el aviso *Solo un administrador de Talento Humano puede ver quién tiene vacaciones pendientes.*
 
@@ -62,7 +62,7 @@ Al guardar, el sistema registra la vacación y crea las novedades de nómina que
 
 Si el período de nómina ya se acumuló o tiene movimientos, el sistema no guarda y dice *El período de nómina ya se acumuló o tiene movimientos.*
 
-<!-- Captura pendiente: 02-registrar -->
+![Registrar](recursos/img/vacaciones/vacaciones-02-registrar.png)
 
 ### Si falta configurar algo
 
@@ -82,7 +82,7 @@ Use esta opción cuando el empleado ya disfrutó las vacaciones antes de registr
 
 Esta opción solo deja el registro: **no genera novedades de nómina ni valores**. Por eso no cambia lo que se paga.
 
-<!-- Captura pendiente: 03-ya-tomadas -->
+![Ya tomadas](recursos/img/vacaciones/vacaciones-03-ya-tomadas.png)
 
 ---
 
@@ -98,7 +98,7 @@ Revise las novedades anteriores en [Novedades](novedades.md) para no pagar dos v
 
 Si la vacación está interrumpida, no se puede editar y aparece *Una vacación interrumpida no se puede editar.* Si el período de nómina ya se acumuló, la pantalla no permite cambiar la vacación.
 
-<!-- Captura pendiente: 04-editar-confirmacion -->
+![Editar confirmacion](recursos/img/vacaciones/vacaciones-04-editar.png)
 
 ---
 
@@ -111,7 +111,7 @@ La ventana recuerda que las novedades de nómina **no se borran solas**: elimín
 
 No se puede eliminar una vacación si su período de nómina ya se acumuló.
 
-<!-- Captura pendiente: 05-eliminar-confirmacion -->
+![Eliminar confirmacion](recursos/img/vacaciones/vacaciones-05-eliminar-confirmacion.png)
 
 ---
 

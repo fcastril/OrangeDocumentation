@@ -40,7 +40,7 @@ Columnas del listado:
 
 Cada fila tiene dos acciones, en la primera columna: **Ver** y **Enviar correo**.
 
-<!-- Captura pendiente: 01-listado -->
+![Listado](recursos/img/permisos/autorizados-01-listado.png)
 
 Si todavía no hay permisos respondidos, la pantalla dice *Todavía no hay permisos respondidos* y explica que aquí verá los permisos aprobados o anulados. Si la carga falla, aparece *No fue posible cargar la información* con el botón **Actualizar**.
 
@@ -52,7 +52,7 @@ Si todavía no hay permisos respondidos, la pantalla dice *Todavía no hay permi
 2. Lea los datos. La ventana es de solo lectura: no tiene **Guardar**.
 3. Pulse **Cerrar**.
 
-<!-- Captura pendiente: 02-detalle -->
+![Detalle](recursos/img/permisos/autorizados-02-detalle.png)
 
 ---
 

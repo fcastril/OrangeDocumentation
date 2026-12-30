@@ -36,7 +36,7 @@ Columnas del reporte:
 | Días desde causación | Los días transcurridos desde la causación. |
 | Días pendientes | Los días que faltan por disfrutar. |
 
-<!-- Captura pendiente: 01-reporte -->
+![Reporte](recursos/img/vacaciones/reporte-01-reporte.png)
 
 Si no hay empleados con vacaciones pendientes, la pantalla dice *Nadie tiene vacaciones pendientes* y explica que los empleados activos están al día. Si la carga falla, aparece *No fue posible cargar la información* con el botón **Actualizar**.
 
@@ -54,7 +54,7 @@ Los botones de exportar quedan deshabilitados si el listado no tiene filas.
 
 Si el listado es demasiado grande, el sistema no exporta y dice *Son demasiadas filas para exportar. Usa la búsqueda para reducirlas.* Si el archivo no se puede generar, aparece *No fue posible generar el archivo. Inténtalo de nuevo.*
 
-<!-- Captura pendiente: 02-exportar -->
+![Exportar](recursos/img/vacaciones/reporte-02-exportar.png)
 
 ---
 

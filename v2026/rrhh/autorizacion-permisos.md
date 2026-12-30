@@ -44,7 +44,7 @@ Columnas de la bandeja (las mismas que en la solicitud de permisos):
 
 Cada fila tiene una sola acción: **Resolver**.
 
-<!-- Captura pendiente: 01-bandeja -->
+![Bandeja](recursos/img/permisos/autorizacion-01-bandeja.png)
 
 Si no hay solicitudes por resolver, la pantalla dice *No tienes solicitudes por resolver* y explica que las solicitudes nuevas de su equipo aparecerán ahí. Si la carga falla, aparece *No fue posible cargar la información* con el botón **Actualizar**.
 
@@ -60,7 +60,7 @@ Si no hay solicitudes por resolver, la pantalla dice *No tienes solicitudes por 
 
 Al guardar, la solicitud queda con la respuesta elegida, con su nombre como quien autorizó y con la fecha de hoy. El mensaje *Solicitud aprobada.* o *Solicitud anulada.* confirma la acción, y la solicitud sale de la bandeja.
 
-<!-- Captura pendiente: 02-resolver -->
+![Resolver](recursos/img/permisos/autorizacion-02-resolver.png)
 
 Si su usuario no está vinculado a un empleado, el sistema no permite responder y lo indica en la ventana. Lo mismo ocurre con el administrador de Talento Humano si su usuario no tiene empleado vinculado.
 
@@ -78,7 +78,7 @@ La bandeja se actualiza sola cuando otro usuario registra o responde una solicit
 - **Con la ventana abierta:** si la solicitud cambia mientras la revisa, verá *Otra persona cambió esta solicitud.* y **Guardar** queda deshabilitado.
 - **Si ya fue respondida:** verá *Otra persona ya respondió o eliminó esta solicitud.* y **Guardar** queda deshabilitado.
 
-<!-- Captura pendiente: 03-otro-usuario-responde -->
+![Otro usuario responde](recursos/img/permisos/autorizacion-03-otro-usuario-responde.png)
 
 ---
 

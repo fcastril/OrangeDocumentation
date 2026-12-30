@@ -33,7 +33,7 @@ Columnas del listado:
 
 El listado muestra primero las marcaciones más recientes.
 
-<!-- Captura pendiente: 01-listado -->
+![Listado](recursos/img/control-acceso/01-listado.png)
 
 Si no hay marcaciones en el rango, la pantalla dice *No hay marcaciones* y sugiere cambiar las fechas o registrar una marcación. Si la carga falla, aparece *No fue posible cargar la información* con el botón **Actualizar**.
 
@@ -53,7 +53,7 @@ La salida debe ser **posterior** a la entrada. Si no lo es, el sistema no guarda
 
 Al guardar aparece *Marcación guardada.*
 
-<!-- Captura pendiente: 02-crear -->
+![Crear](recursos/img/control-acceso/02-crear.png)
 
 ---
 
@@ -73,7 +73,7 @@ Las mismas reglas de la ventana de registro aplican: la salida debe ser posterio
 
 La marcación se elimina y no se puede deshacer. El mensaje *Marcación eliminada.* confirma la acción. Si quiere volver a calcular las horas de ese rango, hágalo de nuevo en [Cálculo de horas](calculo-horas.md).
 
-<!-- Captura pendiente: 03-eliminar-confirmacion -->
+![Eliminar confirmacion](recursos/img/control-acceso/03-eliminar-confirmacion.png)
 
 ---
 

@@ -45,7 +45,7 @@ Columnas del listado:
 
 El listado se ordena por fecha de solicitud, de la más antigua a la más reciente, y se pagina.
 
-<!-- Captura pendiente: 01-listado -->
+![Listado](recursos/img/permisos/solicitud-01-listado.png)
 
 Si no hay solicitudes pendientes, la pantalla dice *No hay solicitudes pendientes* y, con permiso de crear, ofrece **Nueva solicitud**. Si la carga falla, aparece el aviso *No fue posible cargar la información* con el botón **Actualizar**.
 
@@ -82,7 +82,7 @@ Solo puede editar solicitudes **pendientes**. La fecha de solicitud aparece en l
 
 Si alguien respondió la solicitud mientras la edita, no se guarda su cambio. Aparece el aviso *Otra persona ya respondió esta solicitud. No se cambió nada.* La solicitud sale de esta pantalla y de la lista.
 
-<!-- Captura pendiente: 02-editar -->
+![Editar](recursos/img/permisos/solicitud-02-editar.png)
 
 ---
 
@@ -93,7 +93,7 @@ Si alguien respondió la solicitud mientras la edita, no se guarda su cambio. Ap
 
 Solo puede eliminar solicitudes **pendientes**. Una vez eliminada no se puede recuperar; el mensaje *Solicitud eliminada.* confirma la acción. Si la solicitud ya fue respondida, el sistema no la borra y avisa *Otra persona ya respondió esta solicitud. No se cambió nada.*
 
-<!-- Captura pendiente: 03-eliminar-confirmacion -->
+![Eliminar confirmacion](recursos/img/permisos/solicitud-03-eliminar-confirmacion.png)
 
 ---
 

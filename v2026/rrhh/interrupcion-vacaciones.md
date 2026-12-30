@@ -33,7 +33,7 @@ Columnas del listado:
 
 Cada fila muestra una vacación. Las acciones están en la primera columna y se aplican a la fila que elija.
 
-<!-- Captura pendiente: 01-listado -->
+![Listado](recursos/img/vacaciones/interrupcion-01-listado.png)
 
 Si todavía no hay vacaciones, la pantalla dice *No hay vacaciones para interrumpir* y sugiere registrarlas primero en la opción Vacaciones. Si la carga falla, aparece *No fue posible cargar la información* con el botón **Actualizar**.
 
@@ -55,7 +55,7 @@ Si la vacación pertenece a un período de nómina que ya se acumuló, aparece *
 
 Si el disfrute termina en domingo, el sistema no puede calcular la interrupción y responde *No se puede calcular la interrupción porque el disfrute termina un domingo.* En ese caso no se guarda nada.
 
-<!-- Captura pendiente: 02-interrumpir -->
+![Interrumpir](recursos/img/vacaciones/interrupcion-02-interrumpir.png)
 
 ---
 
@@ -66,7 +66,7 @@ Si el disfrute termina en domingo, el sistema no puede calcular la interrupción
 
 Eliminar borra el registro de la vacación. La ventana recuerda que las novedades de nómina **no se borran solas**: elimínelas en [Novedades](novedades.md). Si la vacación pertenece a un período de nómina ya acumulado, el sistema no la elimina.
 
-<!-- Captura pendiente: 03-eliminar-confirmacion -->
+![Eliminar confirmacion](recursos/img/vacaciones/interrupcion-03-eliminar-confirmacion.png)
 
 ---
 

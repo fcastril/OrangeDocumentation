@@ -47,7 +47,7 @@ Si en esas fechas no hay marcaciones, aparece *No hay marcaciones en esas fechas
 
 Al terminar, aparece *Cálculo guardado.* y el resultado.
 
-<!-- Captura pendiente: 01-calcular -->
+![Calcular](recursos/img/calculo-horas/01-calcular.png)
 
 ---
 
@@ -76,7 +76,7 @@ La columna **Por revisar** muestra uno o más de estos avisos:
 
 Arriba del resultado aparece el resumen de avisos, por ejemplo *Hay filas con horas negativas.* Revise esas filas antes de usar los valores.
 
-<!-- Captura pendiente: 02-resultado-avisos -->
+![Resultado avisos](recursos/img/calculo-horas/02-resultado-avisos.png)
 
 ---
 
@@ -88,7 +88,7 @@ Para eliminar un cálculo, pulse **Eliminar**, confirme en la ventana **Eliminar
 
 Si no hay cálculos guardados, la pantalla dice *No hay cálculos guardados*.
 
-<!-- Captura pendiente: 03-guardados -->
+![Guardados](recursos/img/calculo-horas/03-guardados.png)
 
 ---
 
@@ -118,7 +118,7 @@ Si la exportación está apagada en el servidor, la pantalla lo explica con *La 
 
 Las novedades creadas se revisan en [Novedades](novedades.md).
 
-<!-- Captura pendiente: 04-exportar-apagada -->
+![Exportar apagada](recursos/img/calculo-horas/04-exportar-apagada.png)
 
 ---
 
