@@ -10,19 +10,13 @@ El cálculo de horas convierte las [marcaciones](control-acceso.md) de los emple
 
 El resultado se guarda y puede consultarse después en **Cálculos guardados**.
 
-**Importante:** el cálculo conserva el comportamiento del sistema anterior, **incluidos algunos errores** que todavía no se corrigen. Por eso la pantalla marca las filas que debe revisar. Revise esas filas antes de usar los valores en la nómina.
+Cada marcación se calcula por separado:
 
-### Errores que el cálculo conserva
+- **Ordinarias:** hasta la jornada diaria configurada en la compañía.
+- **Extra:** lo que pasa de la jornada, después de restar el descanso del turno. Se toman las últimas horas de la marcación y se clasifican en diurnas o nocturnas según la franja nocturna de la compañía.
+- **Recargos:** cuentan las horas trabajadas en la franja nocturna y en domingos o festivos, **incluidas las horas extra**. El festivo se mira en el día de cada tramo, también cuando la marcación cruza la medianoche.
 
-Estos son los casos que hoy dan resultados que conviene revisar:
-
-- Algunas horas de una marcación se pueden repetir en la siguiente, incluso de otro empleado. El resultado cambia según las fechas que consulte.
-- Si la salida es de noche, las horas extra no se cuentan, y las extra nocturnas siempre salen en 0.
-- En domingos y festivos con salida de noche, los recargos pueden salir negativos o mucho mayores de lo trabajado.
-- El recargo nocturno puede ser mayor que las horas trabajadas, o quedar en 0 en turnos de noche. El festivo solo se mira en el día de entrada.
-- Si el empleado no tiene turno ese día, todas sus horas salen como extra.
-
-La pantalla no los corrige. Cuando los detecta, marca las filas afectadas en la columna **Por revisar**.
+**Importante:** estas reglas cambiaron y difieren de las del sistema anterior. Antes de usar los valores en la nómina, revíselos con su contador; una hora extra nocturna aparece como extra y también como recargo.
 
 ### Qué ve cada permiso
 
@@ -66,17 +60,6 @@ El título **Resultado del** muestra el período calculado. Cada fila es un empl
 | Recargo nocturno | Recargo por trabajo de noche. |
 | Recargo diurno festivo | Recargo por trabajo en domingo o festivo, de día. |
 | Recargo nocturno festivo | Recargo por trabajo en domingo o festivo, de noche. |
-| Por revisar | Los avisos de la fila. |
-
-La columna **Por revisar** muestra uno o más de estos avisos:
-
-- **Valor repetido:** hay horas tomadas de una marcación anterior.
-- **Horas negativas:** la fila tiene horas negativas.
-- **Recargo de más:** la fila tiene más horas de recargo que horas trabajadas.
-
-Arriba del resultado aparece el resumen de avisos, por ejemplo *Hay filas con horas negativas.* Revise esas filas antes de usar los valores.
-
-![Resultado avisos](recursos/img/calculo-horas/02-resultado-avisos.png)
 
 ---
 
@@ -102,7 +85,7 @@ El botón **Exportar a novedades** solo aparece a quien tiene el permiso de expo
 2. Elija el **Período de nómina**.
 3. Pulse **Exportar**.
 
-El sistema vuelve a calcular las mismas fechas y crea una novedad por cada total distinto de cero. Las horas ordinarias no se exportan. Si el resultado tiene valores por revisar, la ventana lo advierte: *El resultado tiene valores por revisar: llegarían así a la nómina.*
+El sistema vuelve a calcular las mismas fechas y crea una novedad por cada total distinto de cero. Las horas ordinarias no se exportan.
 
 El mensaje *Se crearon N novedades con X horas.* confirma la exportación.
 
@@ -130,9 +113,6 @@ La lista de cálculos guardados se actualiza sola cuando otro usuario calcula o 
 
 ## Preguntas frecuentes
 
-**¿Por qué el resultado tiene filas marcadas?**
-Porque el cálculo conserva errores del sistema anterior. La marca le indica qué fila revisar antes de pagar.
-
 **¿Puedo corregir las horas de un empleado aquí?**
 No. Esta pantalla no permite editar un cálculo. Puede corregir las marcaciones en [Control de acceso](control-acceso.md) y calcular de nuevo el rango.
 
@@ -146,7 +126,7 @@ No. Las novedades ya exportadas siguen en nómina. Elimínelas en [Novedades](no
 Porque su usuario no tiene el permiso de exportar, o porque la exportación no está habilitada en su compañía.
 
 **¿Por qué el resultado da horas que no esperaba?**
-Revise la columna **Por revisar** y los errores de la lista de arriba. Si los valores no cuadran con lo que trabajó el empleado, consúltelo con su contador antes de pagar.
+Revise las reglas de arriba, el turno del empleado y los festivos registrados. Si los valores no cuadran con lo que trabajó el empleado, consúltelo con su contador antes de pagar.
 
 ---
 

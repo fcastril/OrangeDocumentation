@@ -92,13 +92,13 @@ Esta opción solo deja el registro: **no genera novedades de nómina ni valores*
 2. Cambie los datos y pulse **Calcular fechas** si cambió el empleado, la fecha de inicio o los días pagados.
 3. Pulse **Guardar**.
 
-Al guardar una vacación editada, el sistema **crea novedades de nómina nuevas**. Las anteriores **no se borran solas**: la pantalla avisa *Al guardar se generan novedades de nómina nuevas. Las anteriores no se borran solas: elimínalas en Novedades.* Para confirmar, pulse **Guardar y crear novedades**. Si no quiere crearlas, pulse **Cancelar**.
+Al guardar una vacación editada, el sistema **reemplaza** las novedades de nómina de esa vacación: borra las anteriores y crea las nuevas. No quedan duplicadas. Antes de guardar, la pantalla le pide confirmar.
 
-Revise las novedades anteriores en [Novedades](novedades.md) para no pagar dos veces.
+Si el sistema no puede reconocer con certeza cuáles novedades son de esa vacación (por ejemplo, porque ya había duplicadas), no guarda nada y se lo dice. En ese caso, borre las sobrantes en [Novedades](novedades.md) y vuelva a guardar.
+
+Tampoco se puede registrar un disfrute que se cruce con otro del mismo empleado.
 
 Si la vacación está interrumpida, no se puede editar y aparece *Una vacación interrumpida no se puede editar.* Si el período de nómina ya se acumuló, la pantalla no permite cambiar la vacación.
-
-![Editar confirmacion](recursos/img/vacaciones/vacaciones-04-editar.png)
 
 ---
 
@@ -139,8 +139,8 @@ Solo aparecen los períodos que todavía no se han acumulado en la prenómina.
 **¿Por qué no puedo guardar?**
 Puede faltar el concepto de vacaciones de la compañía, el empleado o el período, o el período ya fue acumulado. El aviso le dice cuál es el caso.
 
-**¿Por qué debo borrar las novedades a mano?**
-Porque las novedades son parte de la nómina y el sistema no las borra solo. Así usted decide qué se paga.
+**¿Por qué debo borrar las novedades a mano al eliminar?**
+Porque al eliminar una vacación las novedades siguen en nómina y usted decide qué se paga. Al editar, en cambio, el sistema las reemplaza.
 
 **¿Quién ve el panel de vacaciones pendientes?**
 Solo un administrador de Talento Humano.
