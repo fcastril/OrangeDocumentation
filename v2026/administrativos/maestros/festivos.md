@@ -10,7 +10,7 @@
 ![Static Badge](https://img.shields.io/badge/Opcion-Festivos-green)
 ![Static Badge](https://img.shields.io/badge/Version-V2026-purple)
 
-![Static Badge](https://img.shields.io/badge/Actualizacion-20261229-yellow)
+![Static Badge](https://img.shields.io/badge/Actualizacion-20261230-yellow)
 
 ---
 
@@ -37,7 +37,29 @@ En esta pantalla puede **consultar, crear, editar, eliminar, exportar e importar
 
 ---
 
-## 🖥️ Pantalla principal
+## 🗓️ Calendario (vista inicial)
+
+Al entrar verá el **año completo**: los festivos resaltados y los días de nómina liquidada bloqueados.
+
+![Calendario de festivos](../recursos/img/festivos/14-calendario.png)
+
+- **Marcar un festivo:** haga clic en el día. Se guarda al instante.
+- **Quitar un festivo:** haga clic otra vez en el día resaltado.
+- **Deshacer:** justo después de cambiar un día, el aviso trae el botón **Deshacer**.
+- **Cambiar de año:** use las flechas junto al año.
+- **Con teclado:** las flechas se mueven por día y semana; **Enter** o la barra espaciadora marcan o quitan.
+
+Marcar requiere el permiso **Crear** y quitar, el permiso **Eliminar**. Sin ellos el calendario es de solo consulta.
+
+Los días de un período de nómina **liquidado** se ven bloqueados, tengan o no festivo: no se pueden cambiar.
+
+![Año con nómina liquidada](../recursos/img/festivos/15-calendario-liquidado.png)
+
+---
+
+## 🖥️ Vista Lista
+
+Use **Calendario / Lista** para cambiar de vista. En la lista puede ver el día de la semana, editar, eliminar y exportar.
 
 ![Listado de festivos](../recursos/img/festivos/01-listado.png)
 
@@ -65,7 +87,7 @@ En esta pantalla puede **consultar, crear, editar, eliminar, exportar e importar
 | Eliminar | **Papelera** (eliminar). |
 | Exportar | **Exportar a Excel** e **Importar**. |
 
-Si su perfil solo tiene **Consultar**, la pantalla muestra la lista sin botones de acción.
+Si su perfil solo tiene **Consultar**, puede ver el calendario y la lista, pero no cambiar nada.
 
 ![Solo consulta](../recursos/img/festivos/03-solo-consulta.png)
 
@@ -128,7 +150,7 @@ Si necesita cambiar un festivo de un período liquidado, consulte con quien admi
 
 ![Confirmar eliminación](../recursos/img/festivos/08-confirmar-eliminar.png)
 
-Al quitar un festivo, ese día vuelve a contar como día hábil. La acción no se puede deshacer.
+Al quitar un festivo, ese día vuelve a contar como día hábil. Desde la lista la acción no se puede deshacer; si se equivoca, vuelva a marcar el día en el calendario.
 
 Un festivo de un período liquidado no se puede eliminar; en ese caso verá el aviso de período liquidado en la confirmación (ver la captura siguiente).
 
